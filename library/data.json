@@ -1,6 +1,49 @@
 {
-  "last_updated": "2026-11-27T16:06:50.982374+00:00",
+  "last_updated": "2026-11-28T15:00:42.866943+00:00",
   "news": [
+    {
+      "id": "n_555a30c194",
+      "type": "news",
+      "title": "Kidist Tesfaye: The Ethiopian-American whose trip home led to Ethiopia’s first femtech start-up",
+      "source": "Africa Report",
+      "url": "https://www.theafricareport.com/437753/kidist-tesfaye-the-ethiopian-american-whose-trip-home-led-to-ethiopias-first-femtech-start-up/",
+      "date": "2026-11-28",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Maritime"
+      ],
+      "excerpt": "At 23, Kidist Tesfaye abandoned a promising career in US banking to volunteer at a government hospital in her birth country. Ten years on, the YeneHealth founder talks about her scepticism of imported healthcare solutions, and her disillusionment with corporate America."
+    },
+    {
+      "id": "n_7cd578ac83",
+      "type": "news",
+      "title": "Ethiopia: Tigrayans accuse Amhara militias of ‘colonisation’",
+      "source": "Africa Report",
+      "url": "https://www.theafricareport.com/437818/ethiopia-tigrayans-accuse-amhara-militias-of-colonisation/",
+      "date": "2026-11-27",
+      "region": "Ethiopia",
+      "tags": [
+        "Tigray",
+        "Ethiopia",
+        "Militia",
+        "Displacement"
+      ],
+      "excerpt": "Residents of Ethiopia’s contested Western Tigray describe beatings, seized homes and farmland, and a ban on Tigrinya in schools – while hundreds of thousands displaced by the 2020-22 war wonder whether they will ever go home."
+    },
+    {
+      "id": "n_cd6e4646ae",
+      "type": "news",
+      "title": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
+      "date": "2026-11-28",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis"
+      ],
+      "excerpt": "About 1.8 million people face emergency levels of hunger in government-held areas, according to the UN."
+    },
     {
       "id": "n_4b519f0020",
       "type": "news",
@@ -4290,49 +4333,6 @@
         "African Union"
       ],
       "excerpt": "Why have Saudi air defences failed to intercept Houthi missiles?\n\n    \n    \n\n          \n      \n      \n        Submitted by \nPaul Iddon\n on \nWed, 10/14/2026 - 21:30\n\n        \n      \n    \n      \n    \n                Geography, interceptor shortages and evolving attack tactics may help explain why Saud"
-    },
-    {
-      "id": "n_62f5662d8a",
-      "type": "news",
-      "title": "Somalia says 260 armed men removed from opposition leaders’ homes",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-260-armed-men-opposition-leaders-homes/",
-      "date": "2026-10-13",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union",
-        "Security",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU &#8211; Somalia’s Defence Minister Ahmed Moalim Fiqi said on Tuesday that authorities had removed 260 armed men from opposition leaders’ homes in the capital Mogadishu, accusing them of threatening security. Fiqi said the men were in government custody and would be presented to the media. "
-    },
-    {
-      "id": "n_e9211e4f7f",
-      "type": "news",
-      "title": "Somaliland:From Banking Expertise to Institution Building: Professor Eid Ali Ahmed’s Strategic Contribution to Somaliland’s Financial Sector",
-      "source": "Somaliland Sun",
-      "url": "https://somalilandsun.com/somalilandfrom-banking-expertise-to-institution-building-professor-eid-ali-ahmeds-strategic-contribution-to-somalilands-financial-sector/",
-      "date": "2026-09-21",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland"
-      ],
-      "excerpt": "From Banking Expertise to Institution Building: Professor Eid Ali Ahmed’s Strategic Contribution to Somaliland’s Financial Sector From banking halls in Somaliland and the United Kingdom to strategic planning at the highest levels of financial institutions, Professor Eid Ali Ahmed has built a career "
-    },
-    {
-      "id": "n_c61139d9dc",
-      "type": "news",
-      "title": "Gorgor Commandos Conduct Operation in Bay Region",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/gorgor-commandos-conduct-operation-in-bay-region/",
-      "date": "2026-10-14",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Maritime"
-      ],
-      "excerpt": "The Somali National Army, specifically the Gorgor Commandos, carried out a planned operation in the area between the city of Baidoa and the Deynuunay locality in the Bay region. The operation, which took place specifically in the Hinshiloole area, targeted Al-Shabaab militants who were reportedly ga"
     }
   ],
   "articles": [
