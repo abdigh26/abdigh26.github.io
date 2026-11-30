@@ -1,6 +1,68 @@
 {
-  "last_updated": "2026-11-29T15:01:20.291027+00:00",
+  "last_updated": "2026-11-30T18:19:19.118465+00:00",
   "news": [
+    {
+      "id": "n_a4284091da",
+      "type": "news",
+      "title": "Negotiating with Al-Shabaab vital for Somalia’s recovery, senator Samatar says",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-senator-samatar-negotiating-al-shabaab-vital-recovery/",
+      "date": "2026-11-30",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia’s long catastrophe has been produced as much by its dominant political class, elements of the international community and the African Union as by Al-Shabaab, and any lasting peace therefore requires the participation of all these actors in negotiations rath"
+    },
+    {
+      "id": "n_6db939b9d4",
+      "type": "news",
+      "title": "Ethiopia rejects Somalia’s port offer in Nile mediation bid",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/ethiopia-rejects-somalia-port-offer-nile-mediation/",
+      "date": "2026-11-30",
+      "region": "Somalia",
+      "tags": [
+        "Ethiopia",
+        "Somalia",
+        "Mogadishu",
+        "Maritime"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia sought to mediate the long-running dispute between Egypt and Ethiopia over Nile waters by offering Addis Ababa commercial access to a port on its Indian Ocean coast, Egyptian Foreign Minister Badr Abdelatty said, but Ethiopia rejected the proposal during ta"
+    },
+    {
+      "id": "n_acab2d5c76",
+      "type": "news",
+      "title": "Somalia: Kenya forcing Laftagaren to keep his militias fighting alongside Al-Shabaab, Fiqi says",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-kenya-forcing-laftagaren-militias-al-shabaab-fiqi/",
+      "date": "2026-11-29",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Kenya",
+        "Somalia",
+        "Mogadishu",
+        "Militia"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Kenya has kept Somalia’s former Southwest State president Adiasis Laftagaren under arrest specifically to compel him to fight alongside Al-Shabaab in undermining the federal government, former defence minister Ahmed Moalim Fiqi said. Speaking last week, Fiqi said K"
+    },
+    {
+      "id": "n_21539d5716",
+      "type": "news",
+      "title": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
+      "date": "2026-11-30",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "Despite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don&#039;t see peace on the horizon."
+    },
     {
       "id": "n_f5da34bc7a",
       "type": "news",
@@ -4274,62 +4336,6 @@
         "Red Sea"
       ],
       "excerpt": "Houthi missile strikes threaten key supply routes on Yemen&#039;s Red Sea coast, intensifying pressure on government forces."
-    },
-    {
-      "id": "n_9fa6f5fdc6",
-      "type": "news",
-      "title": "Healthcare crisis escalating in Yemen’s besieged Taiz",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/10/17/healthcare-crisis-escalating-in-yemens-besieged-taiz?traffic_source=rss",
-      "date": "2026-10-17",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis"
-      ],
-      "excerpt": "Fighting between Yemen’s Houthis and the internationally recognised government is deepening the humanitarian crisis."
-    },
-    {
-      "id": "n_5ef93ab306",
-      "type": "news",
-      "title": "Somalia’s government loses Burhakabo to ousted Southwest leader’s forces",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-government-loses-burhakabo-southwest/",
-      "date": "2026-10-15",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Forces loyal to Somalia’s former Southwest State president, Abdiasis Laftagaren, seized another strategic town in Bay region on Thursday, deepening the federal government’s territorial losses. The assault on Burhakabo began early in the day. The town lies on the ro"
-    },
-    {
-      "id": "n_d949d9760d",
-      "type": "news",
-      "title": "Ethiopia’s Future Demands Axum–Harar Synergy",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/08/27/ethiopias-future-demands-axum-harar-synergy/?utm_source=rss&utm_medium=rss&utm_campaign=ethiopias-future-demands-axum-harar-synergy&utm_source=rss&utm_medium=rss&utm_campaign=ethiopias-future-demands-axum-harar-synergy",
-      "date": "2026-08-27",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "Christian highlands and Islamic east shaped Ethiopia together.\nThe post Ethiopia’s Future Demands Axum–Harar Synergy appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_65135c309a",
-      "type": "news",
-      "title": "Exam Reforms Aren’t Fixing Ethiopia’s Institutional Decay",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/08/25/exam-reforms-arent-fixing-ethiopias-institutional-decay/?utm_source=rss&utm_medium=rss&utm_campaign=exam-reforms-arent-fixing-ethiopias-institutional-decay&utm_source=rss&utm_medium=rss&utm_campaign=exam-reforms-arent-fixing-ethiopias-institutional-decay",
-      "date": "2026-08-25",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "African Union",
-        "Security"
-      ],
-      "excerpt": "Better exam security hasn&#8217;t made Ethiopian classrooms more honest or human. A few months ago, a clip from an Ethiopian game show went viral. A husband whispered the answer to his wife so she could win. When the host replayed the footage and caught him, the man didn&#8217;t apologize. He didn&#"
     }
   ],
   "articles": [
