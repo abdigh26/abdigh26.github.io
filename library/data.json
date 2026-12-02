@@ -1,6 +1,64 @@
 {
-  "last_updated": "2026-11-30T18:19:19.118465+00:00",
+  "last_updated": "2026-12-02T01:09:21.832065+00:00",
   "news": [
+    {
+      "id": "n_eb0651561e",
+      "type": "news",
+      "title": "Civilians reportedly killed in wave of covert UAE-US drone strikes in Somalia",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/civilians-killed-covert-uae-us-drone-strikes-somalia/",
+      "date": "2026-12-01",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union",
+        "Puntland",
+        "Mogadishu",
+        "Maritime"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; A joint investigation published by The Guardian has found that the United Arab Emirates and the United States appear to be conducting an intensive, largely undeclared campaign of drone strikes against Islamic State fighters in Somalia’s semi-autonomous Puntland reg"
+    },
+    {
+      "id": "n_7b80fbd417",
+      "type": "news",
+      "title": "Ethiopia’s Sudan Initiative Shows the Limits of Its Diplomatic Credibility",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/01/ethiopias-sudan-initiative-shows-the-limits-of-its-diplomatic-credibility/?utm_source=rss&utm_medium=rss&utm_campaign=ethiopias-sudan-initiative-shows-the-limits-of-its-diplomatic-credibility&utm_source=rss&utm_medium=rss&utm_campaign=ethiopias-sudan-initiative-shows-the-limits-of-its-diplomatic-credibility",
+      "date": "2026-12-01",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Military"
+      ],
+      "excerpt": "Accusations of military involvement have undermined Addis Ababa’s bid to broker peace.\nThe post Ethiopia’s Sudan Initiative Shows the Limits of Its Diplomatic Credibility appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_a84f5dc182",
+      "type": "news",
+      "title": "Yemeni government forces attack Houthi-held territory as battles spread",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss",
+      "date": "2026-12-01",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis"
+      ],
+      "excerpt": "Yemeni government calls for unity amid intensified conflict with Houthi forces across several key battlegrounds."
+    },
+    {
+      "id": "n_5955dfbd33",
+      "type": "news",
+      "title": "Saudi Arabia and Qatar sign defence pact",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-and-qatar-sign-defence-pact",
+      "date": "2026-12-01",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "Saudi Arabia and Qatar sign defence pact\n\n    \n    \n\n        \n    \n                Saudi ⁠Arabia signed ⁠a ⁠defence cooperation agreement with Qatar on Tuesday amid the kingdom's ongoing conflict with Yemen's Houthis, according to a post from Saudi Defence Minister Khalid bin Salman Al Saud on X.\n\nT"
+    },
     {
       "id": "n_a4284091da",
       "type": "news",
@@ -4279,63 +4337,6 @@
         "African Union"
       ],
       "excerpt": "Public works under Ethiopia’s sixth Productive Safety Net Programme (PSNP 6) will be ineligible for financing and implementation in areas confirmed or suspected to contain unexploded ordnance or landmines until authorized mine-action agencies issue written clearance, according to a newly disclosed e"
-    },
-    {
-      "id": "n_dfd8d749fd",
-      "type": "news",
-      "title": "Humanitarian Aid Reaches Northern Ethiopia amid Ongoing Security, Access Hurdles: UNOCHA",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53480/",
-      "date": "2026-10-17",
-      "region": "Ethiopia",
-      "tags": [
-        "Tigray",
-        "Ethiopia",
-        "Security"
-      ],
-      "excerpt": "Following the assumption of control over Tigray’s capital by federal forces and allies, humanitarian agencies have resumed deliveries of medical supplies and essential assistance to conflict-affected regions, according to the United Nations Office for the Coordination of Humanitarian Affairs. In an "
-    },
-    {
-      "id": "n_f8bb609403",
-      "type": "news",
-      "title": "Ethiopia, Guinea, Benin: IMF report on African countries posting strongest economic growth",
-      "source": "Africa Report",
-      "url": "https://www.theafricareport.com/433761/ethiopia-guinea-benin-imf-report-on-african-countries-posting-strongest-economic-growth/",
-      "date": "2026-10-16",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Maritime"
-      ],
-      "excerpt": "In its regional economic outlook, the IMF forecasts GDP growth of 4.5% in 2026 and 2027 for sub-Saharan Africa, despite the war in the Middle East. That average masks wide disparities."
-    },
-    {
-      "id": "n_27c822038b",
-      "type": "news",
-      "title": "Iran-backed Houthis strike Yemen’s Aden: What that means",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/10/17/iran-backed-houthis-strike-yemens-aden-what-that-means?traffic_source=rss",
-      "date": "2026-10-17",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "Maritime"
-      ],
-      "excerpt": "What we know about the Houthi strikes on Aden’s presidential palace and airport, and why they matter."
-    },
-    {
-      "id": "n_099321bf9f",
-      "type": "news",
-      "title": "Can Yemen’s government forces sustain their offensive against the Houthis?",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news-analysis/2026/10/17/can-yemens-government-forces-sustain-their-offensive-against-the-houthis?traffic_source=rss",
-      "date": "2026-10-17",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "Red Sea"
-      ],
-      "excerpt": "Houthi missile strikes threaten key supply routes on Yemen&#039;s Red Sea coast, intensifying pressure on government forces."
     }
   ],
   "articles": [
