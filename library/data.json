@@ -1,6 +1,196 @@
 {
-  "last_updated": "2026-12-03T06:11:19.934311+00:00",
+  "last_updated": "2026-12-04T14:18:04.942087+00:00",
   "news": [
+    {
+      "id": "n_b1ae249d99",
+      "type": "news",
+      "title": "AUSSOM and Hawadle leader agree to reopen Beledweyne airport in Somalia",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/aussom-hawadle-reopen-beledweyne-airport-somalia/",
+      "date": "2026-12-03",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union",
+        "Mogadishu",
+        "Clan Conflict",
+        "Maritime"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; The African Union Support and Stabilization Mission in Somalia (AUSSOM) and Hawadle clan leader Ugaas Yusuf Ugaas Hassan have agreed to reopen Ugaas Khalif Airport for United Nations and AUSSOM logistics flights, ending a multi-week closure that had severed critica"
+    },
+    {
+      "id": "n_ddc0e1c82a",
+      "type": "news",
+      "title": "Former president warns political greed threatens to tear Somalia apart",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/sharif-warns-political-greed-threatens-somalia-third-republic/",
+      "date": "2026-12-03",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Former Somali President Sharif Sheikh Ahmed has warned that “unbridled political greed” threatens to dismantle the country’s Third Republic, accusing President Hassan Sheikh Mohamud of pushing through unconstitutional term extensions, defying a Supreme Court ruling"
+    },
+    {
+      "id": "n_a5a90f44a1",
+      "type": "news",
+      "title": "Somaliland Deploys additional troops to the Awdal region.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/somaliland-deploys-additional-troops-to-the-awdal-region/",
+      "date": "2026-11-27",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Security"
+      ],
+      "excerpt": "The government of Somaliland has decided to deploy additional, robust security forces to the Awdal and Selel regions to contain the conflict-related tensions that have recently persisted in those areas. This decision was announced during a meeting of the Somaliland Security Council held in Hargeisa,"
+    },
+    {
+      "id": "n_dfb80ccbd5",
+      "type": "news",
+      "title": "Uganda deploys a new air force unit to Somalia to participate in the AUSSOM mission.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/uganda-deploys-a-new-air-force-unit-to-somalia-to-participate-in-the-aussom-mission/",
+      "date": "2026-11-27",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union",
+        "Security",
+        "Maritime"
+      ],
+      "excerpt": "Uganda has prepared its sixth aviation unit for deployment to Somalia, where it will serve as part of the African Union Support and Stabilization Mission in Somalia (AUSSOM). This comes at a time when Ugandan forces continue to play a vital role in the country&#8217;s security efforts. A send-off ce"
+    },
+    {
+      "id": "n_b93e3b6e59",
+      "type": "news",
+      "title": "Somaliland’s representative to Israel Announces that President Hassan Sheikh previously established contact with Israel.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/somalilands-representative-to-israel-announces-that-president-hassan-sheikh-previously-established-contact-with-israel/",
+      "date": "2026-11-27",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Somalia",
+        "Israel"
+      ],
+      "excerpt": "Somaliland’s representative to Israel, Dr. Mohamed Omar Haji Mahmoud (Mohamed Hagi), stated that the President of Somalia, Hassan Sheikh Mohamud, has previously engaged in relations and discussions with Israel. He noted that these interactions occurred at various times—including during the tenure of"
+    },
+    {
+      "id": "n_656b869b06",
+      "type": "news",
+      "title": "Taiwan Appoints New Representative to Somaliland, Amid Opposition from China and Somalia to Ties Between Hargeisa and Taipei",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/taiwan-appoints-new-representative-to-somaliland-amid-opposition-from-china-and-somalia-to-ties-between-hargeisa-and-taipei/",
+      "date": "2026-11-24",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Somalia"
+      ],
+      "excerpt": "Taiwan has appointed a new representative to Somaliland, following the announcement that its current representative in Hargeisa, Chenhwa Lou, will step down from his post and return to his home country, the office of Taiwan’s Premier stated on Tuesday. The newly appointed representative to Somalilan"
+    },
+    {
+      "id": "n_1d90dee515",
+      "type": "news",
+      "title": "Somali Airlines is expected to resume flights on December 10, 2026.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/somali-airlines-is-expected-to-resume-flights-on-december-10-2026/",
+      "date": "2026-11-24",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Maritime"
+      ],
+      "excerpt": "Somalia’s Minister of Transport and Civil Aviation, Mohamed Farah Nuh, has announced that the national carrier, Somali Airlines, will resume flights on December 10, 2026, following a hiatus of more than 35 years. The Minister stated that preparations for the airline&#8217;s reactivation are underway"
+    },
+    {
+      "id": "n_130e7ec87b",
+      "type": "news",
+      "title": "President Museveni accepts invitation to visit Somalia following talks with Hassan Sheikh",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/president-museveni-accepts-invitation-to-visit-somalia-following-talks-with-hassan-sheikh/",
+      "date": "2026-11-24",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Somali President Hassan Sheikh Mohamud and his Ugandan counterpart, Yoweri Kaguta Museveni, discussed the political conflict in Somalia, calling for strengthened cooperation between the Federal Government, the regional states, and other political stakeholders. A joint communiqué issued following Pre"
+    },
+    {
+      "id": "n_b3f441b56f",
+      "type": "news",
+      "title": "The Somali government Announces that 285 Al-Shabaab members, including commanders, have been killed in military operations.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/the-somali-government-announces-that-285-al-shabaab-members-including-commanders-have-been-killed-in-military-operations/",
+      "date": "2026-11-23",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Military"
+      ],
+      "excerpt": "The Somali government has announced that 285 members of the Al-Shabaab group—including 12 senior commanders and key figures within the group’s leadership—were killed during planned military operations in the Daynuunay area of ​​the Bay region over the past few days. Minister of Defense Ahmed Moallim"
+    },
+    {
+      "id": "n_24d7fc9436",
+      "type": "news",
+      "title": "Commander of the Ugandan Land Forces inspects the withdrawal plan for UPDF troops in Somalia",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/commander-of-the-ugandan-land-forces-inspects-the-withdrawal-plan-for-updf-troops-in-somalia/",
+      "date": "2026-11-23",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "The Commander of the Uganda Land Forces, Brigadier General Kayanja Muhanga, visited Ugandan troops operating in Somalia—who are part of the African Union Support and Stabilization Mission in Somalia (AUSSOM)—to assess the progress of the troop withdrawal plan, the status of ongoing operations, and t"
+    },
+    {
+      "id": "n_13202c79f0",
+      "type": "news",
+      "title": "ISIS and Al-Shabaab carry out attacks and explosions in areas within Puntland",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/isis-and-al-shabaab-carry-out-attacks-and-explosions-in-areas-within-puntland/",
+      "date": "2026-11-23",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Puntland"
+      ],
+      "excerpt": "An attack carried out by the Islamic State (Daesh) group around midnight last night on a Golis Telecommunications facility in the Sheebaab area of ​​the Bari region resulted in the deaths of four people, including two company employees and two soldiers. The targeted facility was completely engulfed "
+    },
+    {
+      "id": "n_9905686743",
+      "type": "news",
+      "title": "Somaliland Says that U.S. recognition could lead to a diplomatic shift similar to that of Kosovo.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/somaliland-says-that-u-s-recognition-could-lead-to-a-diplomatic-shift-similar-to-that-of-kosovo/",
+      "date": "2026-11-22",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Israel"
+      ],
+      "excerpt": "Somaliland’s representative to Israel, Dr. Mohamed Haji, stated that if the United States were to recognize Somaliland’s independence, it could trigger a diplomatic shift similar to the one seen in the case of Kosovo—where other nations subsequently felt emboldened to extend their own recognition. “"
+    },
+    {
+      "id": "n_39dad5b334",
+      "type": "news",
+      "title": "Shipping, refining, and a deal with Dangote: Djibouti ports get ready to play in the big league",
+      "source": "Africa Report",
+      "url": "https://www.theafricareport.com/438513/shipping-refining-and-a-deal-with-dangote-djibouti-ports-gets-ready-to-play-in-the-big-league/",
+      "date": "2026-12-04",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Djibouti",
+        "Security",
+        "Maritime"
+      ],
+      "excerpt": "Djibouti’s ports are flourishing despite the region’s geopolitical and security turmoil, says DPFZA chairman Aboubaker Omar Hadi, who has signed a $660m partnership with Ethiopia and Dangote to build a game-changer oil terminal and pipeline."
+    },
     {
       "id": "n_2b05d665cc",
       "type": "news",
@@ -4163,185 +4353,6 @@
         "Maritime"
       ],
       "excerpt": "There have been new reports of Iranian support for the Houthis in Yemen amid a wave of attacks on Saudi cities."
-    },
-    {
-      "id": "n_1b6346f50b",
-      "type": "news",
-      "title": "Somalia president rejects opposition calls for consensus-based election",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-president-rejects-opposition-consensus-election/",
-      "date": "2026-10-17",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Elections",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia&#8217;s President Hassan Sheikh Mohamud has rejected calls for negotiations with opposition leaders over the country&#8217;s upcoming elections, insisting that his government&#8217;s plans will proceed as intended. Speaking on Thursday night, Mr Mohamud sai"
-    },
-    {
-      "id": "n_cd3bf50496",
-      "type": "news",
-      "title": "Somalia’s government loses all major Bay towns but Baidoa to Laftagaren",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-government-loses-bay-region-towns-baidoa-laftagaren/",
-      "date": "2026-10-17",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia’s federal government has lost all major towns in Bay region except Baidoa to forces of former Southwest leader Abdiasis Laftagaren, in a speedy counter-offensive that has unexpectedly reversed the gains it made in an offensive in March, when it toppled him "
-    },
-    {
-      "id": "n_4af1cacc8b",
-      "type": "news",
-      "title": "SOMALILAND:Uncover the Archeology of Peace",
-      "source": "Somaliland Sun",
-      "url": "https://somalilandsun.com/somalilanduncover-the-archeology-of-peace/",
-      "date": "2026-10-18",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland"
-      ],
-      "excerpt": "SOMALILANDSUN: Uncover the Archeology of Peace This Black History Month, we are spotlighting the work of National Geographic Explorer Professor Sada Mire (Sada Mire) and her groundbreaking work on the Archaeology of Peace. &#160; Much of archaeology has traditionally focused on conflict, conquest an"
-    },
-    {
-      "id": "n_1306311af3",
-      "type": "news",
-      "title": "Sheikh Sharif: “The fate of Somalia does not rest in the hands of any single individual.”",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/sheikh-sharif-the-fate-of-somalia-does-not-rest-in-the-hands-of-any-single-individual/",
-      "date": "2026-10-18",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Former Somali President Sharif Sheikh Ahmed has expressed deep concern regarding the country’s political situation, accusing the Federal Government of insisting on an electoral process that lacks consensus. This comes amid intensifying political friction concerning the expiration of the mandates of "
-    },
-    {
-      "id": "n_bdda7c22fb",
-      "type": "news",
-      "title": "IATA Senior Leadership Arrives in Mogadishu for a Historic Visit",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/iata-senior-leadership-arrives-in-mogadishu-for-a-historic-visit/",
-      "date": "2026-10-17",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Mogadishu",
-        "Maritime"
-      ],
-      "excerpt": "Kamil H. Al-Awadhi, the Regional Vice President for Africa and the Middle East at the International Air Transport Association (IATA), arrived in the capital, Mogadishu, today leading a delegation on an official visit. This visit is historic, as it marks the first time Somalia has hosted a high-level"
-    },
-    {
-      "id": "n_96b6dfe998",
-      "type": "news",
-      "title": "Somaliland’s Minister of Agriculture Launches World Food Day Commemoration in Borama",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/somalilands-minister-of-agriculture-launches-world-food-day-commemoration-in-borama/",
-      "date": "2026-10-17",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "The Minister of Agricultural Development for the Republic of Somaliland, Adan Geedi Qayad, launched the commemoration of World Food Day in the city of Borama today. He stated that the government is strengthening domestic production to reduce reliance on imported food. The Minister highlighted the im"
-    },
-    {
-      "id": "n_d2495b9e26",
-      "type": "news",
-      "title": "Somaliland House of Representatives Begins Debate on National Press Law",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/somaliland-house-of-representatives-begins-debate-on-national-press-law/",
-      "date": "2026-10-17",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland"
-      ],
-      "excerpt": "The House of Representatives of the Republic of Somaliland has begun deliberations on the National Press Law—a piece of legislation that has been pending before the House for some time. The First Deputy Speaker of the House, Mr. Said Farah Mirre Giire, urged the members to produce a law that will be"
-    },
-    {
-      "id": "n_5dd729d8b8",
-      "type": "news",
-      "title": "President Hassan Sheikh Pays an Inspection Visit to the Oil-Drilling Vessel Çağrı Bey",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/president-hassan-sheikh-pays-an-inspection-visit-to-the-oil-drilling-vessel-cagri-bey/",
-      "date": "2026-10-17",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "The President of the Federal Republic of Somalia, Mr. Hassan Sheikh Mohamud, conducted a working visit to the oil-drilling vessel *Çağrı Bey*, which is currently operating in Somali waters. During the visit, the President met with the vessel’s experts and officials, who briefed him on the work compl"
-    },
-    {
-      "id": "n_a6bde74882",
-      "type": "news",
-      "title": "Galmudug: New parliament sworn in, interim speaker elected",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/galmudug-new-parliament-sworn-in-interim-speaker-elected/",
-      "date": "2026-10-17",
-      "region": "Somalia",
-      "tags": [
-        "Galmudug"
-      ],
-      "excerpt": "The new members of the Galmudug State Parliament have been sworn in. Mohamed Sheikh Ahmed has assumed interim leadership of the parliament, as he is the oldest member of the 89-seat assembly. Mohamed Sheikh Ahmed will hold this position on a temporary basis until the permanent parliamentary leadersh"
-    },
-    {
-      "id": "n_40155d12e0",
-      "type": "news",
-      "title": "Kenya Confirms Third Ebola Case, Found in a Relative of the First Two Patients",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/kenya-confirms-third-ebola-case-found-in-a-relative-of-the-first-two-patients/",
-      "date": "2026-10-17",
-      "region": "Kenya",
-      "tags": [
-        "Kenya",
-        "Maritime"
-      ],
-      "excerpt": "Kenya’s Ministry of Health confirmed on Friday a third case of Ebola in a 65-year-old woman who is a close relative of the two previously identified individuals, as reported by the news agency Reuters. The Ministry stated that the woman had been under quarantine since October 6. After developing a f"
-    },
-    {
-      "id": "n_d01a3cf74e",
-      "type": "news",
-      "title": "Former President of South West State says they have taken control of four districts in the Bay region.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/former-president-of-south-west-state-says-they-have-taken-control-of-four-districts-in-the-bay-region/",
-      "date": "2026-10-17",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "The former President of South West State of Somalia, Abdiaziz Hassan Mohamed (Lafta-gareen), stated that forces loyal to him have taken control of four districts and other areas within the Bay region, following operations and fighting that occurred in those locations over the past few days. In a pre"
-    },
-    {
-      "id": "n_19fc0cc777",
-      "type": "news",
-      "title": "Fighting intensifies across Yemen as humanitarian crisis deepens",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/10/18/fighting-intensifies-across-yemen-as-humanitarian-crisis-deepens?traffic_source=rss",
-      "date": "2026-10-18",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Clashes between Yemeni forces and Houthis cause casualties on both sides as aid agencies warn of humanitarian crisis."
-    },
-    {
-      "id": "n_642d3318c3",
-      "type": "news",
-      "title": "Houthis release 159 people under ICRC watch",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-release-159-people-under-amnesty-under-icrc-watch",
-      "date": "2026-10-18",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Houthis release 159 people under ICRC watch \n\n    \n    \n\n        \n    \n                The International Committee of the Red Cross (ICRC) has said that Houthi authorities have released 159 people&nbsp;who were detained in connection with the ongoing fighting in the country.\n\nIn a statement, ICRC sa"
     }
   ],
   "articles": [
