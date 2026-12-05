@@ -1,6 +1,326 @@
 {
-  "last_updated": "2026-12-04T14:18:04.942087+00:00",
+  "last_updated": "2026-12-05T15:11:58.428042+00:00",
   "news": [
+    {
+      "id": "n_d72f21fd6d",
+      "type": "news",
+      "title": "114 Somali notables warn of state collapse in manifesto echoing 1990 appeal to Siad Barre",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/114-somali-notables-warn-state-collapse-manifesto-echoes-1990-siad-barre/",
+      "date": "2026-12-05",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; On the eve of a court-imposed deadline that has already slipped past without agreement, 114 of Somalia’s most respected voices have placed their names on a single document titled Dareen Qaran — “National Concern.” The appeal, widely called Manifesto II, warns that "
+    },
+    {
+      "id": "n_a147445fb6",
+      "type": "news",
+      "title": "Somali president arrives in Doha after Saudi Red Sea summit cancelled",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/somali-president-arrives-doha-saudi-red-sea-summit-cancelled/",
+      "date": "2026-12-05",
+      "region": "Somalia",
+      "tags": [
+        "Red Sea",
+        "African Union",
+        "Mogadishu",
+        "Maritime"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somali President Hassan Sheikh Mohamud arrived in the Qatari capital on Friday for the 24th Doha Forum, a two-day gathering of global leaders opening today under the theme “Redefining Global Trust,” in a visit that follows the reported cancellation of a Red Sea coa"
+    },
+    {
+      "id": "n_aa382bb886",
+      "type": "news",
+      "title": "Federal Claims That the Tigray War Is Over May Yet Again Prove Premature",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/03/federal-claims-that-the-tigray-war-is-over-may-yet-again-prove-premature/?utm_source=rss&utm_medium=rss&utm_campaign=federal-claims-that-the-tigray-war-is-over-may-yet-again-prove-premature",
+      "date": "2026-12-03",
+      "region": "Ethiopia",
+      "tags": [
+        "Tigray",
+        "TPLF",
+        "Ethiopia"
+      ],
+      "excerpt": "War fatigue has weakened the TPLF, but the grievances driving conflict remain.\nThe post Federal Claims That the Tigray War Is Over May Yet Again Prove Premature appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_7bdaef64bf",
+      "type": "news",
+      "title": "Ethiopia’s Sudan Initiative Shows the Limits of Its Diplomatic Credibility",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/01/ethiopias-sudan-initiative-shows-the-limits-of-its-diplomatic-credibility/?utm_source=rss&utm_medium=rss&utm_campaign=ethiopias-sudan-initiative-shows-the-limits-of-its-diplomatic-credibility",
+      "date": "2026-12-01",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Military"
+      ],
+      "excerpt": "Accusations of military involvement have undermined Addis Ababa’s bid to broker peace.\nThe post Ethiopia’s Sudan Initiative Shows the Limits of Its Diplomatic Credibility appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_0023b1ae8b",
+      "type": "news",
+      "title": "Ethiopia Needs Political Reconciliation, Not Another Military Victory",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/11/24/ethiopia-needs-political-reconciliation-not-another-military-victory/?utm_source=rss&utm_medium=rss&utm_campaign=ethiopia-needs-political-reconciliation-not-another-military-victory",
+      "date": "2026-11-23",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Military"
+      ],
+      "excerpt": "What Tibor Nagy’s insights reveal about Ethiopia’s political choices.\nThe post Ethiopia Needs Political Reconciliation, Not Another Military Victory appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_6c28e911a0",
+      "type": "news",
+      "title": "The TPLF’s Setbacks Do Not Determine Tigray’s Political Future",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/11/21/the-tplfs-setbacks-do-not-determine-tigrays-political-future/?utm_source=rss&utm_medium=rss&utm_campaign=the-tplfs-setbacks-do-not-determine-tigrays-political-future",
+      "date": "2026-11-21",
+      "region": "Ethiopia",
+      "tags": [
+        "Tigray",
+        "TPLF",
+        "Ethiopia"
+      ],
+      "excerpt": "The TPLF's Setbacks Do Not Determine Tigray's Political Future\nThe post The TPLF&#8217;s Setbacks Do Not Determine Tigray&#8217;s Political Future appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_1c72ab2757",
+      "type": "news",
+      "title": "The Excuse Is the Tell in the Violence Against Amhara Civilians",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/11/04/the-excuse-is-the-tell-in-the-violence-against-amhara-civilians/?utm_source=rss&utm_medium=rss&utm_campaign=the-excuse-is-the-tell-in-the-violence-against-amhara-civilians",
+      "date": "2026-11-04",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Claims of self-defense risk concealing possible genocide.\nThe post The Excuse Is the Tell in the Violence Against Amhara Civilians appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_306634ba21",
+      "type": "news",
+      "title": "Tsadkan’s “Reforms” Have Fragmented Tigray’s Unity",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/10/22/tsadkans-reforms-have-fragmented-tigrays-unity/?utm_source=rss&utm_medium=rss&utm_campaign=tsadkans-reforms-have-fragmented-tigrays-unity",
+      "date": "2026-10-22",
+      "region": "Ethiopia",
+      "tags": [
+        "Tigray",
+        "TPLF",
+        "Ethiopia"
+      ],
+      "excerpt": "A campaign against the TPLF undermined Tigray’s unity while its people’s urgent needs went unmet.\nThe post Tsadkan’s “Reforms” Have Fragmented Tigray’s Unity appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_af66ae3958",
+      "type": "news",
+      "title": "Ethiopia’s Intellectual Crisis Begins With a Culture of Conformity",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/10/19/ethiopias-intellectual-crisis-begins-with-a-culture-of-conformity/?utm_source=rss&utm_medium=rss&utm_campaign=ethiopias-intellectual-crisis-begins-with-a-culture-of-conformity",
+      "date": "2026-10-19",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "A rejoinder to Mengistu Weldemariam and Girma Berhanu\nThe post Ethiopia’s Intellectual Crisis Begins With a Culture of Conformity appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_f414e62228",
+      "type": "news",
+      "title": "Tigray’s Liberation Must End in Freedom",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/09/30/tigrays-liberation-must-end-in-freedom-2/?utm_source=rss&utm_medium=rss&utm_campaign=tigrays-liberation-must-end-in-freedom-2",
+      "date": "2026-09-30",
+      "region": "Ethiopia",
+      "tags": [
+        "Tigray",
+        "Ethiopia"
+      ],
+      "excerpt": "Liberation secured survival while leaving Tigray’s political order unfinished.\nThe post Tigray’s Liberation Must End in Freedom appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_82416ad33b",
+      "type": "news",
+      "title": "The Error in Tsmido’s Trial and Error",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/09/17/the-error-in-tsmidos-trial-and-error/?utm_source=rss&utm_medium=rss&utm_campaign=the-error-in-tsmidos-trial-and-error",
+      "date": "2026-09-17",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Why Ethiopia’s emerging anti-Abiy alignment cannot defer what comes next\nThe post The Error in Tsmido’s Trial and Error appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_24f880d482",
+      "type": "news",
+      "title": "The End of Secession, The Dawn of Presidency: Power, Land and Identity in Ethiopia’s New Social Contract",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/53901/",
+      "date": "2026-12-05",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Inside the grand chamber of the House of Peoples’ Representatives on Thursday, the atmosphere broke into prolonged, standing ovations as lawmakers’ faces lit up with relief and jubilation upon ratifying Constitutional Amendment No. 1/2019 (EC). Following a closed-door joint session of Ethiopia’s two"
+    },
+    {
+      "id": "n_fb2fa1b22f",
+      "type": "news",
+      "title": "IMF Begins Ethiopia’s Sixth Programme Review Talks after Missing November Timeline",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/53898/",
+      "date": "2026-12-05",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Executive Board approval expected in early 2027 The International Monetary Fund (IMF) has commenced discussions with the Ethiopian government on the sixth review of its Extended Credit Facility (ECF) programme, after missing the November timeline previously targeted for the start of negotiations. An"
+    },
+    {
+      "id": "n_c1d1a43ea4",
+      "type": "news",
+      "title": "US Lawmaker Proposes Trade, Mineral Deals to Curb Horn of Africa Conflicts",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/53895/",
+      "date": "2026-12-05",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Eritrea"
+      ],
+      "excerpt": "A United States lawmaker has introduced a coordinated package of three bills in the House of Representatives seeking to tie bilateral agricultural and critical mineral partnerships with Ethiopia, Eritrea, and Sudan directly to measurable progress on peace, regional stability, and civilian protection"
+    },
+    {
+      "id": "n_2cc7e1a720",
+      "type": "news",
+      "title": "Ethiopia Restricts Inland Waterway Trade to Locally Registered Vessels",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/53892/",
+      "date": "2026-12-05",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Ethiopia has barred foreign-registered vessels from conducting commercial activities on its inland waterways and tightened restrictions on operating rented boats under a sweeping regulatory framework issued by the Ministry of Logistics. Signed by Minister Sadat Nesha Areba and registered by the Mini"
+    },
+    {
+      "id": "n_f8a7a9f87a",
+      "type": "news",
+      "title": "A New Chapter, An Uncharted Path: Making Ethiopia’s Constitutional Reform Work",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/53889/",
+      "date": "2026-12-05",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "The Ethiopian state, a nation defined by its profound historical depth and the complexity of its diverse tapestry, has reached a critical juncture. On December 3, 2026, a joint session of Ethiopia’s House of Peoples&#8217; Representatives and House of Federation enacted a series of historic amendmen"
+    },
+    {
+      "id": "n_0a42ef73d3",
+      "type": "news",
+      "title": "Foreign Powers Vie for Africa’s Resources as Horn Corridors Become Geopolitical Flashpoint: Tana Forum Report",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/53887/",
+      "date": "2026-12-05",
+      "region": "Ethiopia",
+      "tags": [
+        "Military",
+        "Security",
+        "Maritime"
+      ],
+      "excerpt": "Foreign powers are intensifying their competition for access to Africa’s strategic resources and markets, with the rivalry increasingly extending into security partnerships, military technology, and critical trade infrastructure, according to a report by the Tana Forum Secretariat. The United States"
+    },
+    {
+      "id": "n_518b05fba4",
+      "type": "news",
+      "title": "Sudan Ceasefire Talks Hit Impasse after UAE Pulls Out of Quad Mediation Bloc",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/53885/",
+      "date": "2026-12-05",
+      "region": "Ethiopia",
+      "tags": [
+        "African Union"
+      ],
+      "excerpt": "Sudan peace efforts face a major setback after the United Arab Emirates abruptly withdrew from the four-nation ‘Quad’ mediation group, fracturing the primary international forum tasked with ending the country’s civil war and deepening geopolitical fault lines across the Horn of Africa and the Red Se"
+    },
+    {
+      "id": "n_9934a725d2",
+      "type": "news",
+      "title": "State policy Bank Prepares Trio of Market-Based Bonds as Mandatory Bank Purchases End",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/53882/",
+      "date": "2026-12-05",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "The Development Bank of Ethiopia (DBE) is preparing to issue three debt instruments—a Sharia-compliant Sukuk, a conventional plain-vanilla bond, and a green and sustainable bond—as the state-owned policy lender pivots to market-based financing following the expiry of a central bank rule that compell"
+    },
+    {
+      "id": "n_fe9a0d067f",
+      "type": "news",
+      "title": "State-Owned Educational Materials Producer Pledges Building for 70 Million Birr Credit",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/53879/",
+      "date": "2026-12-05",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "African Union"
+      ],
+      "excerpt": "The Educational Materials Production and Distribution Enterprise (EMPDE), a state-owned textbook and educational supplies manufacturer, has pledged its building as collateral to secure an overdraft facility of up to 70 million Birr from the Commercial Bank of Ethiopia (CBE), according to its audited"
+    },
+    {
+      "id": "n_665e6aba2c",
+      "type": "news",
+      "title": "Ethiopia’s Revised GDP Set to Reshape Sectoral Priorities, Fiscal Strategy",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/53877/",
+      "date": "2026-12-05",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Ethiopia has finally reset the measuring stick for its economy, revising its Gross Domestic Product (GDP) base year last month after allowing the previous benchmark to run for nearly a decade—almost twice the internationally recommended interval. The exercise lifted measured nominal GDP by 59.21 per"
+    },
+    {
+      "id": "n_c4cd31ae61",
+      "type": "news",
+      "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
+      "date": "2026-12-05",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "Maritime"
+      ],
+      "excerpt": "Shipping through the Bab al-Mandeb strait at its highest point since December 2023 despite continued conflict in Yemen"
+    },
+    {
+      "id": "n_f52fbdd90e",
+      "type": "news",
+      "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+      "date": "2026-12-05",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "Red Sea",
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom."
+    },
     {
       "id": "n_b1ae249d99",
       "type": "news",
@@ -4024,335 +4344,6 @@
         "Maritime"
       ],
       "excerpt": "Smoke seen rising near airport in Aden as Houthis say they attacked a military camp with a ballistic missile."
-    },
-    {
-      "id": "n_6e290448b8",
-      "type": "news",
-      "title": "Saudi-led coalition reports heavy fighting with Houthis in southwestern Yemen",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-reports-heavy-fighting-houthis-southwestern-yemen",
-      "date": "2026-10-21",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "Saudi-led coalition reports heavy fighting with Houthis in southwestern Yemen\n\n    \n    \n\n        \n    \n                The Saudi-led coalition says its forces are battling the Houthis in Kahboub, in southwestern Yemen.\n\nA coalition spokesperson said troops were trying to repel a large-scale attack "
-    },
-    {
-      "id": "n_2359883b6f",
-      "type": "news",
-      "title": "Missile targets Aden airport as Houthis claim strike on coalition site",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/missile-targets-aden-airport-houthis-claim-strike-coalition-site",
-      "date": "2026-10-21",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Military",
-        "Maritime"
-      ],
-      "excerpt": "Missile targets Aden airport as Houthis claim strike on coalition site\n\n    \n    \n\n        \n    \n                Houthi armed forces spokesman Yahya Saree said the group fired a ballistic missile at the Saudi-led coalition’s “military operation room at the Badr Camp in Aden with a ballistic missile”"
-    },
-    {
-      "id": "n_83eb43737a",
-      "type": "news",
-      "title": "Morning update",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-647",
-      "date": "2026-10-21",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Morning update\n\n    \n    \n\n        \n    \n                Good morning Middle East Eye readers,\n\nHere are the latest developments:&nbsp;\n\n\n\t\n\tThe UK is set to deploy Royal Air Force Typhoon fighter jets to Saudi Arabia as a form of protection against Houthi attacks. According to the British governmen"
-    },
-    {
-      "id": "n_cae06f789f",
-      "type": "news",
-      "title": "UK to deploy fighter jets, military advisers to Saudi Arabia as defence from Houthi attacks",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-deploy-fighter-jets-military-advisers-saudi-arabia-defence-houthi",
-      "date": "2026-10-21",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Military"
-      ],
-      "excerpt": "UK to deploy fighter jets, military advisers to Saudi Arabia as defence from Houthi attacks\n\n    \n    \n\n        \n    \n                The UK is set to deploy Royal Air Force Typhoon fighter jets to Saudi Arabia as a form of protection against Houthi attack.\n\nAccording to the British government annou"
-    },
-    {
-      "id": "n_7d6d2bcae4",
-      "type": "news",
-      "title": "Saudi attacks on boats in Yemen's Taiz kills eight fishermen",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-attacks-boats-yemens-taiz-kills-eight-fishermen",
-      "date": "2026-10-21",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Saudi attacks on boats in Yemen's Taiz kills eight fishermen\n\n    \n    \n\n        \n    \n                The Sanaa-based Ministry of Health and Environment announced that Saudi strikes targeting&nbsp;boats off the coast of al-Kadha in the&nbsp;Taiz Governorate killed&nbsp;eight fishermen.\n\nThe Houthi-"
-    },
-    {
-      "id": "n_bd7321312c",
-      "type": "news",
-      "title": "Houthi media report more air strikes on Taiz",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-media-report-more-air-strikes-taiz",
-      "date": "2026-10-20",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "Maritime"
-      ],
-      "excerpt": "Houthi media report more air strikes on Taiz\n\n    \n    \n\n        \n    \n                Three air strikes targeted the al-Nashma area in the al-Ma’afer district of Yemen's Taiz, according to reporting by Al Jazeera Arabic, citing media outlets affiliated with the Houthis."
-    },
-    {
-      "id": "n_8369427454",
-      "type": "news",
-      "title": "Somalia parliament speaker accuses Kenya of harbouring terrorists",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-parliament-speaker-accuses-kenya-harbouring-terrorists/",
-      "date": "2026-10-19",
-      "region": "Somalia",
-      "tags": [
-        "Kenya",
-        "Somalia",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia’s parliament speaker, Abdulkadir Mohamed Nur, on Sunday accused Kenya of harbouring terrorists, as Mogadishu appears angry with neighbouring countries following rebel advances in Southwest state. Nur said the federal government should ask Nairobi why Kenya "
-    },
-    {
-      "id": "n_b7b2af8ef8",
-      "type": "news",
-      "title": "Somalia angry as Ethiopia refuses to intervene in South West State conflict",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-angry-ethiopia-refuses-intervene-south-west-state/",
-      "date": "2026-10-19",
-      "region": "Somalia",
-      "tags": [
-        "Ethiopia",
-        "Somalia",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia’s federal government is furious with Ethiopia for refusing to intervene in the conflict in South West State, where Mogadishu lost five strategic towns in a week to the forces of former state leader Abdiasis Laftagaren. Mogadishu asked the commanders of Ethi"
-    },
-    {
-      "id": "n_970d56e4a8",
-      "type": "news",
-      "title": "GALGALA: Puntland forces shot and killed two members of the Al-Shabaab group.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/galgala-puntland-forces-shot-and-killed-two-members-of-the-al-shabaab-group/",
-      "date": "2026-10-20",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Security",
-        "Puntland"
-      ],
-      "excerpt": "The Puntland Defense Forces have killed two members of the terrorist group Al-Shabaab who were hiding in the Cal Madow mountain range in the Bari region, specifically in the vicinity of the Galgala area. Puntland security agencies confirmed that, during a planned operation, the forces shot and kille"
-    },
-    {
-      "id": "n_4e9a0d1015",
-      "type": "news",
-      "title": "Somali Future Council warns against one-sided elections",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/somali-future-council-warns-against-one-sided-elections/",
-      "date": "2026-10-20",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Elections",
-        "Governance"
-      ],
-      "excerpt": "The Somali Future Council has explicitly opposed the direction of the country’s electoral plans, accusing President Hassan Sheikh Mohamud of taking unilateral actions that could jeopardize national unity, the federal system, and the future of governance in Somalia. In a press release, the Council ex"
-    },
-    {
-      "id": "n_f41cb895ea",
-      "type": "news",
-      "title": "Somalia reinstates the IATA-BSP international airline ticketing system.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/somalia-reinstates-the-iata-bsp-international-airline-ticketing-system/",
-      "date": "2026-10-19",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Maritime"
-      ],
-      "excerpt": "Somalia’s Minister of Transport and Civil Aviation stated that the restoration of the IATA-BSP (Billing and Settlement Plan)—an international airline ticketing system—marks a significant step toward developing the aviation business and strengthening financial transparency in the country. The Ministe"
-    },
-    {
-      "id": "n_7c97fe29a7",
-      "type": "news",
-      "title": "Whose Land, Whose Life? Tigray and the Limits of Ethno-territorialism",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53547/",
-      "date": "2026-10-20",
-      "region": "Ethiopia",
-      "tags": [
-        "Tigray",
-        "African Union"
-      ],
-      "excerpt": "By Tsegaye Nega (PhD) Ethno-territorialism seeks to make ethnic identity and territorial space coincide. It identifies particular territories as belonging to particular ethnic collectivities and makes that association a basis for political authority. The promise is that a people can overcome dominat"
-    },
-    {
-      "id": "n_ae0fb2ed30",
-      "type": "news",
-      "title": "“Conflict Should Never Be the First Option” : US Ambassador Ervin Massinga on Peace, Regional Ties and the Path Forward",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53537/",
-      "date": "2026-10-19",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "US Ambassador to Ethiopia Ervin J. Massinga has established himself as one of the most active diplomats on the ground, engaging extensively with political actors, civil society, and citizens across Ethiopia’s diverse regions. His tenure has been marked by a hands-on approach to monitoring local real"
-    },
-    {
-      "id": "n_9629f2a84c",
-      "type": "news",
-      "title": "Ethio Telecom Names Tariku Demissie Acting CEO",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53527/",
-      "date": "2026-10-18",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "The Board of Directors of Ethio Telecom has appointed Tariku Demissie as the company’s new acting CEO. The move follows Frehiwot Tamiru’s recent appointment as Minister of Innovation and Technology. Frehiwot had led the state-owned telecom giant for the past eight years. Tariku previously served as "
-    },
-    {
-      "id": "n_6cec2c03a9",
-      "type": "news",
-      "title": "Rubio Urges Restraint as Ethiopia-Eritrea Tensions Risk Wider Regional War",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53521/",
-      "date": "2026-10-18",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Eritrea",
-        "Military",
-        "Maritime"
-      ],
-      "excerpt": "US Secretary of State Marco Rubio warned that rising military tensions between Ethiopia and Eritrea could escalate into a broader regional war, urging the Ethiopian government to exercise restraint amid renewed fighting in the north. Speaking to reporters at Joint Base Andrews, Rubio addressed growi"
-    },
-    {
-      "id": "n_a7a6ef61da",
-      "type": "news",
-      "title": "Battle for comeback: KQ’s cash crunch vs SAA’s governance woes – who will fly higher?",
-      "source": "Africa Report",
-      "url": "https://www.theafricareport.com/433843/battle-for-comeback-kqs-cash-crunch-vs-saas-governance-woes-who-will-fly-higher/",
-      "date": "2026-10-19",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Kenya",
-        "Governance"
-      ],
-      "excerpt": "Kenya Airways and South African Airways are charting contrasting, fragile paths to financial viability while racing to attract strategic investors under the shadow of Ethiopian Airlines."
-    },
-    {
-      "id": "n_ae2c98a072",
-      "type": "news",
-      "title": "The human cost of surging US air strikes in Somalia",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/10/20/us-air-strikes-surge-in-somalia-as-families-seek-answers?traffic_source=rss",
-      "date": "2026-10-20",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Families recount deaths, injuries and displacement as Trump accelerates US strikes against armed groups in Somalia."
-    },
-    {
-      "id": "n_0bb9bc4599",
-      "type": "news",
-      "title": "Somalia police enter Hormuud headquarters in Mogadishu amid Southwest state tensions",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-police-enter-hormuud-headquarters-mogadishu/",
-      "date": "2026-10-18",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Mogadishu",
-        "Maritime"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia&#8217;s police entered two Hormuud company premises in Mogadishu on Sunday, including its headquarters in Bakara Market and its main management headquarters on the road leading to the airport, with investigations under way under a court warrant, Somali Stre"
-    },
-    {
-      "id": "n_25af1c9036",
-      "type": "news",
-      "title": "Somaliland Medical Association Issues Warning Regarding Ebola and Urges Public Vigilance",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/somaliland-medical-association-issues-warning-regarding-ebola-and-urges-public-vigilance/",
-      "date": "2026-10-19",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "African Union"
-      ],
-      "excerpt": "The Somaliland Medical Association (SLMA) has issued a health alert regarding Ebola, urging the public to exercise heightened vigilance and to follow the health guidelines provided by the relevant authorities. In a press release issued on October 18, 2026—calling for vigilance against Ebola and the "
-    },
-    {
-      "id": "n_fb08a90e4c",
-      "type": "news",
-      "title": "Galmudug elects parliament speaker and his two deputies",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/galmudug-elects-parliament-speaker-and-his-two-deputies/",
-      "date": "2026-10-18",
-      "region": "Somalia",
-      "tags": [
-        "Galmudug"
-      ],
-      "excerpt": "The House of Representatives of the Galmudug Regional State has elected Hussein Mohamed Nur as Speaker of the Parliament, while Abdirisaaq Ahmed Ali and Mursal Abdi Adan were elected as the First and Second Deputy Speakers, respectively. Hussein Mohamed Nur secured the position of Speaker by receivi"
-    },
-    {
-      "id": "n_0014b5cc4a",
-      "type": "news",
-      "title": "Ethiopia’s Intellectual Crisis Begins With a Culture of Conformity",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/10/19/ethiopias-intellectual-crisis-begins-with-a-culture-of-conformity/?utm_source=rss&utm_medium=rss&utm_campaign=ethiopias-intellectual-crisis-begins-with-a-culture-of-conformity&utm_source=rss&utm_medium=rss&utm_campaign=ethiopias-intellectual-crisis-begins-with-a-culture-of-conformity",
-      "date": "2026-10-19",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "A rejoinder to Mengistu Weldemariam and Girma Berhanu\nThe post Ethiopia’s Intellectual Crisis Begins With a Culture of Conformity appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_b737919a24",
-      "type": "news",
-      "title": "#ትሰማ Unmasks a Power Struggle Over Culture in Ethiopia",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/09/01/%e1%89%b5%e1%88%b0%e1%88%9b-unmasks-a-power-struggle-over-culture-in-ethiopia/?utm_source=rss&utm_medium=rss&utm_campaign=%25e1%2589%25b5%25e1%2588%25b0%25e1%2588%259b-unmasks-a-power-struggle-over-culture-in-ethiopia&utm_source=rss&utm_medium=rss&utm_campaign=%25e1%2589%25b5%25e1%2588%25b0%25e1%2588%259b-unmasks-a-power-struggle-over-culture-in-ethiopia",
-      "date": "2026-09-01",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "A campaign against gender violence ignites a wider cultural debate.\nThe post #ትሰማ Unmasks a Power Struggle Over Culture in Ethiopia appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_6b34bce302",
-      "type": "news",
-      "title": "Iran support for Houthis probed as Yemen war re-erupts and Saudi cities hit",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/10/19/iran-support-for-houthis-probed-as-yemen-war-re-erupts-and-saudi-cities-hit?traffic_source=rss",
-      "date": "2026-10-19",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "There have been new reports of Iranian support for the Houthis in Yemen amid a wave of attacks on Saudi cities."
     }
   ],
   "articles": [
