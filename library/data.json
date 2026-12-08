@@ -1,6 +1,236 @@
 {
-  "last_updated": "2026-12-07T18:25:09.941078+00:00",
+  "last_updated": "2026-12-08T17:38:42.533333+00:00",
   "news": [
+    {
+      "id": "n_0dc8c28cde",
+      "type": "news",
+      "title": "UN halts all humanitarian flights to and from Baidoa",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/un-halts-all-humanitarian-flights-to-and-from-baidoa",
+      "date": "2026-12-08",
+      "region": "Somalia",
+      "tags": [
+        "Security"
+      ],
+      "excerpt": "UNHAS has stopped all flights to and from Baidoa, the capital of Bay region, as security conditions and tensions in the city worsen."
+    },
+    {
+      "id": "n_3138700619",
+      "type": "news",
+      "title": "Analysis: What Türkiye's Baidoa denial says, and what it leaves out",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/opinions/analysis-what-turkiyes-baidoa-denial-says-and-what-it-leaves-out",
+      "date": "2026-12-08",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Diplomacy"
+      ],
+      "excerpt": "Ankara says its F-16s did not strike Baidoa. Its statement does not address the wider questions about Turkish air power, Turkish-trained troops and Turkish diplomacy in Somalia's political conflict."
+    },
+    {
+      "id": "n_438b1ecb40",
+      "type": "news",
+      "title": "Laftagareen forces seize Somali army's 60th Division in Baidoa",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/laftagareen-forces-seize-somali-armys-60th-division-in-baidoa",
+      "date": "2026-12-08",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "The forces captured large quantities of weapons and vehicles that Turkey had supplied to Hassan Sheikh, the expired-term president."
+    },
+    {
+      "id": "n_d1c135219a",
+      "type": "news",
+      "title": "Residents gather in Baidoa streets as Laftagareen expected back",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/residents-gather-in-baidoa-streets-as-laftagareen-expected-back",
+      "date": "2026-12-08",
+      "region": "Somalia",
+      "tags": [
+        "Maritime"
+      ],
+      "excerpt": "New video shows crowds out on the streets of Baidoa after reports that forces loyal to Laftagareen, the ousted South West leader, took most of the city, as preparations are under way for the handover of the South West presidency."
+    },
+    {
+      "id": "n_e114425d20",
+      "type": "news",
+      "title": "Nearly 80 soldiers killed in Somalia as clashes enter second day",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/nearly-80-soldiers-killed-in-somalia-as-clashes-enter-second-day",
+      "date": "2026-12-08",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Abdullahi Abdinur, a trader at Baidoa’s Bacaadlaha market, said he saw the bodies of nearly 10 people after a mortar round struck the market on Sunday. Ambulances carried away the wounded, he said."
+    },
+    {
+      "id": "n_26b11c75aa",
+      "type": "news",
+      "title": "Laftagareen expected back as South West presidency handover prepared",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/laftagareen-expected-back-as-south-west-presidency-handover-prepared",
+      "date": "2026-12-08",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Sources close to his office say the ousted South West leader is expected to return to Somalia after nearly nine months abroad, as preparations get under way for the handover of the South West presidency in Baidoa."
+    },
+    {
+      "id": "n_fbbdecb981",
+      "type": "news",
+      "title": "Sources say nearly 80 soldiers killed as Baidoa fighting drags on",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/sources-say-nearly-80-soldiers-killed-as-baidoa-fighting-drags-on",
+      "date": "2026-12-08",
+      "region": "Somalia",
+      "tags": [
+        "Maritime"
+      ],
+      "excerpt": "Residents say fighters loyal to Laftagareen, the ousted South West leader, control most of Baidoa, a claim the federal side disputes, as the airport stays closed and aid groups warn of growing harm to civilians."
+    },
+    {
+      "id": "n_be9bcfd7d1",
+      "type": "news",
+      "title": "Somalia: Opposition seizes last federal pockets in Baidoa",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-baidoa-opposition-federal-pockets/",
+      "date": "2026-12-08",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Opposition forces loyal to former Southwest president Abdiasis Laftagaren overran the last holdouts of federal troops and their regional allies in Baidoa, southern Somalia on Tuesday in clashes that entered the third day, bringing most of the town under their contr"
+    },
+    {
+      "id": "n_ea19542cc6",
+      "type": "news",
+      "title": "Opposition forces take most of Somalia’s Baidoa on second day of fighting",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/opposition-forces-take-most-somalia-baidoa-second-day-fighting/",
+      "date": "2026-12-07",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Forces loyal to former South West State President Abdiaziz Hassan Mohamed Laftagareen seized most of Baidoa on Monday, residents and local journalists, after two days of heavy fighting that began before dawn on Sunday and killed dozens, with federal and regional fo"
+    },
+    {
+      "id": "n_bf6fe52e0e",
+      "type": "news",
+      "title": "Tension in Baidoa affects United Nations humanitarian flights",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/tension-in-baidoa-affects-united-nations-humanitarian-flights/",
+      "date": "2026-12-08",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Security"
+      ],
+      "excerpt": "The United Nations Humanitarian Air Service (UNHAS) has announced the suspension of all flights to and from the city of Baidoa, citing a deterioration in the security situation there. In a written statement addressed to users of its services in Somalia, the agency explained that this decision stems "
+    },
+    {
+      "id": "n_bb8f437c20",
+      "type": "news",
+      "title": "More than 50 government soldiers surrender to forces loyal to Laftagareen.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/more-than-50-government-soldiers-surrender-to-forces-loyal-to-laftagareen/",
+      "date": "2026-12-08",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Security",
+        "Maritime"
+      ],
+      "excerpt": "More than 50 soldiers from the Federal Government of Somalia’s elite &#8220;Gorgor&#8221; unit have reportedly surrendered to the Southwest State’s Dervish forces, who are loyal to Abdiaziz Laftagaren. Hassan Abdulkadir Mohamed, the former Security Minister of the Southwest State—who is now part of "
+    },
+    {
+      "id": "n_8750f46675",
+      "type": "news",
+      "title": "Baidoa remains in a state of conflict for the third consecutive day; Laftagareen’s forces have seized a key base.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/baidoa-remains-in-a-state-of-conflict-for-the-third-consecutive-day-laftagareens-forces-have-seized-a-key-base/",
+      "date": "2026-12-08",
+      "region": "Somalia",
+      "tags": [
+        "Military",
+        "Maritime"
+      ],
+      "excerpt": "The fighting in the city of Baidoa has entered its third day, with forces loyal to the former president of the Southwest State, Abdiaziz Hassan Mohamed (Laftagareen), seizing a key military base previously held by Federal Government troops. Meanwhile, tension has been reported at the Shaati Guduud A"
+    },
+    {
+      "id": "n_8b3da74bdb",
+      "type": "news",
+      "title": "Garowe police intercept a vehicle containing concealed illegal weapons, along with the men transporting them.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/garowe-police-intercept-a-vehicle-containing-concealed-illegal-weapons-along-with-the-men-transporting-them/",
+      "date": "2026-12-08",
+      "region": "Somalia",
+      "tags": [
+        "Maritime"
+      ],
+      "excerpt": "The Nugaal Regional Police Force intercepted a truck in Garowe containing concealed, illegal weapons, following an operation conducted at the city’s eastern checkpoint. The police stated that they have seized the weapons found in the vehicle, the truck itself, and the individuals who were with it. T"
+    },
+    {
+      "id": "n_8bed5e1be1",
+      "type": "news",
+      "title": "The Living Must Come Before the Arguments Over Ethiopia’s Conflicts",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/08/the-living-must-come-before-the-arguments-over-ethiopias-conflicts/",
+      "date": "2026-12-08",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Humanitarian protection cannot wait for accountability or political consensus\nThe post The Living Must Come Before the Arguments Over Ethiopia’s Conflicts appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_70de938a16",
+      "type": "news",
+      "title": "Decoding the Political Logic of Mass Starvation in South Sudan",
+      "source": "Crisis Group",
+      "url": "https://www.crisisgroup.org/cmt/africa/south-sudan/decoding-political-logic-mass-starvation-south-sudan",
+      "date": "2026-12-07",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Decoding the Political Logic of Mass Starvation in South Sudan\n\nmloukili\n\nMon, 12/07/2026 - 13:59\n\n  \n    \n\n  \n    \n      Latest Updates\n    \n  \n\n        \n                                      \n            Africa\n          \n                                \n            Asia-Pacific\n          \n       "
+    },
+    {
+      "id": "n_33db3926db",
+      "type": "news",
+      "title": "The U.S. Backpedals in Somalia",
+      "source": "Crisis Group",
+      "url": "https://www.crisisgroup.org/pod/africa/somalia/us-backpedals-somalia",
+      "date": "2026-12-04",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union"
+      ],
+      "excerpt": "The U.S. Backpedals in Somalia\n\nhschaub\n\nFri, 12/04/2026 - 12:37\n\n  \n    \n\n  \n    \n      Latest Updates\n    \n  \n\n        \n                                      \n            Africa\n          \n                                \n            Asia-Pacific\n          \n                                        "
+    },
+    {
+      "id": "n_dccc11f098",
+      "type": "news",
+      "title": "Houthis say they intercepted five Saudi drones targeting civilians",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-intercepted-five-saudi-drones-targeting-civilians",
+      "date": "2026-12-07",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "Houthis say they intercepted five Saudi drones targeting civilians\n\n    \n    \n\n        \n    \n                Yemen's Houthi armed forces said their air defences had intercepted and destroyed five Saudi drones targeting civilians in Sanaa City as well as the governorates of Sanaa and Amran over the p"
+    },
     {
       "id": "n_db5860e2b7",
       "type": "news",
@@ -4062,246 +4292,6 @@
         "Maritime"
       ],
       "excerpt": "Houthi-affiliated media report that seven people were wounded in strikes on the city of Hodeidah."
-    },
-    {
-      "id": "n_4ffbb19954",
-      "type": "news",
-      "title": "Saudi-led coalition says it destroyed Houthi missile targeting kingdom's southern region",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-destroyed-houthi-missile-targeting-kingdoms",
-      "date": "2026-11-02",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Saudi-led coalition says it destroyed Houthi missile targeting kingdom's southern region\n\n    \n    \n\n        \n    \n                The Saudi-led coalition said that its air defences&nbsp;intercepted and destroyed a Houthi ballistic missile that was heading toward Saudi Arabia’s southern region.\n\nEar"
-    },
-    {
-      "id": "n_5b0e734730",
-      "type": "news",
-      "title": "UN mission in Somalia closes after three decades",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/un-mission-somalia-untmis-closes-after-three-decades/",
-      "date": "2026-10-31",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Security",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; The United Nations Transitional Assistance Mission in Somalia (UNTMIS) ceased operations on Saturday, ending more than three decades of UN missions in the country at the Somali government&#8217;s request. The closure completes a two-year transition under Security C"
-    },
-    {
-      "id": "n_65de40c60f",
-      "type": "news",
-      "title": "Somaliland:What 273 Million Children Out of School Means Worldwide",
-      "source": "Somaliland Sun",
-      "url": "https://somalilandsun.com/somalilandwhat-273-million-children-out-of-school-means-worldwide/",
-      "date": "2026-10-31",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Maritime"
-      ],
-      "excerpt": "What 273 Million Children Out of School Means Worldwide &#160; Said Mohamud Ahmed Doctor of Education Candidate October 30, 2026 &#160; To education leaders everywhere, &#160; UNESCO&#8217;s 2026 Global Education Monitoring Report delivered a number that should stop every education leader in our tra"
-    },
-    {
-      "id": "n_9acb3f1463",
-      "type": "news",
-      "title": "Somaliland:Moyale: Peace Talks Underway Between Somali and Oromo Sides Amid Continued Clashes",
-      "source": "Somaliland Sun",
-      "url": "https://somalilandsun.com/somalilandmoyale-peace-talks-underway-between-somali-and-oromo-sides-amid-continued-clashes/",
-      "date": "2026-10-31",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland"
-      ],
-      "excerpt": "Moyale: Peace Talks Underway Between Somali and Oromo Sides Amid Continued Clashes &#160; Two days ago, a call was made for a peace conference and dialogue between the Somali and Oromo sides, aimed at finding a resolution to the conflict in the town of Moyale and its surrounding areas. &#160; The ta"
-    },
-    {
-      "id": "n_1f9d30ebf5",
-      "type": "news",
-      "title": "Jubbaland is investigating two homicide cases involving women suspected of killing their husbands by poisoning them.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/jubbaland-is-investigating-two-homicide-cases-involving-women-suspected-of-killing-their-husbands-by-poisoning-them/",
-      "date": "2026-11-01",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "The Office of the Attorney General of Jubbaland and the Lower Juba Regional Police Command have conducted investigations in the areas of Abdalle Biroole and Bula-Haji, in connection with two homicide cases. The investigative delegation was led by the Deputy Attorney General of Jubbaland, Abdishukri "
-    },
-    {
-      "id": "n_7d8b0d79f9",
-      "type": "news",
-      "title": "The Somaliland government and prominent figures from Awdal address violence targeting Oromo people living in Borama.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/the-somaliland-government-and-prominent-figures-from-awdal-address-violence-targeting-oromo-people-living-in-borama/",
-      "date": "2026-11-01",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Ethiopia"
-      ],
-      "excerpt": "The government of Somaliland, the Awdal regional administration, and community leaders in Borama have addressed acts of violence committed by groups of youths in the city. These attacks targeted individuals of Oromo ethnicity from Ethiopia, following tensions sparked by conflicts between Somalis and"
-    },
-    {
-      "id": "n_a4e9fe0db7",
-      "type": "news",
-      "title": "Uganda begins troop pullout from Somalia after 20 years",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/uganda-begins-troop-pullout-from-somalia/",
-      "date": "2026-10-31",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Kenya",
-        "Somalia",
-        "Mogadishu",
-        "Maritime"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Uganda has begun withdrawing its troops from Somalia after two decades of fighting the militant group Al-Shabaab, which has so far eluded defeat. A Kenya-registered aircraft chartered by Uganda took off from Mogadishu airport on Friday carrying 109 Ugandan soldiers"
-    },
-    {
-      "id": "n_73a9b31fb9",
-      "type": "news",
-      "title": "Somaliland House of Representatives Concludes Second Consultation on Women’s Representation",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/somaliland-house-of-representatives-concludes-second-consultation-on-womens-representation/",
-      "date": "2026-10-31",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland"
-      ],
-      "excerpt": "Hargeisa – The First Deputy Speaker—who is also the Acting Speaker—of the Somaliland House of Representatives, Said Mire Farah (Giire), concluded the second public consultation meeting. The session focused on the representation of women in local councils and proposed amendments to the General Electi"
-    },
-    {
-      "id": "n_19b697f7dc",
-      "type": "news",
-      "title": "The United States has imposed new conditions on Somalia regarding port security.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/the-united-states-has-imposed-new-conditions-on-somalia-regarding-port-security/",
-      "date": "2026-10-31",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Security",
-        "Maritime"
-      ],
-      "excerpt": "The U.S. Coast Guard has added Somalia to a list of countries that fail to meet anti-terrorism security requirements at their ports. Consequently, vessels departing from Somali ports and bound for the United States will now be subject to additional security requirements. This decision was announced "
-    },
-    {
-      "id": "n_4137384079",
-      "type": "news",
-      "title": "Somaliland Police Commissioner Announces the Arrest of Four Suspects Linked to the Killing of Ibrahim Abdullahi Aar",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/somaliland-police-commissioner-announces-the-arrest-of-four-suspects-linked-to-the-killing-of-ibrahim-abdullahi-aar/",
-      "date": "2026-10-31",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland"
-      ],
-      "excerpt": "The Commander of the Somaliland Police Force, Brigadier General Abdirahman Abdillahi Hassan, announced that four suspects have been apprehended in connection with the killing of the late Ibrahim Abdillahi Aar—an incident that occurred on October 5, 2026, in the Kodayare area of ​​the Las Geel distri"
-    },
-    {
-      "id": "n_5092c44097",
-      "type": "news",
-      "title": "Kenya’s 2027 Election: Time to Address the Warning Signs",
-      "source": "African Arguments",
-      "url": "https://africanarguments.org/2026/10/kenyas-2027-election-time-to-address-the-warning-signs/?utm_source=rss&utm_medium=rss&utm_campaign=kenyas-2027-election-time-to-address-the-warning-signs",
-      "date": "2026-10-30",
-      "region": "Kenya",
-      "tags": [
-        "Kenya",
-        "African Union",
-        "Elections",
-        "Maritime"
-      ],
-      "excerpt": "On August 16, 2026, hundreds of people armed with machetes, guns, and sticks attacked a convoy carrying opposition politicians and supporters of the Linda Mwananchi movement in Homa Bay county, western Kenya. The attackers killed at least three people and beat and robbed journalists covering the vio"
-    },
-    {
-      "id": "n_407d9d0000",
-      "type": "news",
-      "title": "Are Houthis using Russian satellites as Saudi Arabia fends off strikes?",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/10/31/are-houthis-using-russian-satellites-as-saudi-arabia-faces-hits?traffic_source=rss",
-      "date": "2026-10-31",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Military"
-      ],
-      "excerpt": "Analysts say the seizure of state arsenals, external backing and extensive military evolution has helped the Houthis."
-    },
-    {
-      "id": "n_c20c177098",
-      "type": "news",
-      "title": "Somali army toll climbs after Al-Shabaab assault as inquiry opens into rout",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somali-army-toll-al-shabaab-assault-inquiry/",
-      "date": "2026-10-29",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "African Union",
-        "Military",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Casualties from Monday’s Al-Shabaab attack on Somali army forces in the country’s southwest continued to climb, as authorities opened an inquiry into the military’s worst reverse in years. An estimated 2,000 troops were advancing on the town of Burhakabo, which for"
-    },
-    {
-      "id": "n_e769ea0bb5",
-      "type": "news",
-      "title": "SOMALILAND:OGAYSIISKA DIGNIINTA CALAAMADA GANACSIGA",
-      "source": "Somaliland Sun",
-      "url": "https://somalilandsun.com/somalilandogaysiiska-digniinta-calaamada-ganacsiga-2/",
-      "date": "2026-10-02",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland"
-      ],
-      "excerpt": "OGAYSIISKA DIGNIINTA CALAAMADA GANACSIGA (Gudaha dhulka Somaliland) Halkan waxaa lagu ogeysiinayaa in: : KT&#38;G Corporation, a South Korean company with head office at: 71, Beotkkotgil, Daedeok-gu, Daejeon, Republic of Korea ay tahay milkiilaha iyo lahaanshaha keliya ee calaamaddan ganacsi ee hoos"
-    },
-    {
-      "id": "n_a6bb4d26a0",
-      "type": "news",
-      "title": "SOMALILAND:OGEYSIISKA DIGNIINTA CALAAMADDA GANACSIGA",
-      "source": "Somaliland Sun",
-      "url": "https://somalilandsun.com/somalilandogeysiiska-digniinta-calaamadda-ganacsiga-2/",
-      "date": "2026-10-02",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland"
-      ],
-      "excerpt": "OGEYSIISKA DIGNIINTA CALAAMADDA GANACSIGA (Gudaha dhulka Somaliland)) WAXAA LAGU OGEYSIINAYAA in shirkadda KT&#38;G Corporation, a South Korean company with head office at: 71, Beotkkotgil, Daedeok-gu, Daejeon, Republic of Korea ay leedahay calaamadda ganacsi ee hoos ku xusan: BOHEM Calaamaddan waxa"
-    },
-    {
-      "id": "n_f5b4fd8cf8",
-      "type": "news",
-      "title": "Uganda Commences the process of withdrawing its troops from Somalia.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/uganda-commences-the-process-of-withdrawing-its-troops-from-somalia/",
-      "date": "2026-10-30",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "The Chief of Defence Forces of the Uganda People&#8217;s Defence Forces (UPDF), General Muhoozi Kainerugaba, has announced that his country has begun withdrawing its troops from Somalia, following 20 years of sacrifice. In a post shared on his X (formerly Twitter) account this evening, he stated tha"
-    },
-    {
-      "id": "n_1dd680db9d",
-      "type": "news",
-      "title": "What Separates Consistent Traders From Everyone Else?",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53700/",
-      "date": "2026-10-30",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "Consistency in trading is a concept that is commonly misunderstood. Some newbies confuse it with always being profitable, always entering positions at the right time, and being able to forecast all the market moves. Consistency for professional traders is something else. It is not about winning ever"
     }
   ],
   "articles": [
