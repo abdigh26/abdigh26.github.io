@@ -1,6 +1,270 @@
 {
-  "last_updated": "2026-12-08T17:38:42.533333+00:00",
+  "last_updated": "2026-12-09T19:56:48.054604+00:00",
   "news": [
+    {
+      "id": "n_6680a7b040",
+      "type": "news",
+      "title": "Nic Robertson shares his rare eye cancer story",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/health/global-health/nic-robertson-shares-his-rare-eye-cancer-story",
+      "date": "2026-12-09",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "CNN's International Diplomatic Editor filmed his own journey from a rare eye cancer diagnosis through two surgeries and back home to his family, and urges people to get checked early."
+    },
+    {
+      "id": "n_506d2bb94c",
+      "type": "news",
+      "title": "Rubio calls Zelenskyy's comments on US support \"ungrateful\"",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/north-america/rubio-calls-zelenskyys-comments-on-us-support-ungrateful",
+      "date": "2026-12-09",
+      "region": "Somalia",
+      "tags": [
+        "Maritime"
+      ],
+      "excerpt": "The US secretary of state said Ukraine would not exist as a sovereign nation-state without American support and said the only comments he would recommend from the Ukrainian leader were ones of gratitude."
+    },
+    {
+      "id": "n_a0c72acae6",
+      "type": "news",
+      "title": "Baidoa Standoff: Adan Madobe Faces Tough Choices as Exit Talks Stall",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/baidoa-standoff-aadan-madoobe-faces-tough-choices-as-exit-talks-stall",
+      "date": "2026-12-09",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Elections",
+        "Maritime"
+      ],
+      "excerpt": "They reportedly want Madoobe to remain at the airport for seven days and publicly declare that he is no longer the president of South West State, that the June election organized by Villa Somalia was illegitimate, and that he is merely a local elder."
+    },
+    {
+      "id": "n_c510174f29",
+      "type": "news",
+      "title": "Former Sudanese PM Warns Country Could Become Worse Than Somalia",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/world/africa/former-sudanese-pm-warns-country-could-become-worse-than-somalia",
+      "date": "2026-12-09",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia"
+      ],
+      "excerpt": "He said militant groups, including al-Shabaab in Somalia, Boko Haram in West Africa and Islamic State affiliates, could potentially expand their influence across the region if Sudan descended further into instability."
+    },
+    {
+      "id": "n_76d01e1660",
+      "type": "news",
+      "title": "Leaked tally shows hundreds of Somali troops missing after Baidoa fighting",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/leaked-tally-shows-hundreds-of-somali-troops-missing-after-baidoa-fighting",
+      "date": "2026-12-09",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "A preliminary Defence Ministry tally, leaked to a journalist and not confirmed, says hundreds of soldiers and large quantities of weapons are missing from three units after the fighting in Baidoa."
+    },
+    {
+      "id": "n_baf2c85f31",
+      "type": "news",
+      "title": "International Community Urges Ceasefire as Baidoa Fighting Draws Global Condemnation",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/international-community-urges-ceasefire-as-baidoa-fighting-draws-global-condemnation",
+      "date": "2026-12-09",
+      "region": "Somalia",
+      "tags": [
+        "African Union"
+      ],
+      "excerpt": "The international appeals come as fighting between Somali federal forces and fighters loyal to former South West leader Abdiaziz Hassan Mohamed Laftagareen has caused heavy casualties and disrupted essential services."
+    },
+    {
+      "id": "n_0727bcfdcb",
+      "type": "news",
+      "title": "US Warns Baidoa Clashes Could Fuel Extremism as Somalia Faces Deepening Crisis",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/us-warns-baidoa-clashes-could-fuel-extremism-as-somalia-faces-deepening-crisis",
+      "date": "2026-12-09",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Mogadishu",
+        "Maritime"
+      ],
+      "excerpt": "The fighting, which began on Sunday, has reportedly killed at least 80 Somali soldiers and three civilians, according to figures reported by The Associated Press. An army officer said about 70 wounded government troops had been airlifted to Mogadishu."
+    },
+    {
+      "id": "n_dc366bf12e",
+      "type": "news",
+      "title": "US condemns attacks on Baidoa",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/us-condemns-attacks-on-baidoa",
+      "date": "2026-12-09",
+      "region": "Somalia",
+      "tags": [
+        "Mogadishu"
+      ],
+      "excerpt": "The embassy in Mogadishu urged all parties to exercise maximum restraint, take steps to de-escalate and protect civilians, humanitarian workers and journalists."
+    },
+    {
+      "id": "n_b793b91949",
+      "type": "news",
+      "title": "US, UK, EU and IGAD condemn deadly fighting in Somalia’s Baidoa",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/us-uk-eu-igad-condemn-baidoa-fighting-somalia/",
+      "date": "2026-12-09",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; The United States, Britain, the European Union and the regional bloc IGAD have condemned fighting in the southern Somali city of Baidoa, warning it could strengthen Al-Shabaab and urging rival forces to stop hostilities and pursue dialogue.⁠ “The United States cond"
+    },
+    {
+      "id": "n_998bb75da7",
+      "type": "news",
+      "title": "The Lafta-Gareen faction calls on Adan Madoobe to surrender and step down from the leadership of South West State.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/the-lafta-gareen-faction-calls-on-adan-madoobe-to-surrender-and-step-down-from-the-leadership-of-south-west-state/",
+      "date": "2026-12-09",
+      "region": "Somalia",
+      "tags": [
+        "Security"
+      ],
+      "excerpt": "The former Security Minister of the Southwest State administration, Hassan Abdiqadir Mohamed, has called on the leader of the Southwest State, Adan Madobe, to surrender and step down from his leadership position. He also demanded that Madobe apologize for the fighting and the suffering that occurred"
+    },
+    {
+      "id": "n_f5c447d694",
+      "type": "news",
+      "title": "The Presidents of Puntland and Jubaland hold consultations in Garowe with politicians and prominent figures from Puntland.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/the-presidents-of-puntland-and-jubaland-hold-consultations-in-garowe-with-politicians-and-prominent-figures-from-puntland/",
+      "date": "2026-12-09",
+      "region": "Somalia",
+      "tags": [
+        "Puntland",
+        "Jubaland"
+      ],
+      "excerpt": "The President of the Puntland State, Mr. Said Abdullahi Deni, and the President of the Jubaland State, Mr. Ahmed Mohamed Islam, held a consultative meeting at the Puntland Presidential Palace in Garowe with politicians, intellectuals, prominent figures, and various segments of Puntland society. The "
+    },
+    {
+      "id": "n_aa6ad2da2b",
+      "type": "news",
+      "title": "Ethiopia’s Constitutional Overhaul Bypassed the People It Claims to Represent",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/09/ethiopias-constitutional-overhaul-bypassed-the-people-it-claims-to-represent/",
+      "date": "2026-12-09",
+      "region": "Ethiopia",
+      "tags": [
+        "Tigray",
+        "Ethiopia",
+        "African Union"
+      ],
+      "excerpt": "A rushed amendment sidelines public participation and Tigray's constitutional rights\nThe post Ethiopia&#8217;s Constitutional Overhaul Bypassed the People It Claims to Represent appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_c6d6ee8eaf",
+      "type": "news",
+      "title": "Ethiopia Logs USD21m in Trapped Airline Funds: IATA Reports",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/53937/",
+      "date": "2026-12-09",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Maritime"
+      ],
+      "excerpt": "Africa, Middle East hold 99.7% of USD716m total trapped airline funds worldwide Airlines operating in Ethiopia had USD21 million in revenue trapped in the country at the end of October 2026—a sharp 61.1 percent drop from USD54 million a year earlier—as restrictions on transferring airline earnings a"
+    },
+    {
+      "id": "n_4b2ca23103",
+      "type": "news",
+      "title": "IGAD Ministers Endorse Regional Telecoms, Cybersecurity, and AI Frameworks",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/53933/",
+      "date": "2026-12-09",
+      "region": "Ethiopia",
+      "tags": [
+        "African Union",
+        "Security"
+      ],
+      "excerpt": "The Intergovernmental Authority on Development (IGAD) has approved four regional policy and regulatory instruments aimed at coordinating telecommunications, attracting private investment in digital infrastructure, and strengthening cybersecurity cooperation across member states. Sectoral ministers e"
+    },
+    {
+      "id": "n_3d32589c25",
+      "type": "news",
+      "title": "Slovakia Reopens Addis Ababa Embassy After Four-Year Closure",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/53927/",
+      "date": "2026-12-08",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Maritime"
+      ],
+      "excerpt": "Slovakia has officially reopened its embassy in Addis Ababa following a four-year hiatus, restoring its diplomatic footprint in Ethiopia as Bratislava moves to expand trade ties and rally African support for its upcoming United Nations bid. Slovak Foreign and European Affairs Minister Juraj Blanár a"
+    },
+    {
+      "id": "n_abe7ade652",
+      "type": "news",
+      "title": "Ethiopia, IFC Craft Pharma Pitches for 2027 Investment Forum",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/53919/",
+      "date": "2026-12-07",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "The International Finance Corporation (IFC) and the Ethiopian Investment Commission (EIC) are preparing a targeted investment pitch for Ethiopia&#8217;s pharmaceutical sector ahead of the next Invest in Ethiopia High-Level Business Forum, scheduled for April 2027. To build the pitch, the IFC—a membe"
+    },
+    {
+      "id": "n_e2006a0e59",
+      "type": "news",
+      "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
+      "date": "2026-12-09",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis."
+    },
+    {
+      "id": "n_8073f5ddf3",
+      "type": "news",
+      "title": "Saudi skyscraper hit by Houthi strike, with at least 13 wounded",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-skyscraper-hit-houthi-strike-least-13-wounded",
+      "date": "2026-12-09",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "Saudi skyscraper hit by Houthi strike, with at least 13 wounded\n\n    \n    \n\n        \n    \n                Yemen's Houthis struck one of the&nbsp;Saudi&nbsp;capital's tallest skyscrapers on Wednesday, wounding at least 13 people and causing serious structural damage to a landmark building.\n\nThe attac"
+    },
+    {
+      "id": "n_f98b14f290",
+      "type": "news",
+      "title": "Saudi skyscraper hit by Houthi strike, with at least 13 wounded",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/news/saudi-arabian-skyscraper-hit-houthi-strike-least-13-wounded",
+      "date": "2026-12-09",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "Saudi skyscraper hit by Houthi strike, with at least 13 wounded\n\n    \n    \n\n          \n      \n      \n        Submitted by \nMEE staff\n on \nWed, 12/09/2026 - 15:44\n\n        \n      \n    \n      \n    \n                The Houthis issued an evacuation notice for the Kingdom Tower and still managed to bypas"
+    },
     {
       "id": "n_0dc8c28cde",
       "type": "news",
@@ -4023,275 +4287,6 @@
         "African Union"
       ],
       "excerpt": "The View from Eritrea\n\nhschaub\n\nFri, 10/30/2026 - 16:29\n\n  \n    \n\n  \n    \n      Latest Updates\n    \n  \n\n        \n                                      \n            Africa\n          \n                                \n            Asia-Pacific\n          \n                                                 "
-    },
-    {
-      "id": "n_9e7e6bcea9",
-      "type": "news",
-      "title": "Centrafrique : contenir les effets de la guerre au Soudan",
-      "source": "Crisis Group",
-      "url": "https://www.crisisgroup.org/fr/rpt/africa/central-african-republic-sudan/323-centrafrique-contenir-les-effets-de-la-guerre-au-soudan",
-      "date": "2026-10-29",
-      "region": "Somalia",
-      "tags": [
-        "African Union"
-      ],
-      "excerpt": "Central African Republic: Containing the Fallout from Sudan’s War\n\nmloukili\n\nThu, 10/29/2026 - 11:34\n\n  \n    \n\n  \n    \n      Latest Updates\n    \n  \n\n        \n                                      \n            Africa\n          \n                                \n            Asia-Pacific\n          \n    "
-    },
-    {
-      "id": "n_7b9afd9185",
-      "type": "news",
-      "title": "Deadly RSF drone attacks reveal deep divisions between Sudan and Ethiopia",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/11/3/deadly-rsf-drone-strikes-reveal-deep-divisions-between-sudan-and-ethiopia?traffic_source=rss",
-      "date": "2026-11-03",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "Sudan demands UN accountability after devastating drone attacks expose a complex regional crisis."
-    },
-    {
-      "id": "n_0b5e87eb41",
-      "type": "news",
-      "title": "Mawisley militias abandon front lines in central Somalia",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/mawisley-militias-abandon-front-lines-central-somalia/",
-      "date": "2026-11-01",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia",
-        "Mogadishu",
-        "Clan Conflict",
-        "Militia"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Hawadle clan militias that fought Al Shabaab alongside government forces have abandoned front-line positions in Somalia’s central Hiran region, Caasimada Online news website reported on Sunday, as clan leaders push to form an administration independent of the feder"
-    },
-    {
-      "id": "n_104b383ccd",
-      "type": "news",
-      "title": "Somaliland:Israel Presents Credentials to Somaliland and Begins Building Its New Embassy in Hargeisa",
-      "source": "Somaliland Sun",
-      "url": "https://somalilandsun.com/somalilandisrael-presents-credentials-to-somaliland-and-begins-building-its-new-embassy-in-hargeisa/",
-      "date": "2026-11-01",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Israel",
-        "Maritime"
-      ],
-      "excerpt": "Israel’s Ambassador to Somaliland, Michael Lotem, presented his credentials to President Abdirahman Mohamed Abdullahi last week in a historic ceremony at the Presidential Palace in Hargeisa. &#160; The ceremony marks another important step in strengthening relations between Israel and Somaliland, fo"
-    },
-    {
-      "id": "n_db151d2504",
-      "type": "news",
-      "title": "Puntland forces seize illegal weapons",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/puntland-forces-seize-illegal-weapons/",
-      "date": "2026-11-02",
-      "region": "Somalia",
-      "tags": [
-        "Security",
-        "Puntland"
-      ],
-      "excerpt": "The Puntland Police Force—specifically the Nugaal Regional Police Command—intercepted a truck carrying illegal weapons during a security and inspection operation at the Laacdheere vehicle checkpoint in Garowe. A press release issued by the Puntland Police Command stated that the vehicle was seized w"
-    },
-    {
-      "id": "n_9462fdf4ab",
-      "type": "news",
-      "title": "The President of Somaliland receives credentials from the Israeli Ambassador to Somaliland",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/the-president-of-somaliland-receives-credentials-from-the-israeli-ambassador-to-somaliland/",
-      "date": "2026-11-01",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Israel"
-      ],
-      "excerpt": "The President of the Republic of Somaliland, Mr. Abdirahman Mohamed Abdullahi Irro, received the credentials of the Ambassador of the State of Israel to the Republic of Somaliland, Mr. Michael Lotem, during a ceremony held at the Presidential Palace. This move signifies the strengthening of diplomat"
-    },
-    {
-      "id": "n_5aaf7fd5e1",
-      "type": "news",
-      "title": "Addis Ababa among Rare African Pioneers in Long-term Debt Financing Model: World Bank",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53788/",
-      "date": "2026-11-02",
-      "region": "Ethiopia",
-      "tags": [
-        "Maritime"
-      ],
-      "excerpt": "Addis Ababa is among few cities in Sub-Saharan Africa outside South Africa to finance substantial foundational physical infrastructure through long-term contractual borrowing, underscoring the broader scarcity of municipal debt financing across the region, according to a World Bank report. Titled Su"
-    },
-    {
-      "id": "n_efc2269508",
-      "type": "news",
-      "title": "Ethiopian Anti-Doping Authority Flags 89 Percent of Athlete Evidence as Fabricated",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53782/",
-      "date": "2026-11-02",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "The Ethiopian Anti-Doping Authority has revealed that 89 percent of the evidence submitted by athletes in doping-related cases is unreliable or fabricated, according to Director General Mekonnen Yidersal. In a comprehensive interview with The Reporter, Mekonnen stated that the authority is handling "
-    },
-    {
-      "id": "n_47730461b4",
-      "type": "news",
-      "title": "UN Climate Fund Backs USD30M for Mandera Triangle Project",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53779/",
-      "date": "2026-11-02",
-      "region": "Somalia",
-      "tags": [
-        "Ethiopia",
-        "Kenya",
-        "Somalia",
-        "Drought"
-      ],
-      "excerpt": "The Adaptation Fund has approved a USD30 million grant for a five-year regional climate resilience project spanning Ethiopia, Kenya, and Somalia, targeting pastoralist and agro-pastoralist communities vulnerable to recurring droughts and floods in cross-border areas. Implemented by the UNDP, the ini"
-    },
-    {
-      "id": "n_5ecaf73efd",
-      "type": "news",
-      "title": "Conflict Uproots 1.7 Million Ethiopians, Disasters Add 173,000: UNHCR",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53776/",
-      "date": "2026-11-02",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Displacement"
-      ],
-      "excerpt": "Conflict has displaced approximately 1.7 million people across Ethiopia, making up the vast majority of the country&#8217;s 1.9 million internally displaced population, according to the latest figures from the United Nations High Commissioner for Refugees (UNHCR). Natural disasters have driven an ad"
-    },
-    {
-      "id": "n_16d01e2363",
-      "type": "news",
-      "title": "Moscow Summit demands Compensation for Colonial-Era Damages on African Countries",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53769/",
-      "date": "2026-10-31",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "Condemns Western Sanctions, Asset Freezing and Economic Coercion African heads of state and governments, including Ethiopian PM Abiy Ahmed, and Russian leadership have issued a pressing demand for historical accountability, pushing for the creation of binding legal mechanisms to assess and compensat"
-    },
-    {
-      "id": "n_ee06db7851",
-      "type": "news",
-      "title": "Opposition Parties, UN Agencies Sound Alarm Over Security Incidents, Civilian Safety in Ethiopia",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53766/",
-      "date": "2026-10-31",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Kenya",
-        "Security",
-        "Maritime"
-      ],
-      "excerpt": "UN agencies report tens of thousands fled to Kenya Opposition political parties and United Nations agencies have voiced mounting concern over civilian casualties, security incidents, and displacement across parts of Ethiopia, urging immediate measures to protect citizens, investigate reported violat"
-    },
-    {
-      "id": "n_ccce5dde44",
-      "type": "news",
-      "title": "Ethiopia Overtakes Tanzania to Become Top LDC Services Exporter: WTO-OECD Report",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53763/",
-      "date": "2026-10-31",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Maritime"
-      ],
-      "excerpt": "Ethiopia has emerged as the largest commercial services exporter among the world’s least-developed countries (LDCs), accounting for 17 percent of the group’s total services exports in 2024, according to a joint report by the World Trade Organization (WTO) and the Organisation for Economic Co-operati"
-    },
-    {
-      "id": "n_159f81bba3",
-      "type": "news",
-      "title": "IMF to Review Implementation Schedule for Ethiopia’s New Economic Forecasting Model",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53759/",
-      "date": "2026-10-31",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "African Union"
-      ],
-      "excerpt": "The International Monetary Fund (IMF) plans to discuss the implementation timeline for Ethiopia’s new macroeconomic forecasting model with government authorities, as questions remain over the project’s completion following an initial September 2026 target. Ethiopia has been working with the IMF to o"
-    },
-    {
-      "id": "n_c22b4b3e41",
-      "type": "news",
-      "title": "Heat Stress Could Cost Ethiopia USD33.3bn in Annual GDP by 2040: ILO Warns",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53755/",
-      "date": "2026-10-31",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "Rising temperatures could cost Ethiopia an estimated USD 33.3 billion in annual gross domestic product by 2040 through reduced labor productivity, according to a new study by the International Labour Organization (ILO), which warns that heat exposure is already adversely impacting employment and eco"
-    },
-    {
-      "id": "n_6986d40109",
-      "type": "news",
-      "title": "Press Freedom Is Not A Luxury!",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53752/",
-      "date": "2026-10-31",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "When Ethiopia enacted its landmark Mass Media Proclamation in 2021, it was widely hailed as a watershed moment for democratic reform in the Horn of Africa. The law was designed to usher in a new era of open civic dialogue, explicitly guaranteeing editorial independence, decriminalizing defamation, a"
-    },
-    {
-      "id": "n_cc140cfa0b",
-      "type": "news",
-      "title": "Al-Jawf becomes new hotspot in Yemen war between government forces, Houthis",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/11/2/al-jawf-becomes-new-hotspot-in-yemen-war-between-government-forces-houthis?traffic_source=rss",
-      "date": "2026-11-02",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "Military"
-      ],
-      "excerpt": "Recent military advances by Yemeni government forces highlight the geographic and strategic significance of Al-Jawf."
-    },
-    {
-      "id": "n_4ed77215bb",
-      "type": "news",
-      "title": "Sudan files complaints against Ethiopia with UN over deadly drone spree",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/11/2/sudan-files-complaints-against-ethiopia-with-un-over-deadly-drone-spree?traffic_source=rss",
-      "date": "2026-11-02",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "One-way drone attacks have killed or wounded 484 civilians since February, Khartoum says."
-    },
-    {
-      "id": "n_7f96a3746c",
-      "type": "news",
-      "title": "Saudi-led coalition intercepts a missile as fighting rages in Yemen’s al-Jawf",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/11/2/saudi-led-coalition-intercepts-a-missile-as-fighting-rages-in-yemens-al-jawf?traffic_source=rss",
-      "date": "2026-11-02",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "Houthi-affiliated media report that seven people were wounded in strikes on the city of Hodeidah."
     }
   ],
   "articles": [
