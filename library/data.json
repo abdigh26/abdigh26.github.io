@@ -1,6 +1,459 @@
 {
-  "last_updated": "2026-12-09T19:56:48.054604+00:00",
+  "last_updated": "2026-12-10T21:57:07.674777+00:00",
   "news": [
+    {
+      "id": "n_b71becf568",
+      "type": "news",
+      "title": "Analysis: Ankara Says It Knows Who Is Trying to Destabilise Somalia Through Al-Shabaab",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/analysis-ankara-says-it-knows-who-is-trying-to-destabilise-somalia-through-al-shabaab",
+      "date": "2026-12-10",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia"
+      ],
+      "excerpt": "Turkey's parliament speaker named no one, but his words, delivered beside Somalia's term-expired speaker as the Baidoa crisis deepens, were clearly meant to be heard."
+    },
+    {
+      "id": "n_5669e788ef",
+      "type": "news",
+      "title": "Aden Madobe barred from leaving Baidoa, sources say",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/aden-madobe-barred-from-leaving-baidoa-sources-say",
+      "date": "2026-12-10",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Hassan Sheikh, the expired-term president, has refused to allow Aden Madobe, a former parliament speaker who lost control of the South West State administration, to leave Baidoa, sources told Garowe Online."
+    },
+    {
+      "id": "n_cc01c613f4",
+      "type": "news",
+      "title": "Somalia: FGS Rejects Reports of 172 Deaths in Baidoa Market Attack, Denies Turkish Role",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-fgs-rejects-reports-of-172-deaths-in-baidoa-market-attack-denies-turkish-role",
+      "date": "2026-12-10",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia",
+        "Maritime"
+      ],
+      "excerpt": "The ministry instead blamed Al-Shabaab militants and the United Arab Emirates (UAE) for the attack, alleging that the market had been struck by a suicide drone operated by the militant group with UAE support."
+    },
+    {
+      "id": "n_5090c8e35c",
+      "type": "news",
+      "title": "Trump Says U.S. Is Winning Iran War, Rejects Calls to Withdraw Troops",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/middle-east/trump-says-us-is-winning-iran-war-rejects-calls-to-withdraw-troops",
+      "date": "2026-12-10",
+      "region": "Somalia",
+      "tags": [
+        "African Union",
+        "Military"
+      ],
+      "excerpt": "Trump also hinted at the possibility of further military action against Iran's nuclear facilities during a White House Hanukkah reception on Wednesday. He mentioned the Pickaxe Mountain facility but did not announce a decision to launch another strike."
+    },
+    {
+      "id": "n_256913c08e",
+      "type": "news",
+      "title": "Laftagareen says Turkish aircraft carried out strikes on Baidoa",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/laftagareen-says-turkish-aircraft-carried-out-strikes-on-baidoa",
+      "date": "2026-12-09",
+      "region": "Somalia",
+      "tags": [
+        "Airstrikes"
+      ],
+      "excerpt": "In his first interview since his forces retook most of Baidoa, the South West State president accused Turkey's aircraft of carrying out airstrikes on the city and called on Hassan Sheikh, the expired-term president, to seek forgiveness and hand over power honourably."
+    },
+    {
+      "id": "n_f40c71e4cd",
+      "type": "news",
+      "title": "Mbappé double puts Real Madrid 3-2 up at Arsenal",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/sports/football/mbappe-double-puts-real-madrid-3-2-up-at-arsenal",
+      "date": "2026-12-09",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Kylian Mbappé scored twice as Real Madrid led Arsenal 3-2 in a thrilling first half at the Emirates Stadium, while Shakhtar Donetsk won 3-0 at Slovan Bratislava in the early kick-off."
+    },
+    {
+      "id": "n_9c7cfbfe88",
+      "type": "news",
+      "title": "Unconfirmed reports say Aden Madobe returned to Baidoa airport",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/aden-madobe-returned-to-baidoa-airport-after-palace-shelled",
+      "date": "2026-12-09",
+      "region": "Somalia",
+      "tags": [
+        "Maritime"
+      ],
+      "excerpt": "According to unconfirmed reports, Madobe was taken to the South West State presidential palace on Wednesday afternoon, but mortar shells struck the compound in the evening."
+    },
+    {
+      "id": "n_854b15f2ee",
+      "type": "news",
+      "title": "Baidoa Standoff: Aden Madobe Faces Tough Choices as Exit Talks Stall",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/baidoa-standoff-aadan-madoobe-faces-tough-choices-as-exit-talks-stall",
+      "date": "2026-12-09",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Elections",
+        "Maritime"
+      ],
+      "excerpt": "They reportedly want Madoobe to remain at the airport for seven days and publicly declare that he is no longer the president of South West State, that the June election organized by Villa Somalia was illegitimate, and that he is merely a local elder."
+    },
+    {
+      "id": "n_7748808715",
+      "type": "news",
+      "title": "International Community Urges Ceasefire as Baidoa Fighting Draws Global Condemnation",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/international-community-urges-ceasefire-as-baidoa-fighting-draws-global-condemnation",
+      "date": "2026-12-09",
+      "region": "Somalia",
+      "tags": [
+        "African Union"
+      ],
+      "excerpt": "The international appeals come as fighting between Somali federal forces and fighters loyal to former South West leader Abdiaziz Hassan Mohamed Laftagareen has caused heavy casualties and disrupted essential services."
+    },
+    {
+      "id": "n_8980f684f7",
+      "type": "news",
+      "title": "US Warns Baidoa Clashes Could Fuel Extremism as Somalia Faces Deepening Crisis",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/us-warns-baidoa-clashes-could-fuel-extremism-as-somalia-faces-deepening-crisis",
+      "date": "2026-12-09",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Mogadishu",
+        "Maritime"
+      ],
+      "excerpt": "The fighting, which began on Sunday, has reportedly killed at least 80 Somali soldiers and three civilians, according to figures reported by The Associated Press. An army officer said about 70 wounded government troops had been airlifted to Mogadishu."
+    },
+    {
+      "id": "n_377060a9af",
+      "type": "news",
+      "title": "Residents gather in Baidoa streets as Laftagareen expected back",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/residents-gather-in-baidoa-streets-as-laftagareen-expected-back",
+      "date": "2026-12-08",
+      "region": "Somalia",
+      "tags": [
+        "Maritime"
+      ],
+      "excerpt": "New video shows crowds out on the streets of Baidoa after reports that forces loyal to Laftagareen, the ousted South West leader, took most of the city, as preparations are under way for the handover of the South West presidency."
+    },
+    {
+      "id": "n_16d0d7ebb0",
+      "type": "news",
+      "title": "Laftagareen expected back as South West presidency handover prepared",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/laftagareen-expected-back-as-south-west-presidency-handover-prepared",
+      "date": "2026-12-08",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Sources close to his office say the ousted South West leader is expected to return to Somalia after nearly nine months abroad, as preparations get under way for the handover of the South West presidency in Baidoa."
+    },
+    {
+      "id": "n_2d46829b05",
+      "type": "news",
+      "title": "Sources say nearly 80 soldiers killed as Baidoa fighting drags on",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/sources-say-nearly-80-soldiers-killed-as-baidoa-fighting-drags-on",
+      "date": "2026-12-08",
+      "region": "Somalia",
+      "tags": [
+        "Maritime"
+      ],
+      "excerpt": "Residents say fighters loyal to Laftagareen, the ousted South West leader, control most of Baidoa, a claim the federal side disputes, as the airport stays closed and aid groups warn of growing harm to civilians."
+    },
+    {
+      "id": "n_30363e3c93",
+      "type": "news",
+      "title": "Puntland police seize truck hiding illegal weapons in Garowe",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/puntland/puntland-police-seize-truck-hiding-illegal-weapons-in-garowe",
+      "date": "2026-12-07",
+      "region": "Somalia",
+      "tags": [
+        "Puntland"
+      ],
+      "excerpt": "Puntland police seized a large truck in which illegal weapons were hidden at the eastern vehicle checkpoint in Garowe and arrested the suspects who were driving it, the Nugaal region police division said."
+    },
+    {
+      "id": "n_47e3c916ad",
+      "type": "news",
+      "title": "Correction: Aden Madobe still in Baidoa",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/adan-madoobe-flies-out-of-baidoa",
+      "date": "2026-12-07",
+      "region": "Somalia",
+      "tags": [
+        "Maritime"
+      ],
+      "excerpt": "Garowe Online has confirmed that South West leader Adan Madoobe is still in Baidoa, correcting an earlier report that he had left the city."
+    },
+    {
+      "id": "n_e4c3113468",
+      "type": "news",
+      "title": "Laftagareen says his forces have taken control of Baidoa",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/laftagareen-says-his-forces-have-taken-control-of-baidoa",
+      "date": "2026-12-07",
+      "region": "Somalia",
+      "tags": [
+        "Maritime"
+      ],
+      "excerpt": "Fighting that entered its second day has disrupted flights to Baidoa, and reports from the city say federal forces still hold a few positions."
+    },
+    {
+      "id": "n_ef4c800342",
+      "type": "news",
+      "title": "Turkish media report claims of F-16 strikes on Baidoa civilians",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/turkish-media-report-claims-of-f-16-strikes-on-baidoa-civilians",
+      "date": "2026-12-07",
+      "region": "Somalia",
+      "tags": [
+        "Maritime"
+      ],
+      "excerpt": "Residents say strikes hit a market and a mosque in Baidoa, as a Turkish outlet reports claims that Turkish F-16 jets attacked civilians, which Ankara denies."
+    },
+    {
+      "id": "n_b7e26cc30e",
+      "type": "news",
+      "title": "Somalia: At least 40 killed as fighting between Govt forces and Laftagareen loyalists enters second day",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-at-least-40-killed-as-fighting-between-govt-forces-and-laftagareen-loyalists-enters-second-day",
+      "date": "2026-12-07",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "The businessman, Osman Ali, said he had seen the bodies of 40 people, most of them soldiers and fighters, in two neighbourhoods he had visited. He said other parts of the city remained inaccessible, suggesting the death toll could be higher."
+    },
+    {
+      "id": "n_110866fd0a",
+      "type": "news",
+      "title": "Somalia: Hospital hit as fighting flares up in Baidoa City",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-hospital-hit-as-fighting-flares-up-in-baidoa-city",
+      "date": "2026-12-06",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "The mortar round landed on hospital grounds and damaged a warehouse wall and equipment used to protect medical supplies, even though it did not explode, said Dennis Habaasa, the aid group’s head of programs in Somalia."
+    },
+    {
+      "id": "n_1fb23df8b8",
+      "type": "news",
+      "title": "Baidoa's humanitarian crisis deepens as fighting drags on",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/baidoas-humanitarian-crisis-deepens-as-fighting-drags-on",
+      "date": "2026-12-06",
+      "region": "Somalia",
+      "tags": [
+        "Maritime"
+      ],
+      "excerpt": "Clinics are overwhelmed, the airport is shut and civilians are reported dead and wounded after more than 12 hours of fighting in the South West State capital."
+    },
+    {
+      "id": "n_22d461159e",
+      "type": "news",
+      "title": "Turkey drawn deeper into Somalia power struggle as f-16s hit Baidoa",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/turkey-drawn-deeper-somalia-power-struggle-f16s-hit-baidoa/",
+      "date": "2026-12-10",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia",
+        "Airstrikes",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Turkey is being pulled ever deeper into Somalia’s internal power struggle, and civilians are paying the highest price. Its airstrikes no longer distinguish between city and countryside, between Al-Shabaab and ordinary political rivals, opposition leaders, Somali in"
+    },
+    {
+      "id": "n_b93ffed27e",
+      "type": "news",
+      "title": "Laftagaren signals Somaliland-style breakaway from Somalia after Baidoa recapture",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/laftagaren-signals-somaliland-style-breakaway-from-somalia-after-baidoa-recapture/",
+      "date": "2026-12-10",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Somalia",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Former Southwest State president Abdiasis Laftagaren has declared that his forces are prepared to abandon Somalia’s federal framework and pursue full independence on the Somaliland model. The statement came only days after they retook Baidoa. In an interview with G"
+    },
+    {
+      "id": "n_f13ec9d32c",
+      "type": "news",
+      "title": "The Director General of the Somaliland Ministry of Foreign Affairs Meets with Representatives from Denmark",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/the-director-general-of-the-somaliland-ministry-of-foreign-affairs-meets-with-representatives-from-denmark/",
+      "date": "2026-12-10",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland"
+      ],
+      "excerpt": "The Director General of the Ministry of Foreign Affairs and International Cooperation of the Republic of Somaliland, Mohamed Abdirahman Hassan, held a meeting with representatives from the Government of Denmark. The delegation included Camilla Christensen, Head of the Danish Office in Somaliland, an"
+    },
+    {
+      "id": "n_76e9df39ce",
+      "type": "news",
+      "title": "Federal Government blames Al-Shabaab and foreigners for the fighting in Baidoa, and issues a warning to anyone providing support.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/federal-government-blames-al-shabaab-and-foreigners-for-the-fighting-in-baidoa-and-issues-a-warning-to-anyone-providing-support/",
+      "date": "2026-12-10",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia",
+        "Maritime"
+      ],
+      "excerpt": "The Council of Ministers of Somalia has officially condemned an attack carried out by the Al-Shabaab group—allegedly with the support of foreign entities—against areas in the city of Baidoa. A resolution issued by the Council of Ministers, signed by the Prime Minister of Somalia, stated that the att"
+    },
+    {
+      "id": "n_8b8607a2f0",
+      "type": "news",
+      "title": "A soldier from the Sool Administration, driving a vehicle mounted with heavy weaponry, joins the Somaliland forces.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/a-soldier-from-the-sool-administration-driving-a-vehicle-mounted-with-heavy-weaponry-joins-the-somaliland-forces/",
+      "date": "2026-12-10",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland"
+      ],
+      "excerpt": "A soldier formerly with the Sool Administration has joined Somaliland forces stationed in the town of Oog, in the Sool region, arriving with a vehicle mounted with various heavy weapons. The soldier, identified as Emi Yasin Hirsi, stated that prior to the conflict in Las Anod, he served in the &#822"
+    },
+    {
+      "id": "n_9ce84599e6",
+      "type": "news",
+      "title": "Laftagareen accuses Turkey of the airstrikes in Baidoa and calls on Hassan Sheikh to hand over power honorably.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/laftagareen-accuses-turkey-of-the-airstrikes-in-baidoa-and-calls-on-hassan-sheikh-to-hand-over-power-honorably/",
+      "date": "2026-12-10",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Airstrikes"
+      ],
+      "excerpt": "The former president of the Southwest State, Abdiaziz Hassan Mohamed (Laftagareen), has accused Turkish aircraft of carrying out airstrikes in the city of Baidoa, stating that the order for these attacks was issued by the outgoing President of Somalia, Hassan Sheikh Mohamud. In his first interview s"
+    },
+    {
+      "id": "n_5f40dc5851",
+      "type": "news",
+      "title": "Somaliland calls for an independent investigation into airstrikes it claims were carried out by Turkey in Baidoa.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/somaliland-calls-for-an-independent-investigation-into-airstrikes-it-claims-were-carried-out-by-turkey-in-baidoa/",
+      "date": "2026-12-10",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Somalia",
+        "Israel",
+        "Airstrikes"
+      ],
+      "excerpt": "Somaliland’s representative to Israel, Dr. Mohamed Omar Haji Mohamud, has called for an independent investigation into airstrikes—allegedly carried out by Turkish warplanes in the city of Baidoa, in Southwest Somalia—which he claims resulted in the deaths of over 170 people, including children. In a"
+    },
+    {
+      "id": "n_406f93c9fc",
+      "type": "news",
+      "title": "Ethiopia’s Attention Economy Is Changing How Young People Define Success",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/10/ethiopias-attention-economy-is-changing-how-young-people-define-success/",
+      "date": "2026-12-10",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "The promise of online fame is reshaping ambitions, but education and professional work still matter\nThe post Ethiopia’s Attention Economy Is Changing How Young People Define Success appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_9c7ac7ddb0",
+      "type": "news",
+      "title": "Germany’s KfW Moves to Overhaul Ethiopia’s DBE Credit System amid IMF Reforms",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/53946/",
+      "date": "2026-12-10",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "African Union"
+      ],
+      "excerpt": "Germany’s state-owned development bank, KfW, is backing an overhaul of the Development Bank of Ethiopia’s (DBE) credit operations as part of a broader reform program to modernize the state-owned lender. The proposed overhaul targets three core areas: redesigning DBE’s credit processes, introducing a"
+    },
+    {
+      "id": "n_0ba2071b4e",
+      "type": "news",
+      "title": "Fitch Assigns B- Rating to Ethiopia’s Proposed Eurobond, Retains Sovereign at Restricted Default",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/53941/",
+      "date": "2026-12-10",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "African Union"
+      ],
+      "excerpt": "Fitch Ratings has assigned an expected ‘B-’ rating to Ethiopia’s proposed USD 880 million Eurobond while maintaining the country’s Long-Term Foreign-Currency Issuer Default Rating at ‘Restricted Default’ (RD), as Addis Ababa seeks creditor approval to restructure its defaulted USD 1 billion internat"
+    },
+    {
+      "id": "n_719a947bf2",
+      "type": "news",
+      "title": "Ethiopia: Carrefour arrives through MIDROC as Abiy opens retail to foreign capital",
+      "source": "Africa Report",
+      "url": "https://www.theafricareport.com/439090/ethiopia-carrefour-arrives-through-midroc-as-abiy-opens-retail-to-foreign-capital/",
+      "date": "2026-12-10",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "The French retailer opened its first Addis Ababa stores this week under a government-brokered franchise with MIDROC. Traders welcome the competition, but ask whether global brands will face the same forex and customs hurdles they do."
+    },
+    {
+      "id": "n_66cc863531",
+      "type": "news",
+      "title": "What’s the impact of renewed violence in Somalia?",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
+      "date": "2026-12-10",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Displacement"
+      ],
+      "excerpt": "Fighting is centred around Baidoa, where many displaced people have fled."
+    },
+    {
+      "id": "n_9e22d7f8e9",
+      "type": "news",
+      "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack",
+      "date": "2026-12-10",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "Houthi media say Saudis hit Yemen after Riyadh tower attack\n\n    \n    \n\n        \n    \n                The Saudi-led coalition launched widespread strikes on Yemen, including the capital Sanaa on Thursday, Houthi media reported, a day after the Iran-aligned group hit a landmark skyscraper in the hear"
+    },
     {
       "id": "n_6680a7b040",
       "type": "news",
@@ -3806,487 +4259,6 @@
         "African Union"
       ],
       "excerpt": "Saudi Arabia says it intercepted missiles fired by the Iran-backed Houthis in Yemen as attacks between them escalate."
-    },
-    {
-      "id": "n_7018b89a57",
-      "type": "news",
-      "title": "Somalia: Senior NISA commander defects to Al-Shabaab, raising fears of intelligence breach",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-nisa-commander-defects-to-al-shabaab/",
-      "date": "2026-11-08",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia",
-        "Military",
-        "Security",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; A senior commander of Somalia&#8217;s National Intelligence and Security Agency (NISA) paramilitary Duufaan unit has defected to Al-Shabaab, in an escalating intelligence war. The commander, identified by Somali media outlets as Luqman, led the Duufaan unit, a Turk"
-    },
-    {
-      "id": "n_08a4e8f4a5",
-      "type": "news",
-      "title": "Somalia Future Council welcomes supreme court ruling on president’s term extension",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-supreme-court-ruling-president-term-extension/",
-      "date": "2026-11-08",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia’s opposition Future Council on Sunday condemned what it described as an aggressive takeover of the Supreme Court by the country&#8217;s &#8220;term-expired&#8221; president, accusing his administration of seizing judicial headquarters and hunting down the c"
-    },
-    {
-      "id": "n_00eac95e87",
-      "type": "news",
-      "title": "Questions arise over a lull in the conflict as the U.S. goes six months without conducting airstrikes on ISIS bases in Somalia.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/questions-arise-over-a-lull-in-the-conflict-as-the-u-s-goes-six-months-without-conducting-airstrikes-on-isis-bases-in-somalia/",
-      "date": "2026-11-09",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia",
-        "Airstrikes",
-        "Maritime"
-      ],
-      "excerpt": "AFRICOM data indicates that since May 6, the U.S. has carried out 28 airstrikes in Somalia targeting Al-Shabaab, but has not reported any strikes against ISIS. However, the report notes that there are reports suggesting the United States carried out an airstrike on September 3, 2026, in the Togga Ba"
-    },
-    {
-      "id": "n_439bdb732d",
-      "type": "news",
-      "title": "Syria confirms sending troops to Saudi Arabia amid battle against Houthis",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/features/2026/11/9/syria-confirms-sending-troops-to-saudi-arabia-amid-battle-against-houthis?traffic_source=rss",
-      "date": "2026-11-09",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Security",
-        "Maritime"
-      ],
-      "excerpt": "Syrian officials deny reports Damascus is sending troops to Yemen, but Syrian security integration appears under way"
-    },
-    {
-      "id": "n_d266b415b9",
-      "type": "news",
-      "title": "Somalia chief justice says president threatens his security after court ruling",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-chief-justice-president-security-threat-court-ruling/",
-      "date": "2026-11-07",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Security",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia&#8217;s Chief Justice, Bashe Yusuf Ahmed, said on Saturday that he no longer felt safe in the capital, Mogadishu, alleging that his personal security was threatened by President Hassan Sheikh Mohamud. &#8220;I do not feel safe in the capital of the Somali n"
-    },
-    {
-      "id": "n_f4114b465e",
-      "type": "news",
-      "title": "Paying to work: bribery and the earnings of Kenya’s informal workers",
-      "source": "African Arguments",
-      "url": "https://africanarguments.org/2026/11/paying-to-work-bribery-and-the-earnings-of-kenyas-informal-workers/?utm_source=rss&utm_medium=rss&utm_campaign=paying-to-work-bribery-and-the-earnings-of-kenyas-informal-workers",
-      "date": "2026-11-08",
-      "region": "Kenya",
-      "tags": [
-        "Kenya"
-      ],
-      "excerpt": "For many informal workers in Kenya, earning a living also means paying for the right to do so. A motorbike taxi rider, a hawker or a small trader may be asked for money by a police officer or a county inspector. It is not a tax set by law, nor necessarily a fine for an offence. It is an informal pay"
-    },
-    {
-      "id": "n_3dbbd7a16d",
-      "type": "news",
-      "title": "Saudi Aramco tower damaged after Houthi missile attacks on Riyadh",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/news/saudi-aramco-tower-damaged-after-houthi-missile-attacks-riyadh",
-      "date": "2026-11-08",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Saudi Aramco tower damaged after Houthi missile attacks on Riyadh\n\n    \n    \n\n          \n      \n      \n        Submitted by \nMEE staff\n on \nSun, 11/08/2026 - 09:35\n\n        \n      \n    \n      \n    \n                The Saudi-led coalition says it intercepted ballistic and cruise missiles targeting Ri"
-    },
-    {
-      "id": "n_fe0a955a8c",
-      "type": "news",
-      "title": "Aramco building damaged as Houthis target Riyadh, report says",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/aramco-building-damaged-houthis-target-riyadh-report-says",
-      "date": "2026-11-08",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "Aramco building damaged as Houthis target Riyadh, report says  \n\n    \n    \n\n        \n    \n                Riyadh's financial district was targeted and the area's Aramco building was damaged after the Saudi-led coalition forces said they intercepted missiles over Riyadh's airspace,&nbsp;multiple witn"
-    },
-    {
-      "id": "n_8de29fe4bf",
-      "type": "news",
-      "title": "Coalition forces says four Houthi missiles destroyed over Saudi airspace",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/coalition-forces-says-four-houthi-missiles-destroyed-over-saudi-airspace",
-      "date": "2026-11-08",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Coalition forces says four Houthi missiles destroyed over Saudi airspace \n\n    \n    \n\n        \n    \n                The Saudi-led coalition forces intercepted and destroyed two cruise missiles over the Riyadh and southern regions of the kingdom, spokesman for the coalition, Major General Turki al-Ma"
-    },
-    {
-      "id": "n_2024a64c57",
-      "type": "news",
-      "title": "Saudi-led coalition claims Houthi missile destroyed over Eastern Province",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-claims-houthi-missile-destroyed-over-eastern",
-      "date": "2026-11-08",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Saudi-led coalition claims Houthi missile destroyed over Eastern Province\n\n    \n    \n\n        \n    \n                The Saudi-led coalition air defences intercepted and destroyed a ballistic missile launched by the Houthis toward the kingdom’s Eastern Province, spokesman of the coalition, Major Gene"
-    },
-    {
-      "id": "n_33d0506495",
-      "type": "news",
-      "title": "Hawadle clan chief issues sweeping call to arms against impending federal offensive in central Somalia",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/hawadle-clan-chief-call-to-arms-federal-offensive-central-somalia/",
-      "date": "2026-11-07",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Mogadishu",
-        "Clan Conflict"
-      ],
-      "excerpt": "MOGADISHU  (Somaliguardian) &#8211; The Hawadle clan chief on Friday issued a sweeping call to arms, urging members of his clan to take up arms in defence of their ancestral territory, honour and the Hiran region against what he described as rival clans exploiting the federal government’s name to ad"
-    },
-    {
-      "id": "n_5de8644d87",
-      "type": "news",
-      "title": "Britain expresses security concerns regarding northern Kenya and warns of the threat from Al-Shabaab.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/britain-expresses-security-concerns-regarding-northern-kenya-and-warns-of-the-threat-from-al-shabaab/",
-      "date": "2026-11-07",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Ethiopia",
-        "Kenya",
-        "Security"
-      ],
-      "excerpt": "The British government has issued a new travel advisory for Kenya, advising its citizens against non-essential travel to the town of Moyale and areas near the Ethiopian border—specifically within a five-kilometer radius of the border—due to security concerns and the risk of attacks by Al-Shabaab. Th"
-    },
-    {
-      "id": "n_f88854206f",
-      "type": "news",
-      "title": "Ethiopia: A $201bn economy on paper, a heavier tax bill in practice",
-      "source": "Africa Report",
-      "url": "https://www.theafricareport.com/435714/ethiopia-a-201bn-economy-on-paper-a-heavier-tax-bill-in-practice/",
-      "date": "2026-11-06",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "Addis Ababa says rebasing confirms Ethiopia as sub-Saharan Africa’s third-largest economy. Economists say the bigger number does little for borrowing or growth, but a lot for the taxman."
-    },
-    {
-      "id": "n_d53311f27b",
-      "type": "news",
-      "title": "Dozens killed as humanitarian crisis mounts in Yemen: What next for war?",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/11/7/dozens-killed-as-humanitarian-crisis-mounts-in-yemen-what-next-for-war?traffic_source=rss",
-      "date": "2026-11-07",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis"
-      ],
-      "excerpt": "Government forces reclaim key territories in Taiz and Lahij but face setbacks under Houthi resistance in certain areas."
-    },
-    {
-      "id": "n_e8caf4abcb",
-      "type": "news",
-      "title": "Somalia seeks 20,000 foreign troops as Turkey pledges 15,000 to bolster defences",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-turkey-15000-troops-20000-foreign-forces/",
-      "date": "2026-11-06",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union",
-        "Mogadishu",
-        "Maritime"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Alarmed by the abrupt withdrawal of Ugandan forces, which reportedly caught the Somali government off guard, President Hassan Sheikh Mohamud has appealed to close allies, including Turkey, to provide 20,000 troops to replace departing Ugandan and other African Unio"
-    },
-    {
-      "id": "n_1ccf92eecc",
-      "type": "news",
-      "title": "Somalia supreme court nullifies constitutional amendments, orders elections within 90 days",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-supreme-court-nullifies-constitutional-amendments-orders-elections-90-days/",
-      "date": "2026-11-05",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Elections",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia’s Supreme Court on Thursday declared null and void amendments to the country’s 2012 Provisional Constitution, invalidating the consequential extension of the mandates of the presidency and parliament and ordering that elections be held within 90 days. The l"
-    },
-    {
-      "id": "n_8eb6d02bb5",
-      "type": "news",
-      "title": "Somaliland electricity companies deny raising electricity prices and address their dispute with the government.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/somaliland-electricity-companies-deny-raising-electricity-prices-and-address-their-dispute-with-the-government/",
-      "date": "2026-11-06",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland"
-      ],
-      "excerpt": "The electricity companies SomPower, Indho-birta, and Telesom Electric Company (TEC) have denied increasing electricity prices, stating that the rate of $0.59 per unit—established in January 2026—remains unchanged. The companies explained that the increases observed by some customers on their bills a"
-    },
-    {
-      "id": "n_4144e2b843",
-      "type": "news",
-      "title": "Born to be torn: A generation raised under Houthi rule in Yemen",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/opinions/2026/11/6/born-to-be-torn-a-generation-raised-under-houthi-rule-in-yemen?traffic_source=rss",
-      "date": "2026-11-06",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis"
-      ],
-      "excerpt": "As children are recruited to fight, the cost of failing to confront the Houthis is being felt far beyond Yemen."
-    },
-    {
-      "id": "n_a85238687a",
-      "type": "news",
-      "title": "Somalia’s president dismisses chief justice to forestall ruling on constitution",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-president-dismisses-chief-justice-constitution-ruling/",
-      "date": "2026-11-04",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia&#8217;s President Hassan Sheikh Mohamud on Wednesday dismissed Chief Justice Bashe Yusuf in a surprise move, days after the latter had taken up an opposition petition challenging the government&#8217;s new constitution and ordered the government to submit i"
-    },
-    {
-      "id": "n_4e6c624127",
-      "type": "news",
-      "title": "Turkey intensifies air campaign to shore up embattled Somali president as civilian death toll mounts",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/turkey-airstrikes-somalia-civilian-deaths-president/",
-      "date": "2026-11-04",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Military",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; An elderly Somali woman, Hawo Madow, is among the latest civilian victims of Turkey’s intensifying aerial campaign across southern and central Somalia, as Ankara escalates its military intervention in what appears to be an effort to shore up the increasingly embatt"
-    },
-    {
-      "id": "n_64096e359a",
-      "type": "news",
-      "title": "A month after Yemen government offensive began, war of attrition takes hold",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/11/5/a-month-after-yemen-government-offensive-began-war-of-attrition-takes-hold?traffic_source=rss",
-      "date": "2026-11-05",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "The Houthis suffer losses but also inflict pain on government forces and Saudi Arabia."
-    },
-    {
-      "id": "n_ee59bc9bb5",
-      "type": "news",
-      "title": "Yemen: Saudi air strikes reported in Sanaa, clashes in Lahij governorate",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-air-strikes-reported-sanaa-clashes-lahj-governorate",
-      "date": "2026-11-05",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Military",
-        "Maritime"
-      ],
-      "excerpt": "Yemen: Saudi air strikes reported in Sanaa, clashes in Lahij governorate\n\n    \n    \n\n        \n    \n                Houthi affiliated media is reporting air strikes targeting the Hamdan district in Sanaa.\n\nMilitary spokesman Yahya Saree said 12 people, including six children, were killed in Saudi str"
-    },
-    {
-      "id": "n_ff1495f89e",
-      "type": "news",
-      "title": "Saudi-led coalition says it intercepted a Houthi-fired missile in the Medina region",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthis-fired-missile-medina",
-      "date": "2026-11-05",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Military"
-      ],
-      "excerpt": "Saudi-led coalition says it intercepted a Houthi-fired missile in the Medina region\n\n    \n    \n\n        \n    \n                The Saudi-led military coalition said on Thursday it had intercepted a missile fired by the Houthis towards the Medina region.\n\n“Interception and destruction of a ballistic m"
-    },
-    {
-      "id": "n_143bf53b71",
-      "type": "news",
-      "title": "Somaliland:Obama: Election Results Show Americans Want Unity, Not Division",
-      "source": "Somaliland Sun",
-      "url": "https://somalilandsun.com/somalilandobama-election-results-show-americans-want-unity-not-division/",
-      "date": "2026-11-04",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Elections"
-      ],
-      "excerpt": "Former US President Barack Obama has said that election results demonstrate that the American people want a politics that brings people together rather than divides them, and leaders who offer practical solutions to the challenges facing the country. &#160; In a post on his X account, Obama said tha"
-    },
-    {
-      "id": "n_3fe2022763",
-      "type": "news",
-      "title": "US forces have reportedly withdrawn from the Baledogle base in Somalia.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/us-forces-have-reportedly-withdrawn-from-the-baledogle-base-in-somalia/",
-      "date": "2026-11-04",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia",
-        "Military",
-        "Maritime"
-      ],
-      "excerpt": "U.S. forces have reportedly withdrawn from the Baledogle military base in the Lower Shabelle region, a site that has long served as a key hub for intelligence operations and efforts to combat the Al-Shabaab group in Somalia. According to the prominent newspaper *Stars and Stripes*, all U.S. troops h"
-    },
-    {
-      "id": "n_11733c79b4",
-      "type": "news",
-      "title": "Somaliland police Announce that 82 murders and 254 rape cases were recorded this year.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/somaliland-police-announce-that-82-murders-and-254-rape-cases-were-recorded-this-year/",
-      "date": "2026-11-03",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "The Somaliland Police Force has reported that 82 homicide cases were recorded across Somaliland this year. Authorities have apprehended suspects in 78 of these cases, while four individuals remain at large. According to data released by the police, 254 cases of rape were also recorded this year—crim"
-    },
-    {
-      "id": "n_a7a1f2aa37",
-      "type": "news",
-      "title": "The Excuse Is the Tell in the Violence Against Amhara Civilians",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/11/04/the-excuse-is-the-tell-in-the-violence-against-amhara-civilians/?utm_source=rss&utm_medium=rss&utm_campaign=the-excuse-is-the-tell-in-the-violence-against-amhara-civilians&utm_source=rss&utm_medium=rss&utm_campaign=the-excuse-is-the-tell-in-the-violence-against-amhara-civilians",
-      "date": "2026-11-04",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "Claims of self-defense risk concealing possible genocide.\nThe post The Excuse Is the Tell in the Violence Against Amhara Civilians appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_e4c25083df",
-      "type": "news",
-      "title": "Houthis’ monthlong siege on Taiz creating misery for trapped Yemenis",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/11/4/houthis-one-month-siege-on-taiz-is-creating-hell-for-yemenis-stuck-there?traffic_source=rss",
-      "date": "2026-11-04",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis"
-      ],
-      "excerpt": "Blockade prompts warnings of a &#039;catastrophe&#039; as food, water, fuel and medical supplies are unable to reach city."
-    },
-    {
-      "id": "n_cc7656e71f",
-      "type": "news",
-      "title": "Somalia opposition agrees to talks with president in test of readiness for electoral breakthrough",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-opposition-agrees-talks-president-electoral-breakthrough/",
-      "date": "2026-11-03",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Mogadishu",
-        "Maritime"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia&#8217;s opposition National Salvation Forum has agreed to give President Hassan Sheikh Mohamud one final opportunity to resolve the country&#8217;s protracted political dispute through dialogue, signalling a possible breakthrough in a standoff over constitu"
-    },
-    {
-      "id": "n_01bf8d1aeb",
-      "type": "news",
-      "title": "Ugandan troops hand over Barawe and Shalanbood to Somali army in major security test",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/ugandan-troops-handover-barawe-shalanbood-somali-army/",
-      "date": "2026-11-03",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "SNA",
-        "Military",
-        "Security",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Ugandan troops have handed over responsibility for security in the strategic towns of Barawe and Shalanbood in southern Somalia to the Somali National Army (SNA), ending more than a decade of military presence in the areas and presenting a critical test of the coun"
-    },
-    {
-      "id": "n_340cfc70a0",
-      "type": "news",
-      "title": "Uganda begins withdrawing troops deployed bilaterally in Somalia",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/uganda-withdrawing-troops-deployed-bilaterally-somalia/",
-      "date": "2026-11-02",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Military",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Uganda’s military has begun withdrawing troops deployed in Somalia under bilateral arrangements with the Somali federal government, a spokesperson said on Monday. “The Uganda People’s Defence Forces (UPDF) has embarked on the drawdown of troops deployed in Somalia "
-    },
-    {
-      "id": "n_8063eeeef6",
-      "type": "news",
-      "title": "The UAE in Sudan",
-      "source": "Crisis Group",
-      "url": "https://www.crisisgroup.org/pod/africa/sudan/uae-sudan",
-      "date": "2026-10-30",
-      "region": "Somalia",
-      "tags": [
-        "African Union"
-      ],
-      "excerpt": "The UAE in Sudan\n\nhschaub\n\nFri, 10/30/2026 - 17:15\n\n  \n    \n\n  \n    \n      Latest Updates\n    \n  \n\n        \n                                      \n            Africa\n          \n                                \n            Asia-Pacific\n          \n                                                      "
-    },
-    {
-      "id": "n_e61d185795",
-      "type": "news",
-      "title": "The View from Eritrea",
-      "source": "Crisis Group",
-      "url": "https://www.crisisgroup.org/pod/africa/eritrea/view-eritrea",
-      "date": "2026-10-30",
-      "region": "Eritrea",
-      "tags": [
-        "Eritrea",
-        "African Union"
-      ],
-      "excerpt": "The View from Eritrea\n\nhschaub\n\nFri, 10/30/2026 - 16:29\n\n  \n    \n\n  \n    \n      Latest Updates\n    \n  \n\n        \n                                      \n            Africa\n          \n                                \n            Asia-Pacific\n          \n                                                 "
     }
   ],
   "articles": [
