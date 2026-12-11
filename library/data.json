@@ -1,6 +1,271 @@
 {
-  "last_updated": "2026-12-10T21:57:07.674777+00:00",
+  "last_updated": "2026-12-11T22:50:58.870937+00:00",
   "news": [
+    {
+      "id": "n_15ee2f61fa",
+      "type": "news",
+      "title": "The Referee Who Cheers the Winner",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/editorial/the-referee-who-cheers-the-winner",
+      "date": "2026-12-11",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union"
+      ],
+      "excerpt": "The AU Commission, Somalia, and the Politics of Deference"
+    },
+    {
+      "id": "n_2e421fa4fa",
+      "type": "news",
+      "title": "Drought Cash Should Arrive Before the Last Goat Is Sold",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/environment/droughts-floods/drought-cash-should-arrive-before-the-last-goat-is-sold",
+      "date": "2026-12-11",
+      "region": "Somalia",
+      "tags": [
+        "Drought",
+        "Security",
+        "Food Security"
+      ],
+      "excerpt": "There is evidence for going earlier still. In 2024, the UN Food and Agriculture Organization reached 2,400 Somali households with cash before drought conditions peaked, acting on early-warning information. Its evaluation found improvements in purchasing power and food security."
+    },
+    {
+      "id": "n_6655a7c5bc",
+      "type": "news",
+      "title": "Erdoğan Receives Speaker of Somalia's Term-Expired Parliament as Baidoa Crisis Rages",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/erdogan-receives-speaker-of-somalias-term-expired-parliament-as-baidoa-crisis-rages",
+      "date": "2026-12-11",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "The closed-door meeting in Istanbul came as the crisis in Baidoa raged on, with the Turkish presidency giving no details of the talks."
+    },
+    {
+      "id": "n_e418b0e79a",
+      "type": "news",
+      "title": "Live: 13 Killed as Federal Military Aircraft Crashes Near Baidoa",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/live/federal-military-aircraft-carrying-12-comes-down-after-leaving-baidoa",
+      "date": "2026-12-11",
+      "region": "Somalia",
+      "tags": [
+        "Military"
+      ],
+      "excerpt": "All 13 people on board were killed when a federal military aircraft crashed in the War Ciisho area near Baidoa, the Defence Ministry says. The ministry described it as a vertical take-off and landing (VTOL) aircraft."
+    },
+    {
+      "id": "n_94ac651d25",
+      "type": "news",
+      "title": "Stranded troops at Baidoa airport put AU mission in a bind",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/stranded-troops-at-baidoa-airport-put-au-mission-in-a-bind",
+      "date": "2026-12-11",
+      "region": "Somalia",
+      "tags": [
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "About 1,000 federal troops remain stranded inside the African Union compound at Baidoa airport, leaving the AU mission caught between two Somali sides."
+    },
+    {
+      "id": "n_6852e39783",
+      "type": "news",
+      "title": "How Young Somalis Can Benefit from AI, and What to Guard Against",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/science-technology/technology/how-young-somalis-can-benefit-from-ai-and-what-to-guard-against",
+      "date": "2026-12-11",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Nearly three in four Somalis are under 30, and one in three young Africans now uses AI every day. Here is how young Somalis can learn, earn and build with it, and the risks to avoid."
+    },
+    {
+      "id": "n_8056a4be07",
+      "type": "news",
+      "title": "Aid Cuts Have Closed More Than 400 Somali Health Facilities as Africa Pledges to Fund Its Own Care",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/health/healthcare/aid-cuts-have-closed-more-than-400-somali-health-facilities-as-africa-pledges-to-fund-its-own-care",
+      "date": "2026-12-11",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "WHO says only about a third of Somalia's 1,455 registered health facilities are fully functional, while African governments meeting in Addis Ababa promised to take on more of their own health bills."
+    },
+    {
+      "id": "n_d273c52624",
+      "type": "news",
+      "title": "Deyr Floods Fall Short of Forecasts as Famine Risk in Southern Somalia Recedes",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/environment/droughts-floods/deyr-floods-fall-short-of-forecasts-as-famine-risk-in-southern-somalia-recedes",
+      "date": "2026-12-11",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Food Security",
+        "Drought",
+        "Displacement"
+      ],
+      "excerpt": "Rivers stayed below flood levels and rain returned to most stations in early December, but displaced families, northern herders and drought pockets in Awdal remain in crisis, forecasters say."
+    },
+    {
+      "id": "n_039890c5da",
+      "type": "news",
+      "title": "Somalia Blames Al-Shabaab for Baidoa Fighting as AU Troops Call It a Political Feud",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-blames-al-shabaab-for-baidoa-fighting-as-au-troops-call-it-a-political-feud",
+      "date": "2026-12-11",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Ethiopia",
+        "Somalia",
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "Ethiopian AU troops in Baidoa reportedly see the week-long fighting as a political feud, not a counter-terrorism operation."
+    },
+    {
+      "id": "n_2242eb6c0f",
+      "type": "news",
+      "title": "Oil Heads for Weekly Loss as US House Vote and Israel's New Government Ease Iran War Fears",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/markets/oil-heads-for-weekly-loss-as-us-house-vote-and-israels-new-government-ease-iran-war-fears",
+      "date": "2026-12-11",
+      "region": "Somalia",
+      "tags": [
+        "Israel",
+        "Maritime"
+      ],
+      "excerpt": "Brent crude slipped towards $87 a barrel on Friday, but tanker attacks near the Strait of Hormuz, high shipping costs and a hawkish US Federal Reserve keep the market on edge."
+    },
+    {
+      "id": "n_5f94c6c857",
+      "type": "news",
+      "title": "November Becomes First Month on Record to Pass 2C of Warming as El Niño Nears Its Peak",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/environment/climate-change/november-becomes-first-month-on-record-to-pass-2c-of-warming-as-el-nino-nears-its-peak",
+      "date": "2026-12-11",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Last month was 2.05C hotter than pre-industrial times, Europe's climate service says, and forecasters warn 2027 will almost certainly be the hottest year ever recorded. In the Horn of Africa, the El Niño rains have so far been patchy."
+    },
+    {
+      "id": "n_448bd7e8e6",
+      "type": "news",
+      "title": "WHO Asks UN for Six-Month Truce as Congo's Ebola Cases Pass 13,000",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/health/infectious-diseases/who-asks-un-for-six-month-truce-as-congos-ebola-cases-pass-13000",
+      "date": "2026-12-11",
+      "region": "Kenya",
+      "tags": [
+        "Kenya"
+      ],
+      "excerpt": "The World Health Organization says fighting, not money or vaccines, is now the biggest obstacle to ending the second-deadliest Ebola outbreak on record, which has already reached Kenya and Uganda."
+    },
+    {
+      "id": "n_d54445f93e",
+      "type": "news",
+      "title": "Bibi's balance sheet",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/opinions/bibis-balance-sheet",
+      "date": "2026-12-11",
+      "region": "Somalia",
+      "tags": [
+        "Israel"
+      ],
+      "excerpt": "Israel's longest-serving prime minister has left office. His legacy is as divided as the country he leaves behind"
+    },
+    {
+      "id": "n_3f4ca65483",
+      "type": "news",
+      "title": "Analysis: How Sanctions and a Blockade Are Squeezing Iran's Economy",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/middle-east/analysis-how-sanctions-and-a-blockade-are-squeezing-irans-economy",
+      "date": "2026-12-10",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "The rial has lost more than half its value in a year, food prices have more than doubled and oil sales have all but stopped. Here is what years of sanctions, now combined with war and a naval blockade, have done to Iran's economy."
+    },
+    {
+      "id": "n_816efacc05",
+      "type": "news",
+      "title": "A military aircraft belonging to the Armed Forces has crashed on the outskirts of Baidoa.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/a-military-aircraft-belonging-to-the-armed-forces-has-crashed-on-the-outskirts-of-baidoa/",
+      "date": "2026-12-11",
+      "region": "Somalia",
+      "tags": [
+        "African Union",
+        "Military"
+      ],
+      "excerpt": "A helicopter belonging to the Somali National Army has crashed on the outskirts of Baidoa, the capital of the Bay region, following an engine malfunction that occurred while the aircraft was in flight. The Somali Civil Aviation Authority confirmed that the aircraft—a Bell 412 model, registered with "
+    },
+    {
+      "id": "n_465dd29429",
+      "type": "news",
+      "title": "The President of Somaliland Sends Congratulations to the New Prime Minister of Israel, Following the End of Netanyahu’s Rule",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/the-president-of-somaliland-sends-congratulations-to-the-new-prime-minister-of-israel-following-the-end-of-netanyahus-rule/",
+      "date": "2026-12-11",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Israel"
+      ],
+      "excerpt": "The President of Somaliland, Dr. Abdirahman Mohamed Abdullahi (Irro), has sent a congratulatory message to Gadi Eisenkot, the new Prime Minister of Israel, following the electoral defeat of Benjamin Netanyahu—who had long led the Israeli government and was the leader who recognized Somaliland. Presi"
+    },
+    {
+      "id": "n_d123a6e668",
+      "type": "news",
+      "title": "A delegation from the Somali government and the African Union has travelled to Baidoa to conduct a fact-finding mission regarding the fighting that took place there.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/a-delegation-from-the-somali-government-and-the-african-union-has-travelled-to-baidoa-to-conduct-a-fact-finding-mission-regarding-the-fighting-that-took-place-there/",
+      "date": "2026-12-11",
+      "region": "Somalia",
+      "tags": [
+        "Security"
+      ],
+      "excerpt": "A delegation from the Somali Ministry of Defense, accompanied by officials from the African Union, visited the city of Baidoa—the administrative center of the Bay region—to assess the security situation and the ongoing conflict in the city. These tensions are linked to a political dispute between ri"
+    },
+    {
+      "id": "n_17aebd6808",
+      "type": "news",
+      "title": "Al-Shabaab kills five Kenyan soldiers in an ambush near the Somali border",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/al-shabaab-kills-five-kenyan-soldiers-in-an-ambush-near-the-somali-border/",
+      "date": "2026-12-11",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Kenya",
+        "Somalia",
+        "Security"
+      ],
+      "excerpt": "At least five Kenyan security personnel were killed in an ambush carried out by Al-Shabaab militants in the Wantey Dam area of ​​Mandera County, near the Somalia-Kenya border, according to Kenyan police. The attack targeted a vehicle carrying five officers from the Special Operations Group (SOG) and"
+    },
+    {
+      "id": "n_50e498ec97",
+      "type": "news",
+      "title": "Ethiopia Is Manufacturing Tigray’s Separation in the Name of Unity",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/11/ethiopia-is-manufacturing-tigrays-separation-in-the-name-of-unity/",
+      "date": "2026-12-11",
+      "region": "Ethiopia",
+      "tags": [
+        "Tigray",
+        "Ethiopia"
+      ],
+      "excerpt": "By dismantling the political, economic, and constitutional foundations of Tigray's place in Ethiopia, Prime Minister Abiy Ahmed's administration appears to be manufacturing the separation it claims to oppose\nThe post Ethiopia Is Manufacturing Tigray&#8217;s Separation in the Name of Unity appeared f"
+    },
     {
       "id": "n_b71becf568",
       "type": "news",
@@ -3983,282 +4248,6 @@
         "Maritime"
       ],
       "excerpt": "MOGADISHU (Somaliguardian) &#8211; Turkey has firmly denied reports that it plans to send 15,000 troops to Somalia, saying the claims do not reflect the truth. The Ministry of National Defense said its existing forces in Somalia would continue their training and advisory mission. The denial was issu"
-    },
-    {
-      "id": "n_2600549cc4",
-      "type": "news",
-      "title": "Tigray’s Liberation Must End in Freedom",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/09/16/tigrays-liberation-must-end-in-freedom/?utm_source=rss&utm_medium=rss&utm_campaign=tigrays-liberation-must-end-in-freedom&utm_source=rss&utm_medium=rss&utm_campaign=tigrays-liberation-must-end-in-freedom",
-      "date": "2026-09-16",
-      "region": "Ethiopia",
-      "tags": [
-        "Tigray",
-        "Ethiopia"
-      ],
-      "excerpt": "Liberation secured survival while leaving Tigray’s political order unfinished.\nThe post Tigray’s Liberation Must End in Freedom appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_230aa87995",
-      "type": "news",
-      "title": "Yemeni forces say they repelled large-scale Houthi attack in Taiz",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-forces-say-they-repelled-large-scale-houthi-attack-taiz",
-      "date": "2026-11-13",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "Maritime"
-      ],
-      "excerpt": "Yemeni forces say they repelled large-scale Houthi attack in Taiz\n\n    \n    \n\n        \n    \n                Yemeni government forces said they had repelled a large-scale Houthi attack on the al-Aqroud front in the southeast of Taiz governorate, following reports of violent clashes between the two si"
-    },
-    {
-      "id": "n_8c316d25a7",
-      "type": "news",
-      "title": "Somalia: US confirms troop exit from Baledogle airfield over runway repair costs",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-us-confirms-troop-exit-baledogle-airfield-runway-costs/",
-      "date": "2026-11-11",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Military",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; The United States has confirmed that its troops have withdrawn from Baledogle Military Airfield in southern Somalia, describing the move as a purely economic decision driven by a deteriorating runway that had become unsafe for aircraft. Army Lieutenant General John"
-    },
-    {
-      "id": "n_9f08ee7da4",
-      "type": "news",
-      "title": "Somalia unveils a $12.8 billion climate investment plan",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/somalia-unveils-a-12-8-billion-climate-investment-plan/",
-      "date": "2026-11-12",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union"
-      ],
-      "excerpt": "Somali President Hassan Sheikh Mohamud has launched the National Investment Plan for the Third Climate Change Response Initiative in Antalya, Turkey—a plan requiring $12.8 billion in investment over the next decade. The President, accompanied by the Minister of Environment and Climate Change, Genera"
-    },
-    {
-      "id": "n_ea95b925da",
-      "type": "news",
-      "title": "Somalia and Turkey discuss strengthening defense and security cooperation",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/somalia-and-turkey-discuss-strengthening-defense-and-security-cooperation/",
-      "date": "2026-11-12",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Security",
-        "Mogadishu"
-      ],
-      "excerpt": "The Minister of Defense of the Federal Government of Somalia, Ahmed Moallim Fiqi, met in Mogadishu with the new Turkish Ambassador to Somalia, Ferhat Alkan. The two discussed strengthening the strategic relationship between the two nations, particularly in the areas of defense and security. The meet"
-    },
-    {
-      "id": "n_9ce2127515",
-      "type": "news",
-      "title": "Burundi makes efforts to withdraw its troops from Somalia before the conclusion of the AUSSOM mission.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/burundi-makes-efforts-to-withdraw-its-troops-from-somalia-before-the-conclusion-of-the-aussom-mission/",
-      "date": "2026-11-12",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "The government of Burundi is making urgent efforts to withdraw its troops from Somalia before the conclusion of the African Union Support and Stabilization Mission in Somalia (AUSSOM), according to a report by *Africa Intelligence*. The report notes that Burundian forces—which have been operating in"
-    },
-    {
-      "id": "n_51175aebc5",
-      "type": "news",
-      "title": "Cruz says Somalia ambassador confirmation depends on Somaliland recognition",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/cruz-somalia-ambassador-somaliland-recognition/",
-      "date": "2026-11-11",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Somalia",
-        "Mogadishu",
-        "Maritime"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Senator Ted Cruz has said he will condition his support for the confirmation of President Donald Trump’s nominee for US ambassador to Somalia on the State Department formally recognising Somaliland. At a Senate Foreign Relations Committee hearing on Tuesday, the Te"
-    },
-    {
-      "id": "n_8c0c7d7cce",
-      "type": "news",
-      "title": "Somalia army faces waves of desertions as soldiers abandon frontlines following clan leader’s call",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-army-desertions-hawadle-soldiers-abandon-frontlines/",
-      "date": "2026-11-10",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Military",
-        "Mogadishu",
-        "Clan Conflict"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia’s military is facing a potentially serious internal crisis after waves of soldiers from the Hawadle clan abandoned their positions in the national army and returned to Beledweyne, responding to a directive from their traditional leader, Ugas Yusuf Ugas Hass"
-    },
-    {
-      "id": "n_0b6a17df22",
-      "type": "news",
-      "title": "Eight killed in Al-Shabaab attack near Kenya-Somalia border",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/africa/eight-killed-suspected-al-shabaab-attack-kenya-somalia-border/",
-      "date": "2026-11-10",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Kenya",
-        "Somalia",
-        "Mogadishu",
-        "Maritime"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Eight people &#8211; two police reservists, five construction workers and a driver &#8211; were killed in northeast Kenya on Tuesday in an attack by suspected Al-Shabaab militants near the Somali border, Reuters reported on Tuesday. Mandera County Police Commander "
-    },
-    {
-      "id": "n_8c44d5ebb6",
-      "type": "news",
-      "title": "The Somaliland government carries out the execution of 9 prisoners who had previously committed murders.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/the-somaliland-government-carries-out-the-execution-of-9-prisoners-who-had-previously-committed-murders/",
-      "date": "2026-11-11",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland"
-      ],
-      "excerpt": "On Wednesday, the government of Somaliland carried out capital punishment (qisas) against nine individuals who had previously been sentenced to death by Somaliland courts after being convicted of various homicide offenses. The execution of these sentences followed an order signed by the President of"
-    },
-    {
-      "id": "n_ab4526f86d",
-      "type": "news",
-      "title": "The Federal Government and members of the Future Forum hold a meeting in Mogadishu.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/the-federal-government-and-members-of-the-future-forum-hold-a-meeting-in-mogadishu/",
-      "date": "2026-11-11",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Security",
-        "Elections",
-        "Mogadishu",
-        "Maritime"
-      ],
-      "excerpt": "Mogadishu – During a meeting held last night in Mogadishu between members of the Federal Government of Somalia and politicians from the &#8216;Madasha Mustaqbalka&#8217; (Future Forum), both sides reportedly reached an agreement on key issues concerning national security, elections, and the strength"
-    },
-    {
-      "id": "n_cc07d606e8",
-      "type": "news",
-      "title": "Senator Ted Cruz urges the new U.S. Ambassador to Somalia to work toward the recognition of Somaliland.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/senator-ted-cruz-urges-the-new-u-s-ambassador-to-somalia-to-work-toward-the-recognition-of-somaliland/",
-      "date": "2026-11-11",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Somalia",
-        "African Union"
-      ],
-      "excerpt": "U.S. Senator Ted Cruz, representing the state of Texas, has strongly advocated for the cause of Somaliland, urging the administration of President Donald Trump to take formal steps toward recognizing Somaliland. Cruz’s remarks were made during a confirmation hearing for Devin Kennington—President Tr"
-    },
-    {
-      "id": "n_021737654a",
-      "type": "news",
-      "title": "At least 8 people killed in an ambush in Kenya’s Mandera County",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/at-least-8-people-killed-in-an-ambush-in-kenyas-mandera-county/",
-      "date": "2026-11-11",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Kenya"
-      ],
-      "excerpt": "At least eight people were killed in an ambush carried out by militants—suspected to be members of Al-Shabaab—against a convoy escorting workers engaged in a road construction project in the Mandera region of northeastern Kenya. The attack occurred on Tuesday morning, between 7:00 and 9:00 AM, near "
-    },
-    {
-      "id": "n_28f4f13e00",
-      "type": "news",
-      "title": "The United States confirms that it has withdrawn its forces from the Baledogle base.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/the-united-states-confirms-that-it-has-withdrawn-its-forces-from-the-baledogle-base/",
-      "date": "2026-11-11",
-      "region": "Somalia",
-      "tags": [
-        "Military"
-      ],
-      "excerpt": "The United States government has officially confirmed, for the first time, that its forces have withdrawn from the Baledogle military base in the Lower Shabelle region. The departure follows the deterioration of the base’s runway, the repair of which would have required tens of millions of dollars. "
-    },
-    {
-      "id": "n_7a107a519c",
-      "type": "news",
-      "title": "US embassy refutes Houthis’ Yemen blockade claims, highlights siege on Taiz",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/11/11/us-embassy-refutes-houthis-yemen-blockade-claims-highlights-siege-on-taiz?traffic_source=rss",
-      "date": "2026-11-11",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis"
-      ],
-      "excerpt": "US embassy says goods still flowing into Yemeni areas under Houthi control, while accusing the rebels of besieging Taiz."
-    },
-    {
-      "id": "n_6db0544f7a",
-      "type": "news",
-      "title": "A journey down Egypt's Red Sea coast to find Sufi saints and a mystical lyre",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/news/journey-down-egypts-red-sea-coast-revealed-sufi-saints-and-mystical-lyre",
-      "date": "2026-11-11",
-      "region": "Red Sea",
-      "tags": [
-        "Red Sea"
-      ],
-      "excerpt": "A journey down Egypt's Red Sea coast to find Sufi saints and a mystical lyre \n\n    \n    \n\n          \n      \n      \n        Submitted by \nSean Mathews\n on \nMon, 11/09/2026 - 10:44\n\n        \n      \n    \n      \n    \n                El-Quseir once welcomed explorers, warriors and Hajj pilgrims, but toda"
-    },
-    {
-      "id": "n_a0e0152d58",
-      "type": "news",
-      "title": "US embassy in Saudi Arabia urges Americans to 'exercise heightened vigilance' from Iranian, Houthi 'threats'",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-embassy-saudi-arabia-urges-americans-exercise-heightened-vigilance",
-      "date": "2026-11-11",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "US embassy in Saudi Arabia urges Americans to 'exercise heightened vigilance' from Iranian, Houthi 'threats'\n\n    \n    \n\n        \n    \n                The US embassy in Riyadh has warned Americans in Saudi Arabia and across the Middle East about potential \"threats\" from Iran and Yemen's Houthis.&nbs"
-    },
-    {
-      "id": "n_e303af13c0",
-      "type": "news",
-      "title": "Somalia: Mogadishu’s Daynile district gripped by deadly clashes amid forced evictions",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-mogadishu-daynile-deadly-clashes-forced-evictions/",
-      "date": "2026-11-09",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somali police personnel enforcing forced evictions and demolitions in Mogadishu’s Daynile district engaged in a fierce firefight with armed residents on Sunday, leaving casualties as the confrontation extended into a second day. The clashes erupted on Sunday aftern"
-    },
-    {
-      "id": "n_394e2070ed",
-      "type": "news",
-      "title": "Attacks escalate between Saudi-led forces and Yemen’s Iran-backed Houthis",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/10/attacks-escalate-between-saudi-led-forces-and-yemens-iran-backed-houthis?traffic_source=rss",
-      "date": "2026-11-10",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Saudi Arabia says it intercepted missiles fired by the Iran-backed Houthis in Yemen as attacks between them escalate."
     }
   ],
   "articles": [
