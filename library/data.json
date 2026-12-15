@@ -1,6 +1,402 @@
 {
-  "last_updated": "2026-12-13T20:53:17.901970+00:00",
+  "last_updated": "2026-12-15T00:29:22.013947+00:00",
   "news": [
+    {
+      "id": "n_2d8f44de47",
+      "type": "news",
+      "title": "Starlink Phone Service Reaches Seychelles",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/science-technology/technology/starlink-phone-service-reaches-seychelles",
+      "date": "2026-12-14",
+      "region": "Somalia",
+      "tags": [
+        "African Union"
+      ],
+      "excerpt": "Airtel Africa has launched its Starlink satellite-to-mobile service in Seychelles, letting compatible phones send texts and use WhatsApp and maps outside normal network coverage."
+    },
+    {
+      "id": "n_2e0291f9f0",
+      "type": "news",
+      "title": "MTN Launches First 5G in Ivory Coast",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/science-technology/technology/mtn-launches-first-5g-in-ivory-coast",
+      "date": "2026-12-14",
+      "region": "Somalia",
+      "tags": [
+        "African Union"
+      ],
+      "excerpt": "MTN has become the first operator in Côte d'Ivoire to offer commercial 5G, starting in 19 cities including Abidjan, Bouaké and Yamoussoukro."
+    },
+    {
+      "id": "n_994eadcb04",
+      "type": "news",
+      "title": "Villa Crush Coventry 6-0, Jackson Hat-Trick",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/sports/football/villa-crush-coventry-6-0-jackson-hat-trick",
+      "date": "2026-12-14",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Nicolas Jackson scored his first Aston Villa hat-trick and Alysson added two as Unai Emery's side equalled their biggest away win in the Premier League."
+    },
+    {
+      "id": "n_dbbddce056",
+      "type": "news",
+      "title": "Arsenal Beat Bournemouth 4-1, Lead by Six",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/sports/football/arsenal-beat-bournemouth-4-1-lead-by-six",
+      "date": "2026-12-14",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Martin Odegaard scored twice as Arsenal ended a run of draws at the Emirates and moved six points clear after Manchester City's 3-3 draw with Chelsea."
+    },
+    {
+      "id": "n_49075e8dfe",
+      "type": "news",
+      "title": "G20 Opens in Miami, South Africa Excluded",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/g20-opens-in-miami-south-africa-excluded",
+      "date": "2026-12-14",
+      "region": "Kenya",
+      "tags": [
+        "Kenya"
+      ],
+      "excerpt": "The G20 leaders' summit opened at Trump's Doral resort in Florida, with Putin joining by video and only Nigeria and Kenya invited from Africa."
+    },
+    {
+      "id": "n_04c01f6d2e",
+      "type": "news",
+      "title": "Somalia: Soldiers Captured in Baidoa Released After Elders’ Mediation",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-soldiers-captured-in-baidoa-released-after-elders-mediation",
+      "date": "2026-12-14",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Military"
+      ],
+      "excerpt": "The handover marks a new development in efforts to address the fate of military personnel captured during the escalating conflict between forces loyal to the ousted Southwest State President Abdiaziz Hassan Mohamed Laftagareen and troops aligned with the term-expired federal government."
+    },
+    {
+      "id": "n_a8c88df5f4",
+      "type": "news",
+      "title": "Who Owns Somali Airlines? Law Says 51%",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/who-owns-somali-airlines-law-says-51",
+      "date": "2026-12-14",
+      "region": "Somalia",
+      "tags": [
+        "African Union"
+      ],
+      "excerpt": "A 1979 law says the Somali state must hold at least 51% of Somali Airlines. Officials have not said who owns the relaunched carrier, and critics say Daallo is behind it."
+    },
+    {
+      "id": "n_ffa6844ee3",
+      "type": "news",
+      "title": "Troops at Baidoa Airport in Dire Condition",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/baidoa-troops-cut-off-camp-in-dire-state",
+      "date": "2026-12-14",
+      "region": "Somalia",
+      "tags": [
+        "Maritime"
+      ],
+      "excerpt": "Federal troops remain cut off at the UK camp in Baidoa and conditions are described as dire. New reports sent to Garowe Online, not yet verified, point to movements by senior figures and detainees."
+    },
+    {
+      "id": "n_bc661a8fb2",
+      "type": "news",
+      "title": "Somalia: FGS Troops Face Uncertainty at Baidoa Airport",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-fgs-troops-face-uncertainty-at-baidoa-airport",
+      "date": "2026-12-14",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Military",
+        "Maritime"
+      ],
+      "excerpt": "The meeting comes amid reported disagreements between military officers and soldiers over what should happen next. A senior officer reportedly told troops on Saturday that they would leave the camp, but Elay and other officials said Sunday that they would remain there until a solution was reached."
+    },
+    {
+      "id": "n_d31a758eb2",
+      "type": "news",
+      "title": "Ship Carrying Livestock From Somalia Catches Fire After Missile Attack Off Oman",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/ship-carrying-livestock-from-somalia-catches-fire-after-missile-attack-off-oman",
+      "date": "2026-12-14",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "Oman's Coast Guard launched a search and rescue operation, with help from local fishermen, to locate the missing sailors and assist the surviving crew members. Those rescued were taken to Khasab Port for assistance."
+    },
+    {
+      "id": "n_be2f6055cd",
+      "type": "news",
+      "title": "Darod Elders Rule on Deadly Sanaag Clan Clash",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/puntland/darod-elders-rule-on-deadly-sanaag-clan-clash",
+      "date": "2026-12-14",
+      "region": "Somalia",
+      "tags": [
+        "Clan Conflict"
+      ],
+      "excerpt": "The Darod Traditional Elders Council has issued its ruling to reconcile Reer Maxamuud Yuusuf and Reer Nuux Yuusuf, who fought each other in Sanaag region."
+    },
+    {
+      "id": "n_4c649bf6c8",
+      "type": "news",
+      "title": "Technical Fault Hits WhatsApp Business",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/science-technology/technology/technical-fault-hits-whatsapp-business",
+      "date": "2026-12-14",
+      "region": "Somalia",
+      "tags": [
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "Users in several countries have reported a technical fault affecting the WhatsApp Business messaging service, leaving some people struggling to send and receive messages."
+    },
+    {
+      "id": "n_35451d26e6",
+      "type": "news",
+      "title": "From Cairo 1997 to 2026: Somalia’s Stagnation",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/opinions/opinion/from-cairo-1997-to-2026-somalias-stagnation",
+      "date": "2026-12-13",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": ""
+    },
+    {
+      "id": "n_a054bb2571",
+      "type": "news",
+      "title": "Light at the End of Somalia’s Tunnel?",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/opinions/opinion/light-at-the-end-of-somalias-tunnel",
+      "date": "2026-12-13",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": ""
+    },
+    {
+      "id": "n_e25e4a21b5",
+      "type": "news",
+      "title": "More than 70 soldiers captured in the battle of Baidoa have been released.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/more-than-70-soldiers-captured-in-the-battle-of-baidoa-have-been-released/",
+      "date": "2026-12-14",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Officers loyal to the former president of the Southwest State administration, Abdiaziz Hassan Mohamed &#8220;Laftagaren,&#8221; have released more than 70 soldiers from the Federal Government of Somalia’s forces who were captured during recent fighting in the city of Baidoa, in the Bay region. The r"
+    },
+    {
+      "id": "n_2767e047a5",
+      "type": "news",
+      "title": "NISA Confirms that Al-Shabaab’s chief financial officer has been killed",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/nisa-confirms-that-al-shabaabs-chief-financial-officer-has-been-killed/",
+      "date": "2026-12-14",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Security"
+      ],
+      "excerpt": "The Somali National Intelligence and Security Agency (NISA) announced that a senior Al-Shabaab official—who had long managed the group’s finances—was killed in an operation conducted jointly by intelligence forces and international partners. In a statement released on its X (formerly Twitter) accoun"
+    },
+    {
+      "id": "n_c0200120dc",
+      "type": "news",
+      "title": "Somali Airlines relaunched after 35 years",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/somali-airlines-relaunched-after-35-years/",
+      "date": "2026-12-14",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union"
+      ],
+      "excerpt": "Somali Airlines, the national carrier of Somalia, has been officially reactivated after a 35-year hiatus that began with the collapse of the central government in 1991. The airline’s return was marked by the arrival of its first aircraft—a Bombardier Dash 8-400 bearing the Somali Airlines livery—whi"
+    },
+    {
+      "id": "n_51244c35ee",
+      "type": "news",
+      "title": "Israel’s new government Pledges to strengthen relations and cooperation with Somaliland.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/israels-new-government-pledges-to-strengthen-relations-and-cooperation-with-somaliland/",
+      "date": "2026-12-14",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Israel"
+      ],
+      "excerpt": "The new government of Israel has expressed its desire to further strengthen its relationship and cooperation with Somaliland. This follows a congratulatory message sent by Somaliland’s Minister of Foreign Affairs, Abdirahman Dahir Adan, to Israel’s new leadership—a gesture that received a prompt res"
+    },
+    {
+      "id": "n_37463bce55",
+      "type": "news",
+      "title": "Ethiopia Needs More Than Geopolitical Leverage",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/14/ethiopia-needs-more-than-geopolitical-leverage/",
+      "date": "2026-12-14",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Maritime"
+      ],
+      "excerpt": "Gulf partnerships and maritime routes widen options while risking new dependencies\nThe post Ethiopia Needs More Than Geopolitical Leverage appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_19c2c42234",
+      "type": "news",
+      "title": "Habesha Breweries Registers Additional Shares after Raising ETB524m",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54053/",
+      "date": "2026-12-14",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "African Union"
+      ],
+      "excerpt": "Habesha Breweries has secured regulatory approval to register an additional 249,837 shares, following an earlier share offer that generated 523.76 million birr through the conversion of shareholder dividends into equity. According to a statement issued on Monday, the Ethiopian Capital Market Authori"
+    },
+    {
+      "id": "n_5a2301c202",
+      "type": "news",
+      "title": "Moscow’s Africa Ambition Meets a Continent with Wider Options, Sharper Leverage",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54050/",
+      "date": "2026-12-14",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "The post-war international order is fraying, yet no durable replacement has taken its place. Washington’s influence is being tested, Beijing is extending its economic reach, and Moscow is seeking to reclaim strategic ground. As alignments grow more transactional, Africa has become a central arena in"
+    },
+    {
+      "id": "n_d1ee809d08",
+      "type": "news",
+      "title": "India’s BHEL Wins Equipment Order for Dangote’s Ethiopian Fertiliser Project",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54046/",
+      "date": "2026-12-14",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "India’s state-owned engineering giant, Bharat Heavy Electricals Limited (BHEL), has secured a contract worth up to 25 billion Indian rupees (approximately USD 295 million) to supply nine gas turbine generator packages for fertiliser projects being developed by Nigeria’s Dangote Group in Ethiopia and"
+    },
+    {
+      "id": "n_a1d4d5136f",
+      "type": "news",
+      "title": "Mozambique: Ethiopian Airlines gets LAM’s controls, but not its shares",
+      "source": "Africa Report",
+      "url": "https://www.theafricareport.com/439287/mozambique-ethiopian-airlines-gets-lams-controls-but-not-its-shares/",
+      "date": "2026-12-14",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Maputo has handed its loss-making flag carrier to Africa’s largest airline for a decade without selling a single share. Whether that rescues LAM depends less on who owns the airline than on who is allowed to make its hardest decisions."
+    },
+    {
+      "id": "n_77124220fb",
+      "type": "news",
+      "title": "How do the Houthis keep attacking Saudi Arabia?",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
+      "date": "2026-12-14",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "Yemen’s Houthis are attacking Saudi Arabia with increasing frequency and intensity."
+    },
+    {
+      "id": "n_8b6a35b301",
+      "type": "news",
+      "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
+      "date": "2026-12-14",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "Fighting around the city of Taiz, besieged by the Houthis, remains intense."
+    },
+    {
+      "id": "n_2aa4cf7e98",
+      "type": "news",
+      "title": "'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/news/disappointment-saudi-arabia-wants-help-against-houthis-trump-presses-israel-normalisation",
+      "date": "2026-12-14",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union",
+        "Israel"
+      ],
+      "excerpt": "'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation \n\n    \n    \n\n          \n      \n      \n        Submitted by \nSean Mathews\n on \nMon, 12/14/2026 - 20:04\n\n        \n      \n    \n      \n    \n                Saudi Arabia has received few assurances of addition"
+    },
+    {
+      "id": "n_0e2d6bc133",
+      "type": "news",
+      "title": "Saudi-backed Yemeni government says it struck Houthi positions west of Taiz",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-backed-yemeni-government-says-it-struck-houthi-positions-west-taiz",
+      "date": "2026-12-14",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "Saudi-backed Yemeni government says it struck Houthi positions west of Taiz\n\n    \n    \n\n        \n    \n                The Saudi-backed Yemeni government said it had carried out air strikes on Houthi positions in Milat, in the Dhubab area west of Taiz."
+    },
+    {
+      "id": "n_4e22b0fb22",
+      "type": "news",
+      "title": "Saudi-led coalition says it 'thwarted' Houthi attempt to hit civilian object in Riyadh",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-thwarted-houthi-attempt-hit-civilian-object",
+      "date": "2026-12-14",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "Saudi-led coalition says it 'thwarted' Houthi attempt to hit civilian object in Riyadh\n\n    \n    \n\n        \n    \n                The Saudi-led coalition said on Monday that it had thwarted a Houthi drone attack on a civilian object in Riyadh.\n\nThe statement was released after AFP had reported that a"
+    },
+    {
+      "id": "n_6efde80c2d",
+      "type": "news",
+      "title": "UK-made munition apparently used in Saudi air strike that killed 57 in Yemen",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/news/uk-made-munition-apparently-used-saudi-airstrike-killed-57-yemen",
+      "date": "2026-12-14",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "UK-made munition apparently used in Saudi air strike that killed 57 in Yemen\n\n    \n    \n\n          \n      \n      \n        Submitted by \nImran Mulla\n on \nMon, 12/14/2026 - 12:57\n\n        \n      \n    \n      \n    \n                Fragments recovered from Friday's Saudi strike on a Houthi-run detention "
+    },
     {
       "id": "n_4ed7ac6c0d",
       "type": "news",
@@ -3797,424 +4193,6 @@
         "African Union"
       ],
       "excerpt": "Saudi-led coalition spokesman Turki al-Maliki says the &#039;best solution is the political solution&#039;."
-    },
-    {
-      "id": "n_adbbb92e08",
-      "type": "news",
-      "title": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
-      "date": "2026-11-29",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis"
-      ],
-      "excerpt": "Aden, the government&#039;s interim capital and Yemen&#039;s aid hub, could be the next front line."
-    },
-    {
-      "id": "n_b5ddaa1bbb",
-      "type": "news",
-      "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
-      "date": "2026-11-29",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "Announcement comes as Houthi media report Saudi attack on Yemen&#039;s Ras Isa port."
-    },
-    {
-      "id": "n_18e4ebd0c5",
-      "type": "news",
-      "title": "Saudi-led coalition strikes Houthi targets in Yemen",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
-      "date": "2026-11-29",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Saudi-led coalition released video showing strikes in Yemen targeting ‘vital resources’ of Houthi missile production."
-    },
-    {
-      "id": "n_555a30c194",
-      "type": "news",
-      "title": "Kidist Tesfaye: The Ethiopian-American whose trip home led to Ethiopia’s first femtech start-up",
-      "source": "Africa Report",
-      "url": "https://www.theafricareport.com/437753/kidist-tesfaye-the-ethiopian-american-whose-trip-home-led-to-ethiopias-first-femtech-start-up/",
-      "date": "2026-11-28",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Maritime"
-      ],
-      "excerpt": "At 23, Kidist Tesfaye abandoned a promising career in US banking to volunteer at a government hospital in her birth country. Ten years on, the YeneHealth founder talks about her scepticism of imported healthcare solutions, and her disillusionment with corporate America."
-    },
-    {
-      "id": "n_7cd578ac83",
-      "type": "news",
-      "title": "Ethiopia: Tigrayans accuse Amhara militias of ‘colonisation’",
-      "source": "Africa Report",
-      "url": "https://www.theafricareport.com/437818/ethiopia-tigrayans-accuse-amhara-militias-of-colonisation/",
-      "date": "2026-11-27",
-      "region": "Ethiopia",
-      "tags": [
-        "Tigray",
-        "Ethiopia",
-        "Militia",
-        "Displacement"
-      ],
-      "excerpt": "Residents of Ethiopia’s contested Western Tigray describe beatings, seized homes and farmland, and a ban on Tigrinya in schools – while hundreds of thousands displaced by the 2020-22 war wonder whether they will ever go home."
-    },
-    {
-      "id": "n_cd6e4646ae",
-      "type": "news",
-      "title": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
-      "date": "2026-11-28",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis"
-      ],
-      "excerpt": "About 1.8 million people face emergency levels of hunger in government-held areas, according to the UN."
-    },
-    {
-      "id": "n_4b519f0020",
-      "type": "news",
-      "title": "Saudi strike kills ’11 civilians’ in Yemen’s Taiz: Houthi media",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/11/27/saudi-strike-kills-11-civilians-in-yemens-taiz-houthi-media?traffic_source=rss",
-      "date": "2026-11-27",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Hostilities between Iran-backed Houthis and Saudi-backed coalition continue to push Yemen into a humanitarian crisis."
-    },
-    {
-      "id": "n_61d6fed467",
-      "type": "news",
-      "title": "Puntland’s Deni calls Somalia president’s UAE interference claim ‘unfortunate’",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/puntland-deni-calls-somalia-president-uae-interference-claim-unfortunate/",
-      "date": "2026-11-26",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Puntland",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Puntland President Said Abdullahi Deni on Wednesday dismissed Somalia President Hassan Sheikh Mohamud’s charge of United Arab Emirates interference—framed by some federal officials as an “open invasion”—as an outdated political habit and a source of national embarr"
-    },
-    {
-      "id": "n_aa36a77c91",
-      "type": "news",
-      "title": "Moyale and the Limits of Kenya’s Silence on Ethiopia",
-      "source": "African Arguments",
-      "url": "https://africanarguments.org/2026/11/moyale-and-the-limits-of-kenyas-silence-on-ethiopia/?utm_source=rss&utm_medium=rss&utm_campaign=moyale-and-the-limits-of-kenyas-silence-on-ethiopia",
-      "date": "2026-11-25",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Kenya"
-      ],
-      "excerpt": "At the end of October, staff from UNHCR and the Kenya Red Cross began issuing coded wristbands to Ethiopian families sheltering in schools and churches in Moyale, a town in Kenya&#8217;s Marsabit County that shares its name, and in practice its streets, with the Ethiopian town across the border. By "
-    },
-    {
-      "id": "n_ce3fd1b88e",
-      "type": "news",
-      "title": "‘Symbolic’: Why did UK sanction Yemen’s Houthis amid attacks on Saudi?",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/11/26/symbolic-why-did-uk-sanction-yemens-houthis-amid-attacks-on-saudi?traffic_source=rss",
-      "date": "2026-11-26",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "UK sanctions Iran-backed group and its leaders, accusing them of undermining stability in the Middle East."
-    },
-    {
-      "id": "n_3701c7e266",
-      "type": "news",
-      "title": "Blasts reported in Yemen's Houthi-held Hodeidah, while government forces attack positions south of Taiz",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/blasts-reported-yemens-houthi-held-hodeidah-while-yemeni-forces-attacks",
-      "date": "2026-11-26",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "Blasts reported in Yemen's Houthi-held Hodeidah, while government forces attack positions south of Taiz\n\n    \n    \n\n        \n    \n                Al Jazeera reports, citing local sources, that blasts have been heard in western Yemen's Houthi-controlled Hodeidah.\n\nThe Saudi-led coaltion had recently "
-    },
-    {
-      "id": "n_30a95872ed",
-      "type": "news",
-      "title": "Houthi shelling reportedly kills woman in Yemen's Taiz",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-shelling-reportedly-kills-woman-yemens-taiz",
-      "date": "2026-11-26",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "Maritime"
-      ],
-      "excerpt": "Houthi shelling reportedly kills woman in Yemen's Taiz\n\n    \n    \n\n        \n    \n                Houthi shelling south east of Yemen's Taiz has killed a woman and wounded at least seven others, including a child, the government-run Saba news agency reported."
-    },
-    {
-      "id": "n_0647daf471",
-      "type": "news",
-      "title": "Somalia cabinet rewrites election laws the day after Museveni talks",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-cabinet-rewrites-election-laws-after-museveni-talks/",
-      "date": "2026-11-25",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Elections",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia&#8217;s cabinet on Tuesday approved amendments to 23 articles of the National Elections Law and eight articles of the law on political organisations and parties. The headline changes are technical-sounding but politically decisive: parliamentary candidates "
-    },
-    {
-      "id": "n_aa99a09628",
-      "type": "news",
-      "title": "The tensions playing out in Kenya’s marine conservation",
-      "source": "African Arguments",
-      "url": "https://africanarguments.org/2026/11/the-tensions-playing-out-in-kenyas-marine-conservation-2/?utm_source=rss&utm_medium=rss&utm_campaign=the-tensions-playing-out-in-kenyas-marine-conservation-2",
-      "date": "2026-11-24",
-      "region": "Kenya",
-      "tags": [
-        "Kenya"
-      ],
-      "excerpt": "Mombasa, Kenya: Khadija Dossa charmed a group of visitors at her village in Wasini Island in Kenya’s coastal region with tales of how conserving coral reefs was improving livelihoods in her community. When she finally delivered her message however, it was clear there were gaps that needed mending. D"
-    },
-    {
-      "id": "n_a384ff5d2e",
-      "type": "news",
-      "title": "Somalia parliament speaker accuses neighbours of colluding with Al-Shabaab",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-speaker-accuses-neighbours-colluding-al-shabaab/",
-      "date": "2026-11-24",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Ethiopia",
-        "Kenya",
-        "Somalia",
-        "Israel"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia’s parliamentary speaker has accused Kenya, Ethiopia and Uganda of colluding with the Islamist group Al-Shabaab, alleging that Israel has assembled African Union troop-contributing countries, the militants and forces loyal to a former regional leader into a "
-    },
-    {
-      "id": "n_f9480bffa2",
-      "type": "news",
-      "title": "Somalia replaces defence minister Ahmed Moallim Fiqi with Saadaq Omar Mohamed Hassan",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-replaces-defence-minister-ahmed-moallim-fiqi-saadaq-omar-mohamed-hassan/",
-      "date": "2026-11-24",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Mogadishu",
-        "Clan Conflict"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somali Prime Minister Hamza Abdi Barre removed Defence Minister Ahmed Moallim Fiqi on Monday and immediately installed lawmaker Saadaq Omar Mohamed Hassan (known as Saadaq Joon) in his place. The move is a limited cabinet reshuffle driven by clan power-sharing arit"
-    },
-    {
-      "id": "n_6e9c98d21f",
-      "type": "news",
-      "title": "Somali Airlines is expected to resume flights on December 10, 2026.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/somali-airlines-is-expected-to-resume-flights-on-december-10-2026/",
-      "date": "2026-11-24",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Maritime"
-      ],
-      "excerpt": "Somalia’s Minister of Transport and Civil Aviation, Mohamed Farah Nuh, has announced that the national carrier, Somali Airlines, will resume flights on December 10, 2026, following a hiatus of more than 35 years. The Minister stated that preparations for the airline&#8217;s reactivation are underway"
-    },
-    {
-      "id": "n_cea4bd47eb",
-      "type": "news",
-      "title": "President Museveni accepts invitation to visit Somalia following talks with Hassan Sheikh",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/president-museveni-accepts-invitation-to-visit-somalia-following-talks-with-hassan-sheikh/",
-      "date": "2026-11-24",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Somali President Hassan Sheikh Mohamud and his Ugandan counterpart, Yoweri Kaguta Museveni, discussed the political conflict in Somalia, calling for strengthened cooperation between the Federal Government, the regional states, and other political stakeholders. A joint communiqué issued following Pre"
-    },
-    {
-      "id": "n_b884e67c08",
-      "type": "news",
-      "title": "Ethiopia Needs Political Reconciliation, Not Another Military Victory",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/11/24/ethiopia-needs-political-reconciliation-not-another-military-victory/?utm_source=rss&utm_medium=rss&utm_campaign=ethiopia-needs-political-reconciliation-not-another-military-victory&utm_source=rss&utm_medium=rss&utm_campaign=ethiopia-needs-political-reconciliation-not-another-military-victory",
-      "date": "2026-11-23",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Military"
-      ],
-      "excerpt": "What Tibor Nagy’s insights reveal about Ethiopia’s political choices.\nThe post Ethiopia Needs Political Reconciliation, Not Another Military Victory appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_636304af16",
-      "type": "news",
-      "title": "The tensions playing out in Kenya’s marine conservation",
-      "source": "African Arguments",
-      "url": "https://africanarguments.org/2026/11/the-tensions-playing-out-in-kenyas-marine-conservation/?utm_source=rss&utm_medium=rss&utm_campaign=the-tensions-playing-out-in-kenyas-marine-conservation",
-      "date": "2026-11-24",
-      "region": "Kenya",
-      "tags": [
-        "Kenya"
-      ],
-      "excerpt": "Mombasa, Kenya: Khadija Dossa charmed a group of visitors at her village in Wasini Island in Kenya’s coastal region with tales of how conserving coral reefs was improving livelihoods in her community. When she finally delivered her message however, it was clear there were gaps that needed mending. D"
-    },
-    {
-      "id": "n_64e8a37995",
-      "type": "news",
-      "title": "11 injured in Houthi attack on Riyadh tower, Saudi civil defence says",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/11/24/saudi-led-coalition-condemns-terrorist-attack-on-tower-in-riyadh?traffic_source=rss",
-      "date": "2026-11-24",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Two Saudi nationals, nine foreigners injured in Houthi attack on building in Riyadh&#039;s financial district."
-    },
-    {
-      "id": "n_3c06766719",
-      "type": "news",
-      "title": "Somalia’s president accepts Museveni-mediated election dialogue, abandons unilateral vote plans",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-president-accepts-museveni-mediated-election-dialogue/",
-      "date": "2026-11-23",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Elections",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia’s President Hassan Sheikh Mohamud and Ugandan President Yoweri Museveni reached agreement on Monday following the Somali leader’s one-day visit to Kampala. Mohamud accepted a Museveni-mediated process designed to convene the full spectrum of Somalia’s oppos"
-    },
-    {
-      "id": "n_1038eb0b85",
-      "type": "news",
-      "title": "The Somali government Announces that 285 Al-Shabaab members, including commanders, have been killed in military operations.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/the-somali-government-announces-that-285-al-shabaab-members-including-commanders-have-been-killed-in-military-operations/",
-      "date": "2026-11-23",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Military"
-      ],
-      "excerpt": "The Somali government has announced that 285 members of the Al-Shabaab group—including 12 senior commanders and key figures within the group’s leadership—were killed during planned military operations in the Daynuunay area of ​​the Bay region over the past few days. Minister of Defense Ahmed Moallim"
-    },
-    {
-      "id": "n_bd3aba68f4",
-      "type": "news",
-      "title": "Commander of the Ugandan Land Forces inspects the withdrawal plan for UPDF troops in Somalia",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/commander-of-the-ugandan-land-forces-inspects-the-withdrawal-plan-for-updf-troops-in-somalia/",
-      "date": "2026-11-23",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "The Commander of the Uganda Land Forces, Brigadier General Kayanja Muhanga, visited Ugandan troops operating in Somalia—who are part of the African Union Support and Stabilization Mission in Somalia (AUSSOM)—to assess the progress of the troop withdrawal plan, the status of ongoing operations, and t"
-    },
-    {
-      "id": "n_5c161abe69",
-      "type": "news",
-      "title": "ISIS and Al-Shabaab carry out attacks and explosions in areas within Puntland",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/isis-and-al-shabaab-carry-out-attacks-and-explosions-in-areas-within-puntland/",
-      "date": "2026-11-23",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Puntland"
-      ],
-      "excerpt": "An attack carried out by the Islamic State (Daesh) group around midnight last night on a Golis Telecommunications facility in the Sheebaab area of ​​the Bari region resulted in the deaths of four people, including two company employees and two soldiers. The targeted facility was completely engulfed "
-    },
-    {
-      "id": "n_6cf95f78b4",
-      "type": "news",
-      "title": "Red Sea tensions: How Djibouti is profiting from the global maritime crisis",
-      "source": "Africa Report",
-      "url": "https://www.theafricareport.com/437037/red-sea-tensions-how-djibouti-is-profiting-from-the-global-maritime-crisis/",
-      "date": "2026-11-23",
-      "region": "Djibouti",
-      "tags": [
-        "Red Sea",
-        "Djibouti",
-        "Security",
-        "Maritime"
-      ],
-      "excerpt": "Unsettled by insecurity in the Persian Gulf, shipping companies are redrawing their routes. But the extra cost of detours is also drawing them back towards Suez — a realignment that is boosting Djibouti."
-    },
-    {
-      "id": "n_c287f1964d",
-      "type": "news",
-      "title": "EACJ steps into Somalia constitutional crisis over president term extension",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/eacj-steps-into-somalia-constitutional-crisis-president-term-extension/",
-      "date": "2026-11-22",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia’s constitutional crisis has reached the East African Court of Justice after six Supreme Court judges, including the ousted Chief Justice, filed a case against the federal government. The judges took the step after President Hassan Sheikh Mohamud rejected th"
-    },
-    {
-      "id": "n_9daa57c4fa",
-      "type": "news",
-      "title": "Somalia quietly relaunches failed operation Banooda with major troop convoy",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/archives/somalia-quietly-relaunches-failed-operation-banooda-major-reinforcements/",
-      "date": "2026-11-22",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia",
-        "African Union",
-        "Military",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia’s federal government has sent a large military convoy from Mogadishu toward Yaqbariwayne village, signaling the resumption of the stalled Operation Banooda after a major setback against Al-Shabaab along the Mogadishu-Baidoa road. Residents near Bellidogle a"
-    },
-    {
-      "id": "n_78ef949746",
-      "type": "news",
-      "title": "Somaliland Says that U.S. recognition could lead to a diplomatic shift similar to that of Kosovo.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/somaliland-says-that-u-s-recognition-could-lead-to-a-diplomatic-shift-similar-to-that-of-kosovo/",
-      "date": "2026-11-22",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Israel"
-      ],
-      "excerpt": "Somaliland’s representative to Israel, Dr. Mohamed Haji, stated that if the United States were to recognize Somaliland’s independence, it could trigger a diplomatic shift similar to the one seen in the case of Kosovo—where other nations subsequently felt emboldened to extend their own recognition. “"
     }
   ],
   "articles": [
