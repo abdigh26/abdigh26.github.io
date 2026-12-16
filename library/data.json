@@ -1,6 +1,339 @@
 {
-  "last_updated": "2026-12-15T00:29:22.013947+00:00",
+  "last_updated": "2026-12-16T01:53:31.397558+00:00",
   "news": [
+    {
+      "id": "n_71a4fbaa65",
+      "type": "news",
+      "title": "Rubio and Vance Photographed Chatting With Russia's Lavrov at G20 Dinner",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/rubio-and-vance-photographed-chatting-with-russias-lavrov-at-g20-dinner",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Moscow circulated pictures of the US secretary of state and vice president with Russia's foreign minister and captioned them \"Isolation of Russia in process.\" Marco Rubio called the talks \"mostly casual and social.\""
+    },
+    {
+      "id": "n_77cee7c8e5",
+      "type": "news",
+      "title": "G20 Ends With Doral Declaration on Hormuz, Bab al-Mandab Shipping",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/g20-ends-with-doral-declaration-on-hormuz-bab-al-mandab-shipping",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Maritime"
+      ],
+      "excerpt": "G20 leaders closed their Miami summit with the Doral Declaration, saying free and safe navigation through the Strait of Hormuz, the Bab al-Mandab and the Black Sea is essential to durable growth."
+    },
+    {
+      "id": "n_292313623e",
+      "type": "news",
+      "title": "European Leaders Tell Putin at G20 to End the War in Ukraine",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/european-leaders-tell-putin-at-g20-to-end-the-war-in-ukraine",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Britain's Andy Burnham, European Commission President Ursula von der Leyen and Italy's Giorgia Meloni each urged Russian President Vladimir Putin to accept a ceasefire and end the war, after he addressed the G20 by video link."
+    },
+    {
+      "id": "n_5b24e6b12b",
+      "type": "news",
+      "title": "Somalia: Supreme Court Schedules New Hearing in Sheikh Sharif’s Constitutional Case",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/supreme-court-sets-new-sheikh-sharif-hearing",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Somalia's Supreme Court has set a hearing for Dec. 17 in Sheikh Sharif's constitutional case. His lawyer says the Nov. 5 ruling already settled the dispute."
+    },
+    {
+      "id": "n_aeade0d5e1",
+      "type": "news",
+      "title": "Al-Shabaab Seizes Third Town in Lower Shabelle in Less Than 18 Hours",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/security/al-shabaab-seizes-third-town-in-lower-shabelle-in-less-than-18-hours",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Mogadishu",
+        "Maritime"
+      ],
+      "excerpt": "Militants have reportedly moved into Daarusalaam, about 50 km from Mogadishu, after forces of the extra-constitutional government pulled out. It is the third locality reported lost in under 18 hours."
+    },
+    {
+      "id": "n_ae08a7ad19",
+      "type": "news",
+      "title": "Araghchi: Ghana Is Iran's Top Trade Partner",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/world/africa/araghchi-ghana-is-irans-top-trade-partner",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Iran's Foreign Minister Abbas Araghchi has called Ghana Iran's biggest trading partner in West Africa after meeting his Ghanaian counterpart in Accra."
+    },
+    {
+      "id": "n_f885f229d5",
+      "type": "news",
+      "title": "Iran Says It Still Sells Oil Despite Blockade",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/gulf-states/iran-says-it-still-sells-oil-despite-blockade",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Iran’s acting oil minister says the country is still selling crude despite a US naval blockade, contradicting US Treasury Secretary Scott Bessent, who said last week that Iran had “no oil on the water”."
+    },
+    {
+      "id": "n_d6a3890e59",
+      "type": "news",
+      "title": "Kaseya Fights to Keep Africa CDC Post",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/health/global-health/kaseya-fights-to-keep-africa-cdc-post",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Africa CDC's board has left a second term for its director general to African leaders, as staff critics allege intimidation and weak financial controls. Dr Jean Kaseya denies wrongdoing."
+    },
+    {
+      "id": "n_c2d5538d86",
+      "type": "news",
+      "title": "Somaliland Bars Somali Airlines From Airports",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somaliland/somaliland-bars-somali-airlines-from-airports",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "Self-declared Somaliland says Somali Airlines may not fly to or from any airport there, or operate in the airspace it claims. Its aviation ministry said no airline may operate without its prior authorisation."
+    },
+    {
+      "id": "n_fdcf017ead",
+      "type": "news",
+      "title": "Claim Aadan Madoobe Is in UK Base Denied",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/madoobe-spokesman-denies-uk-base-claim",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "The spokesman also described the fighting as a pre-planned attack, accusing foreign countries, some administrations and Somali politicians of involvement in a plan to weaken and destroy the South West administration."
+    },
+    {
+      "id": "n_b3a89f3fbb",
+      "type": "news",
+      "title": "Somalia: AUSSOM Warns of Possible Clashes in Baidoa",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-aussom-warns-of-possible-clashes-in-baidoa",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union",
+        "Military",
+        "Maritime"
+      ],
+      "excerpt": "According to the report, between 1,500 and 2,000 federal government troops are conducting military movements around Baidoa and preparing for a possible confrontation involving weapons and drones. The troops are also reportedly carrying out military reconnaissance operations."
+    },
+    {
+      "id": "n_67be040f8d",
+      "type": "news",
+      "title": "Fuel Crisis Drained Ethiopia's Flood Funds",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/environment/droughts-floods/fuel-crisis-drained-ethiopias-flood-funds",
+      "date": "2026-12-15",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Drought"
+      ],
+      "excerpt": "Ethiopia moved US$100 million out of flood and drought programmes to cope with its fuel emergency. The World Bank now plans grants to refill them as El Niño bites."
+    },
+    {
+      "id": "n_a129ce42aa",
+      "type": "news",
+      "title": "Africa CDC Chief's Fate Goes to Leaders",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/health/global-health/africa-cdc-chiefs-fate-goes-to-leaders",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "The agency's board could not agree on a second term for Director General Jean Kaseya, who calls the misconduct allegations against him a smear campaign, as the Ebola response strains its resources."
+    },
+    {
+      "id": "n_0d3e8246c4",
+      "type": "news",
+      "title": "Kenya Cuts Pump Prices as Oil Holds Low",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/markets/kenya-cuts-pump-prices-as-oil-holds-low",
+      "date": "2026-12-15",
+      "region": "Kenya",
+      "tags": [
+        "Kenya",
+        "Maritime"
+      ],
+      "excerpt": "Petrol and diesel fall by KSh3 a litre and kerosene by KSh24.63, but the regulator has also cut the support that held prices down, while crude stays near a four-month low."
+    },
+    {
+      "id": "n_cf87225738",
+      "type": "news",
+      "title": "Villa Somalia Grows More Isolated by the Day",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/villa-somalia-grows-more-isolated-by-the-day",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia"
+      ],
+      "excerpt": "As the extra-constitutional government trades accusations with the UAE and its neighbours and calls its opponents terrorists, soldiers and civilians in Baidoa pay the price, and regional officials warn that only Al-Shabaab stands to gain."
+    },
+    {
+      "id": "n_35e0b4aba7",
+      "type": "news",
+      "title": "Hormuz Tensions Flare as Iran Warns US",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/live/hormuz-tensions-flare-as-iran-warns-us",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Iran says more tankers have hit mines in Hormuz and has ordered its forces to strike US warships enforcing the blockade, while a Qatari LNG carrier was hit by an unidentified object. Here is what happened overnight and this morning, newest first."
+    },
+    {
+      "id": "n_ac625368e8",
+      "type": "news",
+      "title": "Baidoa Roundup: Probe Call, AU Directive",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/baidoa-roundup-probe-call-au-directive",
+      "date": "2026-12-15",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "African Union",
+        "Security"
+      ],
+      "excerpt": "56 South West lawmakers seek an independent probe of Ethiopian troops in Baidoa, as a leaked AUSSOM directive stresses security at the base."
+    },
+    {
+      "id": "n_9a99f59888",
+      "type": "news",
+      "title": "Somalia requests five-month IMF extension as $40 million budget support remains undisbursed",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-requests-five-month-imf-extension-40-million-budget-support/",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Mogadishu",
+        "Maritime"
+      ],
+      "excerpt": "MOGADISHU &#8211; (Somaliguardian) &#8211; Somalia has asked the International Monetary Fund to extend its Extended Credit Facility by five months, to 17 May 2027, after domestic revenue fell well short of targets and delayed the program’s final reviews. Roughly $40 million in remaining budget suppo"
+    },
+    {
+      "id": "n_66861e678f",
+      "type": "news",
+      "title": "AU warns Somali federal troops in Baidoa preparing for combat",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/au-warns-somali-forces-baidoa-preparing-combat-rivals-control-city/",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Ethiopia",
+        "Somalia",
+        "African Union",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Ethiopian peacekeepers with the African Union mission in Somalia have warned that federal government troops gathered at a camp beside their base in Baidoa are preparing to resume fighting, while opposition forces that seized control of the the city have closed in o"
+    },
+    {
+      "id": "n_e133598486",
+      "type": "news",
+      "title": "Somaliland bans Somali Airlines flights from its airspace and airports",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/somaliland-bans-somali-airlines-flights-from-its-airspace-and-airports/",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Maritime"
+      ],
+      "excerpt": "The Ministry of Civil Aviation and Airport Development of Somaliland has officially prohibited Somali Airlines from conducting flights to or from airports in Somaliland, as well as from utilizing Somaliland’s airspace. A press release issued by the office of the Minister of Civil Aviation and Airpor"
+    },
+    {
+      "id": "n_cbfeabb840",
+      "type": "news",
+      "title": "SOLJA warns against interference in the independent media conference expected to open today in Borama.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/solja-warns-against-interference-in-the-independent-media-conference-expected-to-open-today-in-borama/",
+      "date": "2026-12-15",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland"
+      ],
+      "excerpt": "The Somaliland Journalists Association (SOLJA) has warned the Somaliland Ministry of Information, Culture, and Awareness against interfering with the consultative meeting of the independent media, which is set to open today in the city of Borama. SOLJA Chairperson Ahmed Khalid Farah stated that the "
+    },
+    {
+      "id": "n_496e4e55c0",
+      "type": "news",
+      "title": "Military Commanders Are Taking Over Ethiopia’s Police",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/15/military-commanders-are-taking-over-ethiopias-police/",
+      "date": "2026-12-15",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Military"
+      ],
+      "excerpt": "Installing army generals at the head of civilian police forces threatens human rights, democracy, and institutional independence\nThe post Military Commanders Are Taking Over Ethiopia’s Police appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_6245ce0398",
+      "type": "news",
+      "title": "How is Sudan’s war testing regional alliances?",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
+      "date": "2026-12-16",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Military"
+      ],
+      "excerpt": "Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options."
+    },
+    {
+      "id": "n_30a9ba2ce4",
+      "type": "news",
+      "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
+      "date": "2026-12-15",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Security"
+      ],
+      "excerpt": "Sudan accuses Ethiopia of backing an RSF build-up along its border as Egypt warns that its own security is at stake."
+    },
     {
       "id": "n_2d8f44de47",
       "type": "news",
@@ -3844,355 +4177,6 @@
         "Ethiopia"
       ],
       "excerpt": "War fatigue has weakened the TPLF, but the grievances driving conflict remain.\nThe post Federal Claims That the Tigray War Is Over May Yet Again Prove Premature appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_667e020dd9",
-      "type": "news",
-      "title": "Africa Re Posts 10.1% Profit Growth Despite USD31.1m Forex Loss",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53823/",
-      "date": "2026-12-02",
-      "region": "Ethiopia",
-      "tags": [
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "The African Reinsurance Corporation (Africa Re) reported a 10.1 percent increase in net profit to USD143.4 million for the first nine months of 2026, overcoming a USD31.1 million foreign exchange loss.&#160; According to unaudited financial results for the period ended September 30, stronger underwr"
-    },
-    {
-      "id": "n_8170bde36a",
-      "type": "news",
-      "title": "Chinese AI Firm Unisound Eyes Ethiopia for Overseas Expansion",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53820/",
-      "date": "2026-12-02",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "Chinese artificial intelligence firm Unisound is eyeing Ethiopia as a hub for its international expansion, unveiling plans to establish an AI token resource site in the country as part of a broader push into overseas markets.&#160; The company disclosed the initiative in a voluntary filing detailing"
-    },
-    {
-      "id": "n_9443279aac",
-      "type": "news",
-      "title": "Moody’s Places Ethiopia’s Sovereign Ratings on Review for Possible Upgrade",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53815/",
-      "date": "2026-12-02",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "African Union"
-      ],
-      "excerpt": "Moody’s Ratings has placed Ethiopia’s sovereign credit ratings on review for a possible upgrade following the government’s launch of an exchange offer on its defaulted USD1 billion Eurobond—a move that could conclude the country’s external debt restructuring.  On Tuesday, the rating agency placed th"
-    },
-    {
-      "id": "n_60c11ce7dc",
-      "type": "news",
-      "title": "CJC-1295 and Ipamorelin: A Complementary Peptide Research Strategy",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53812/",
-      "date": "2026-12-01",
-      "region": "Ethiopia",
-      "tags": [
-        "African Union"
-      ],
-      "excerpt": "Peptide research has grown a lot in recent decades, giving scientists new ways to study specific biological signaling pathways. Of the many compounds being studied, CJC-1295 and Ipamorelin stand out because they are thought to interact with the growth hormone regulatory network in different ways. In"
-    },
-    {
-      "id": "n_712fa44cf3",
-      "type": "news",
-      "title": "Kenya: the 2027 elections and the ‘Ethnic capture’",
-      "source": "African Arguments",
-      "url": "https://africanarguments.org/2026/12/kenya-the-2027-elections-and-the-ethnic-capture/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-the-2027-elections-and-the-ethnic-capture",
-      "date": "2026-12-02",
-      "region": "Kenya",
-      "tags": [
-        "Kenya",
-        "African Union",
-        "Elections"
-      ],
-      "excerpt": "How will over 700,000 university students in Kenya vote in next year’s general election on August 10? Will they vote with their conscience, or will they go to the polls and cast their ballots based on ethnicity? These questions are emerging as tribal alliances intensify, raising doubts about whether"
-    },
-    {
-      "id": "n_24b2a8b87a",
-      "type": "news",
-      "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss",
-      "date": "2026-12-03",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Saudi authorities say two Saudis and two Egyptians were hurt after air defences intercepted a Houthi missile."
-    },
-    {
-      "id": "n_701c1b9f4a",
-      "type": "news",
-      "title": "Famine warnings ‘flashing red’ in Somalia, South Sudan and Sudan, UN says",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says?traffic_source=rss",
-      "date": "2026-12-03",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Food Security"
-      ],
-      "excerpt": "Antonio Guterres calls for urgent action, saying millions in the three African countries were facing acute hunger."
-    },
-    {
-      "id": "n_de42065002",
-      "type": "news",
-      "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
-      "date": "2026-12-03",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Saudi-led coalition says four injured after intercepted Houthi cruise missile debris hits Riyadh office tower."
-    },
-    {
-      "id": "n_eb0651561e",
-      "type": "news",
-      "title": "Civilians reportedly killed in wave of covert UAE-US drone strikes in Somalia",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/civilians-killed-covert-uae-us-drone-strikes-somalia/",
-      "date": "2026-12-01",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union",
-        "Puntland",
-        "Mogadishu",
-        "Maritime"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; A joint investigation published by The Guardian has found that the United Arab Emirates and the United States appear to be conducting an intensive, largely undeclared campaign of drone strikes against Islamic State fighters in Somalia’s semi-autonomous Puntland reg"
-    },
-    {
-      "id": "n_7b80fbd417",
-      "type": "news",
-      "title": "Ethiopia’s Sudan Initiative Shows the Limits of Its Diplomatic Credibility",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/12/01/ethiopias-sudan-initiative-shows-the-limits-of-its-diplomatic-credibility/?utm_source=rss&utm_medium=rss&utm_campaign=ethiopias-sudan-initiative-shows-the-limits-of-its-diplomatic-credibility&utm_source=rss&utm_medium=rss&utm_campaign=ethiopias-sudan-initiative-shows-the-limits-of-its-diplomatic-credibility",
-      "date": "2026-12-01",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Military"
-      ],
-      "excerpt": "Accusations of military involvement have undermined Addis Ababa’s bid to broker peace.\nThe post Ethiopia’s Sudan Initiative Shows the Limits of Its Diplomatic Credibility appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_a84f5dc182",
-      "type": "news",
-      "title": "Yemeni government forces attack Houthi-held territory as battles spread",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss",
-      "date": "2026-12-01",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis"
-      ],
-      "excerpt": "Yemeni government calls for unity amid intensified conflict with Houthi forces across several key battlegrounds."
-    },
-    {
-      "id": "n_5955dfbd33",
-      "type": "news",
-      "title": "Saudi Arabia and Qatar sign defence pact",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-and-qatar-sign-defence-pact",
-      "date": "2026-12-01",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Saudi Arabia and Qatar sign defence pact\n\n    \n    \n\n        \n    \n                Saudi ⁠Arabia signed ⁠a ⁠defence cooperation agreement with Qatar on Tuesday amid the kingdom's ongoing conflict with Yemen's Houthis, according to a post from Saudi Defence Minister Khalid bin Salman Al Saud on X.\n\nT"
-    },
-    {
-      "id": "n_a4284091da",
-      "type": "news",
-      "title": "Negotiating with Al-Shabaab vital for Somalia’s recovery, senator Samatar says",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-senator-samatar-negotiating-al-shabaab-vital-recovery/",
-      "date": "2026-11-30",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia’s long catastrophe has been produced as much by its dominant political class, elements of the international community and the African Union as by Al-Shabaab, and any lasting peace therefore requires the participation of all these actors in negotiations rath"
-    },
-    {
-      "id": "n_6db939b9d4",
-      "type": "news",
-      "title": "Ethiopia rejects Somalia’s port offer in Nile mediation bid",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/ethiopia-rejects-somalia-port-offer-nile-mediation/",
-      "date": "2026-11-30",
-      "region": "Somalia",
-      "tags": [
-        "Ethiopia",
-        "Somalia",
-        "Mogadishu",
-        "Maritime"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia sought to mediate the long-running dispute between Egypt and Ethiopia over Nile waters by offering Addis Ababa commercial access to a port on its Indian Ocean coast, Egyptian Foreign Minister Badr Abdelatty said, but Ethiopia rejected the proposal during ta"
-    },
-    {
-      "id": "n_acab2d5c76",
-      "type": "news",
-      "title": "Somalia: Kenya forcing Laftagaren to keep his militias fighting alongside Al-Shabaab, Fiqi says",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-kenya-forcing-laftagaren-militias-al-shabaab-fiqi/",
-      "date": "2026-11-29",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Kenya",
-        "Somalia",
-        "Mogadishu",
-        "Militia"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Kenya has kept Somalia’s former Southwest State president Adiasis Laftagaren under arrest specifically to compel him to fight alongside Al-Shabaab in undermining the federal government, former defence minister Ahmed Moalim Fiqi said. Speaking last week, Fiqi said K"
-    },
-    {
-      "id": "n_21539d5716",
-      "type": "news",
-      "title": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
-      "date": "2026-11-30",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Despite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don&#039;t see peace on the horizon."
-    },
-    {
-      "id": "n_f5da34bc7a",
-      "type": "news",
-      "title": "Somali pirates briefly seize UAE cargo ship off Yemen; crew safe",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somali-pirates-seize-uae-cargo-ship-gulf-of-aden/",
-      "date": "2026-11-29",
-      "region": "Somalia",
-      "tags": [
-        "African Union",
-        "Security",
-        "Maritime",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Six armed men briefly seized a United Arab Emirates-owned cargo ship in the Gulf of Aden on Saturday before abandoning it the same day, maritime authorities and Somali security officials said. The crew of 19 locked themselves in a secure citadel and escaped unharme"
-    },
-    {
-      "id": "n_7ca79e22ea",
-      "type": "news",
-      "title": "Somalia state minister storms transport ministry with AK-47 over number plate kickbacks",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-state-minister-ak47-number-plate-kickbacks/",
-      "date": "2026-11-28",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Mogadishu",
-        "Maritime"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; A video that spread rapidly across social media on Thursday showed Somalia&#8217;s State Minister of Transport Abdikarim Abdow Hayder approaching the gates of the Ministry of Transport and Civil Aviation in a tactical vest and carrying an AK-47. Witnesses and journ"
-    },
-    {
-      "id": "n_acdc7f2836",
-      "type": "news",
-      "title": "Somali Supreme Court judges refuse to return to work after ruling president’s term expired",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somali-supreme-court-judges-refuse-return-work-president-term-expired/",
-      "date": "2026-11-27",
-      "region": "Somalia",
-      "tags": [
-        "Security",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Five Somali Supreme Court judges have refused an order to resume their duties, saying they cannot work independently while security forces occupy the court building and their personal protection remains withdrawn. In a letter to newly appointed Chief Justice Ibrahi"
-    },
-    {
-      "id": "n_13a49cd7af",
-      "type": "news",
-      "title": "Somaliland Deploys additional troops to the Awdal region.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/somaliland-deploys-additional-troops-to-the-awdal-region/",
-      "date": "2026-11-27",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Security"
-      ],
-      "excerpt": "The government of Somaliland has decided to deploy additional, robust security forces to the Awdal and Selel regions to contain the conflict-related tensions that have recently persisted in those areas. This decision was announced during a meeting of the Somaliland Security Council held in Hargeisa,"
-    },
-    {
-      "id": "n_3e43d077d6",
-      "type": "news",
-      "title": "Uganda deploys a new air force unit to Somalia to participate in the AUSSOM mission.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/uganda-deploys-a-new-air-force-unit-to-somalia-to-participate-in-the-aussom-mission/",
-      "date": "2026-11-27",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union",
-        "Security",
-        "Maritime"
-      ],
-      "excerpt": "Uganda has prepared its sixth aviation unit for deployment to Somalia, where it will serve as part of the African Union Support and Stabilization Mission in Somalia (AUSSOM). This comes at a time when Ugandan forces continue to play a vital role in the country&#8217;s security efforts. A send-off ce"
-    },
-    {
-      "id": "n_75e6e92e92",
-      "type": "news",
-      "title": "Somaliland’s representative to Israel Announces that President Hassan Sheikh previously established contact with Israel.",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/somalilands-representative-to-israel-announces-that-president-hassan-sheikh-previously-established-contact-with-israel/",
-      "date": "2026-11-27",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Somalia",
-        "Israel"
-      ],
-      "excerpt": "Somaliland’s representative to Israel, Dr. Mohamed Omar Haji Mahmoud (Mohamed Hagi), stated that the President of Somalia, Hassan Sheikh Mohamud, has previously engaged in relations and discussions with Israel. He noted that these interactions occurred at various times—including during the tenure of"
-    },
-    {
-      "id": "n_3aa31be728",
-      "type": "news",
-      "title": "Taiwan Appoints New Representative to Somaliland, Amid Opposition from China and Somalia to Ties Between Hargeisa and Taipei",
-      "source": "Somaliland Standard",
-      "url": "https://somalilandstandard.com/taiwan-appoints-new-representative-to-somaliland-amid-opposition-from-china-and-somalia-to-ties-between-hargeisa-and-taipei/",
-      "date": "2026-11-24",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Somalia"
-      ],
-      "excerpt": "Taiwan has appointed a new representative to Somaliland, following the announcement that its current representative in Hargeisa, Chenhwa Lou, will step down from his post and return to his home country, the office of Taiwan’s Premier stated on Tuesday. The newly appointed representative to Somalilan"
-    },
-    {
-      "id": "n_65da64cb13",
-      "type": "news",
-      "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
-      "date": "2026-11-29",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Saudi-led coalition spokesman Turki al-Maliki says the &#039;best solution is the political solution&#039;."
     }
   ],
   "articles": [
