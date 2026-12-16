@@ -1,6 +1,247 @@
 {
-  "last_updated": "2026-12-16T01:53:31.397558+00:00",
+  "last_updated": "2026-12-16T16:40:50.756168+00:00",
   "news": [
+    {
+      "id": "n_f5838c8c9a",
+      "type": "news",
+      "title": "Somalia: South West Ministry Accuses Al-Shabaab of Looting World Vision Clinic in Baidoa",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-south-west-ministry-accuses-al-shabaab-of-looting-world-vision-clinic-in-baidoa",
+      "date": "2026-12-16",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia",
+        "Displacement"
+      ],
+      "excerpt": "A South West State ministry says Al-Shabaab fighters looted a World Vision health facility in Baidoa, as UN agencies warn the fighting has displaced tens of thousands and cut people off from care."
+    },
+    {
+      "id": "n_3260cdf50c",
+      "type": "news",
+      "title": "Laftagareen Demands Baidoa Palace Handover",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/laftagareen-demands-baidoa-palace-handover",
+      "date": "2026-12-16",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "The ousted administration of South West State led by Abdiaziz Laftagareen has called for the handover of the regional presidential palace in Baidoa, as tensions continue over control of the state headquarters following recent fighting."
+    },
+    {
+      "id": "n_b1c9e804d3",
+      "type": "news",
+      "title": "Somalia: Extra-Constitutional Government Faces Pressure to Resolve South West Crisis",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-extra-constitutional-government-faces-pressure-to-resolve-south-west-crisis",
+      "date": "2026-12-16",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia",
+        "Maritime"
+      ],
+      "excerpt": "Somalia's extra-constitutional government told international representatives, including the C6+ group, that Al-Shabaab was behind the recent crisis in South West State, but the representatives pressed for a political settlement and its position failed to win their support, sources said."
+    },
+    {
+      "id": "n_677285a6f3",
+      "type": "news",
+      "title": "Baidoa Authorities Say 71 Bodies Counted in Somalia City After Fighting",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/baidoa-authorities-say-71-bodies-counted-in-somalia-city-after-fighting",
+      "date": "2026-12-16",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union",
+        "Military"
+      ],
+      "excerpt": "Baidoa city authorities under the Laftagareen administration said they had counted 71 bodies inside the city after the recent fighting, including 31 recovered from the 60th Division military headquarters."
+    },
+    {
+      "id": "n_3aa3ac7512",
+      "type": "news",
+      "title": "Somalia: Disputed Electoral Law Approved Amid Boycott",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-disputed-electoral-law-amendments-approved-as-more-than-100-lawmakers-boycott-session",
+      "date": "2026-12-16",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Members of both houses of Somalia's extra-constitutional parliament approved the disputed amendments to the electoral law on Wednesday, as more than 100 lawmakers stayed away from the session and declared it illegal."
+    },
+    {
+      "id": "n_76c8e5da98",
+      "type": "news",
+      "title": "Ethiopia Readies COP32 as Africa Gets a Third of Climate Cash",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/environment/climate-change/ethiopia-readies-cop32-as-africa-gets-a-third-of-climate-cash",
+      "date": "2026-12-16",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "A UN agency says climate finance reaching Africa covers only about 36% of what countries need, as Ethiopia sets out how it will run next year's summit in Addis Ababa after talks in Türkiye ended without a deal."
+    },
+    {
+      "id": "n_953b6e0950",
+      "type": "news",
+      "title": "Gold's Slide Puts Ethiopia's Export Boom to the Test",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/markets/golds-slide-puts-ethiopias-export-boom-to-the-test",
+      "date": "2026-12-16",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Maritime"
+      ],
+      "excerpt": "Bullion has lost about a third of its value since January, cutting what Ethiopia's central bank pays miners just as gold has become the country's biggest source of hard currency."
+    },
+    {
+      "id": "n_a1d3d2dce9",
+      "type": "news",
+      "title": "Somalia Roundup: Envoys Meet Opposition as Mogadishu Blames Foreign Actors for Baidoa",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-roundup-envoys-meet-opposition-as-mogadishu-blames-foreign-actors-for-baidoa",
+      "date": "2026-12-16",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia",
+        "African Union",
+        "Security",
+        "Mogadishu"
+      ],
+      "excerpt": "Western and Turkish diplomats reportedly offered security guarantees for planned talks in Mogadishu, the extra-constitutional government told envoys that Al-Shabaab and \"foreign actors\" are behind the Baidoa offensive, and Somali Airlines flew its first Umrah pilgrims to Saudi Arabia amid questions."
+    },
+    {
+      "id": "n_a1476d69a8",
+      "type": "news",
+      "title": "Uganda will withdraw all of its troops from Somalia by August, army chief says",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/uganda-withdraw-all-troops-somalia-august-army-chief/",
+      "date": "2026-12-16",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union",
+        "Military",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; On a mid-December afternoon, Uganda’s Chief of Defence Forces, General Muhoozi Kainerugaba, reduced two decades of military presence in Somalia to a single sentence. “In August of next year all Ugandan troops will be out of Somalia,” he wrote on X. The post restate"
+    },
+    {
+      "id": "n_98f72a01b6",
+      "type": "news",
+      "title": "When a Pastoralist Child Moves, Her Education Should Travel Too",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/16/when-a-pastoralist-child-moves-her-education-should-travel-too/",
+      "date": "2026-12-16",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Maritime"
+      ],
+      "excerpt": "Portable learning records, flexible calendars, and supported teachers could stop each seasonal move from becoming an educational restart\nThe post When a Pastoralist Child Moves, Her Education Should Travel Too appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_2f687caf40",
+      "type": "news",
+      "title": "Western Envoys, Regional Powers Sound Alarm over Ethiopia-Sudan Border Buildup",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54076/",
+      "date": "2026-12-16",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Back-to-back diplomatic interventions from Western powers and Middle Eastern states have underscored growing international anxiety that Sudan’s civil war is threatening to spill across its eastern frontier into Ethiopia. On December 16, 2026, ambassadors and special envoys representing the Group of "
+    },
+    {
+      "id": "n_6d323d0161",
+      "type": "news",
+      "title": "Ethiopia Dismisses Reports of 2028 AFCON Bid Withdrawal, Awaits CAF Verdict",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54065/",
+      "date": "2026-12-16",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Maritime"
+      ],
+      "excerpt": "Ethiopia has firmly rejected reports claiming it plans to withdraw its bid to host the 2028 Africa Cup of Nations (AFCON), affirming that both the federal government and the Ethiopian Football Federation (EFF) remain fully committed to staging the continental showpiece. In a strongly worded statemen"
+    },
+    {
+      "id": "n_782bd19f81",
+      "type": "news",
+      "title": "Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54061/",
+      "date": "2026-12-15",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Maritime"
+      ],
+      "excerpt": "Ethiopia received USD12.7 billion in infrastructure financing from multilateral development banks between 2002 and 2024, placing it second in Africa behind Egypt, according to a report published in December 2026 by the Organization for Economic Co-operation and Development. The OECD Development Cent"
+    },
+    {
+      "id": "n_52cc3d9349",
+      "type": "news",
+      "title": "Nearly all Creditors agree to Restructure Ethiopia’s USD1 billion Eurobond",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54058/",
+      "date": "2026-12-15",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "African Union"
+      ],
+      "excerpt": "Foreign bondholders holding 98.46 percent of Ethiopia’s USD1 billion Eurobond have backed a debt restructuring deal, clearing a major hurdle in the country’s debt overhaul and triggering a mandatory swap that binds all remaining investors.   According to the announcement from Ethiopian Ministry of F"
+    },
+    {
+      "id": "n_72efa1695c",
+      "type": "news",
+      "title": "Frehiwot Tamiru, the operator-turned-minister charged with Digital Ethiopia 2030",
+      "source": "Africa Report",
+      "url": "https://www.theafricareport.com/439647/frehiwot-tamiru-the-operator-turned-minister-charged-with-digital-ethiopia-2030/",
+      "date": "2026-12-16",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Ethiopia’s new minister of innovation and technology spent eight years turning the state telecom monopoly into a digital services group. Prime Minister Abiy Ahmed wants her to do the same for the whole economy."
+    },
+    {
+      "id": "n_712fa44cf3",
+      "type": "news",
+      "title": "Kenya: the 2027 elections and the ‘Ethnic capture’",
+      "source": "African Arguments",
+      "url": "https://africanarguments.org/2026/12/kenya-the-2027-elections-and-the-ethnic-capture/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-the-2027-elections-and-the-ethnic-capture",
+      "date": "2026-12-02",
+      "region": "Kenya",
+      "tags": [
+        "Kenya",
+        "African Union",
+        "Elections"
+      ],
+      "excerpt": "How will over 700,000 university students in Kenya vote in next year’s general election on August 10? Will they vote with their conscience, or will they go to the polls and cast their ballots based on ethnicity? These questions are emerging as tribal alliances intensify, raising doubts about whether"
+    },
+    {
+      "id": "n_f3b200be0a",
+      "type": "news",
+      "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
+      "date": "2026-12-16",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis"
+      ],
+      "excerpt": "Southwest Yemen’s new fortifications suggest a strategy to dominate a key sea route and threaten vessels deep at sea."
+    },
     {
       "id": "n_71a4fbaa65",
       "type": "news",
@@ -3927,256 +4168,6 @@
         "Maritime"
       ],
       "excerpt": "Shipping through the Bab al-Mandeb strait at its highest point since December 2023 despite continued conflict in Yemen"
-    },
-    {
-      "id": "n_f52fbdd90e",
-      "type": "news",
-      "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-      "date": "2026-12-05",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "Red Sea",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom."
-    },
-    {
-      "id": "n_b1ae249d99",
-      "type": "news",
-      "title": "AUSSOM and Hawadle leader agree to reopen Beledweyne airport in Somalia",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/aussom-hawadle-reopen-beledweyne-airport-somalia/",
-      "date": "2026-12-03",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union",
-        "Mogadishu",
-        "Clan Conflict",
-        "Maritime"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; The African Union Support and Stabilization Mission in Somalia (AUSSOM) and Hawadle clan leader Ugaas Yusuf Ugaas Hassan have agreed to reopen Ugaas Khalif Airport for United Nations and AUSSOM logistics flights, ending a multi-week closure that had severed critica"
-    },
-    {
-      "id": "n_ddc0e1c82a",
-      "type": "news",
-      "title": "Former president warns political greed threatens to tear Somalia apart",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/sharif-warns-political-greed-threatens-somalia-third-republic/",
-      "date": "2026-12-03",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Former Somali President Sharif Sheikh Ahmed has warned that “unbridled political greed” threatens to dismantle the country’s Third Republic, accusing President Hassan Sheikh Mohamud of pushing through unconstitutional term extensions, defying a Supreme Court ruling"
-    },
-    {
-      "id": "n_a5a90f44a1",
-      "type": "news",
-      "title": "Somaliland Deploys additional troops to the Awdal region.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/somaliland-deploys-additional-troops-to-the-awdal-region/",
-      "date": "2026-11-27",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Security"
-      ],
-      "excerpt": "The government of Somaliland has decided to deploy additional, robust security forces to the Awdal and Selel regions to contain the conflict-related tensions that have recently persisted in those areas. This decision was announced during a meeting of the Somaliland Security Council held in Hargeisa,"
-    },
-    {
-      "id": "n_dfb80ccbd5",
-      "type": "news",
-      "title": "Uganda deploys a new air force unit to Somalia to participate in the AUSSOM mission.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/uganda-deploys-a-new-air-force-unit-to-somalia-to-participate-in-the-aussom-mission/",
-      "date": "2026-11-27",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union",
-        "Security",
-        "Maritime"
-      ],
-      "excerpt": "Uganda has prepared its sixth aviation unit for deployment to Somalia, where it will serve as part of the African Union Support and Stabilization Mission in Somalia (AUSSOM). This comes at a time when Ugandan forces continue to play a vital role in the country&#8217;s security efforts. A send-off ce"
-    },
-    {
-      "id": "n_b93e3b6e59",
-      "type": "news",
-      "title": "Somaliland’s representative to Israel Announces that President Hassan Sheikh previously established contact with Israel.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/somalilands-representative-to-israel-announces-that-president-hassan-sheikh-previously-established-contact-with-israel/",
-      "date": "2026-11-27",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Somalia",
-        "Israel"
-      ],
-      "excerpt": "Somaliland’s representative to Israel, Dr. Mohamed Omar Haji Mahmoud (Mohamed Hagi), stated that the President of Somalia, Hassan Sheikh Mohamud, has previously engaged in relations and discussions with Israel. He noted that these interactions occurred at various times—including during the tenure of"
-    },
-    {
-      "id": "n_656b869b06",
-      "type": "news",
-      "title": "Taiwan Appoints New Representative to Somaliland, Amid Opposition from China and Somalia to Ties Between Hargeisa and Taipei",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/taiwan-appoints-new-representative-to-somaliland-amid-opposition-from-china-and-somalia-to-ties-between-hargeisa-and-taipei/",
-      "date": "2026-11-24",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Somalia"
-      ],
-      "excerpt": "Taiwan has appointed a new representative to Somaliland, following the announcement that its current representative in Hargeisa, Chenhwa Lou, will step down from his post and return to his home country, the office of Taiwan’s Premier stated on Tuesday. The newly appointed representative to Somalilan"
-    },
-    {
-      "id": "n_1d90dee515",
-      "type": "news",
-      "title": "Somali Airlines is expected to resume flights on December 10, 2026.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/somali-airlines-is-expected-to-resume-flights-on-december-10-2026/",
-      "date": "2026-11-24",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Maritime"
-      ],
-      "excerpt": "Somalia’s Minister of Transport and Civil Aviation, Mohamed Farah Nuh, has announced that the national carrier, Somali Airlines, will resume flights on December 10, 2026, following a hiatus of more than 35 years. The Minister stated that preparations for the airline&#8217;s reactivation are underway"
-    },
-    {
-      "id": "n_130e7ec87b",
-      "type": "news",
-      "title": "President Museveni accepts invitation to visit Somalia following talks with Hassan Sheikh",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/president-museveni-accepts-invitation-to-visit-somalia-following-talks-with-hassan-sheikh/",
-      "date": "2026-11-24",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Somali President Hassan Sheikh Mohamud and his Ugandan counterpart, Yoweri Kaguta Museveni, discussed the political conflict in Somalia, calling for strengthened cooperation between the Federal Government, the regional states, and other political stakeholders. A joint communiqué issued following Pre"
-    },
-    {
-      "id": "n_b3f441b56f",
-      "type": "news",
-      "title": "The Somali government Announces that 285 Al-Shabaab members, including commanders, have been killed in military operations.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/the-somali-government-announces-that-285-al-shabaab-members-including-commanders-have-been-killed-in-military-operations/",
-      "date": "2026-11-23",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Military"
-      ],
-      "excerpt": "The Somali government has announced that 285 members of the Al-Shabaab group—including 12 senior commanders and key figures within the group’s leadership—were killed during planned military operations in the Daynuunay area of ​​the Bay region over the past few days. Minister of Defense Ahmed Moallim"
-    },
-    {
-      "id": "n_24d7fc9436",
-      "type": "news",
-      "title": "Commander of the Ugandan Land Forces inspects the withdrawal plan for UPDF troops in Somalia",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/commander-of-the-ugandan-land-forces-inspects-the-withdrawal-plan-for-updf-troops-in-somalia/",
-      "date": "2026-11-23",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "The Commander of the Uganda Land Forces, Brigadier General Kayanja Muhanga, visited Ugandan troops operating in Somalia—who are part of the African Union Support and Stabilization Mission in Somalia (AUSSOM)—to assess the progress of the troop withdrawal plan, the status of ongoing operations, and t"
-    },
-    {
-      "id": "n_13202c79f0",
-      "type": "news",
-      "title": "ISIS and Al-Shabaab carry out attacks and explosions in areas within Puntland",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/isis-and-al-shabaab-carry-out-attacks-and-explosions-in-areas-within-puntland/",
-      "date": "2026-11-23",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Puntland"
-      ],
-      "excerpt": "An attack carried out by the Islamic State (Daesh) group around midnight last night on a Golis Telecommunications facility in the Sheebaab area of ​​the Bari region resulted in the deaths of four people, including two company employees and two soldiers. The targeted facility was completely engulfed "
-    },
-    {
-      "id": "n_9905686743",
-      "type": "news",
-      "title": "Somaliland Says that U.S. recognition could lead to a diplomatic shift similar to that of Kosovo.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/somaliland-says-that-u-s-recognition-could-lead-to-a-diplomatic-shift-similar-to-that-of-kosovo/",
-      "date": "2026-11-22",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Israel"
-      ],
-      "excerpt": "Somaliland’s representative to Israel, Dr. Mohamed Haji, stated that if the United States were to recognize Somaliland’s independence, it could trigger a diplomatic shift similar to the one seen in the case of Kosovo—where other nations subsequently felt emboldened to extend their own recognition. “"
-    },
-    {
-      "id": "n_39dad5b334",
-      "type": "news",
-      "title": "Shipping, refining, and a deal with Dangote: Djibouti ports get ready to play in the big league",
-      "source": "Africa Report",
-      "url": "https://www.theafricareport.com/438513/shipping-refining-and-a-deal-with-dangote-djibouti-ports-gets-ready-to-play-in-the-big-league/",
-      "date": "2026-12-04",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Djibouti",
-        "Security",
-        "Maritime"
-      ],
-      "excerpt": "Djibouti’s ports are flourishing despite the region’s geopolitical and security turmoil, says DPFZA chairman Aboubaker Omar Hadi, who has signed a $660m partnership with Ethiopia and Dangote to build a game-changer oil terminal and pipeline."
-    },
-    {
-      "id": "n_2b05d665cc",
-      "type": "news",
-      "title": "UN renews Al-Shabaab sanctions to 2027, drops Somali waters inspections in sovereignty shift",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/un-renews-al-shabaab-sanctions-2027-drops-somali-waters-inspections/",
-      "date": "2026-12-02",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Security"
-      ],
-      "excerpt": "MOGADISU (Somaliguardian) &#8211; In the cool geometry of the Security Council chamber, where sovereignty is both principle and bargaining chip, the fifteen members on Monday adopted Resolution 2839 by consensus, renewing the Al-Shabaab sanctions regime while quietly redrawing the line between inter"
-    },
-    {
-      "id": "n_09dc5bf1c7",
-      "type": "news",
-      "title": "Somalia chief justice urges IMF, World Bank to suspend budget support",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-chief-justice-urges-imf-world-bank-suspend-budget-support/",
-      "date": "2026-12-02",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Mogadishu",
-        "Maritime"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia’s Chief Justice has formally asked the International Monetary Fund and the World Bank to suspend direct budget support to the federal government unless political leaders reach an electoral agreement by Dec. 5, according to a letter that sharpens a deepening"
-    },
-    {
-      "id": "n_0f4f8d41b9",
-      "type": "news",
-      "title": "Federal Claims That the Tigray War Is Over May Yet Again Prove Premature",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/12/03/federal-claims-that-the-tigray-war-is-over-may-yet-again-prove-premature/?utm_source=rss&utm_medium=rss&utm_campaign=federal-claims-that-the-tigray-war-is-over-may-yet-again-prove-premature&utm_source=rss&utm_medium=rss&utm_campaign=federal-claims-that-the-tigray-war-is-over-may-yet-again-prove-premature",
-      "date": "2026-12-03",
-      "region": "Ethiopia",
-      "tags": [
-        "Tigray",
-        "TPLF",
-        "Ethiopia"
-      ],
-      "excerpt": "War fatigue has weakened the TPLF, but the grievances driving conflict remain.\nThe post Federal Claims That the Tigray War Is Over May Yet Again Prove Premature appeared first on Ethiopia Insight."
     }
   ],
   "articles": [
