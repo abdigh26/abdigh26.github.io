@@ -1,6 +1,200 @@
 {
-  "last_updated": "2026-12-16T16:40:50.756168+00:00",
+  "last_updated": "2026-12-17T12:20:39.354389+00:00",
   "news": [
+    {
+      "id": "n_3ae6257042",
+      "type": "news",
+      "title": "Somalia Connects Its Payment Systems and Joins Africa’s Continental Payment Network",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/somalia-connects-its-payment-systems-and-joins-africas-continental-payment-network",
+      "date": "2026-12-17",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Between January and November 2026, the National Payment System processed transactions worth US$2.79 billion, while the Somalia Instant Payment System processed US$276.42 million."
+    },
+    {
+      "id": "n_63087dce40",
+      "type": "news",
+      "title": "Somalia: Supreme Court hears Sheikh Sharif case in his absence",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-supreme-court-hears-sheikh-sharif-case-in-his-absence",
+      "date": "2026-12-17",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Somalia's Supreme Court heard former President Sheikh Sharif Sheikh Ahmed's constitutional case on Thursday without his side present, and said it would announce its decision later."
+    },
+    {
+      "id": "n_1ed6e88335",
+      "type": "news",
+      "title": "Seven missing after Saudi-linked tanker sinks off Djibouti",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/world/africa/seven-missing-after-saudi-linked-tanker-sinks-off-djibouti",
+      "date": "2026-12-17",
+      "region": "Djibouti",
+      "tags": [
+        "Djibouti",
+        "African Union"
+      ],
+      "excerpt": "A Saudi-linked oil tanker sank after being struck by an unidentified projectile in the Gulf of Aden off Djibouti, leaving seven people missing, Djibouti's presidency said."
+    },
+    {
+      "id": "n_e5fec019c4",
+      "type": "news",
+      "title": "HRW: Ethiopian migrants abused on route to Saudi Arabia",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/world/africa/hrw-ethiopian-migrants-abused-on-route-to-saudi-arabia",
+      "date": "2026-12-17",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Djibouti",
+        "African Union"
+      ],
+      "excerpt": "Ethiopian migrants heading for Saudi Arabia through Djibouti and Yemen face killings, torture, trafficking and unlawful expulsions at every border, Human Rights Watch says."
+    },
+    {
+      "id": "n_67b42cddf2",
+      "type": "news",
+      "title": "Somalia: Irro receives UAE envoy, heads to UAE",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-irro-receives-uae-envoy-heads-to-uae",
+      "date": "2026-12-17",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Somalia"
+      ],
+      "excerpt": "Abdirahman Irro, leader of self-declared Somaliland, received the UAE's new representative in Hargeisa on Thursday and left hours later for a working visit to the UAE."
+    },
+    {
+      "id": "n_b8c7512b96",
+      "type": "news",
+      "title": "Trump vetoes Epstein bill before deadline",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/trump-vetoes-epstein-bill-before-deadline",
+      "date": "2026-12-17",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "President Donald Trump vetoed a bipartisan bill that would have allowed lawsuits to force the release of more Justice Department records on Jeffrey Epstein, about 20 minutes before it was due to become law."
+    },
+    {
+      "id": "n_59723fbc8c",
+      "type": "news",
+      "title": "Somali troops in Barawe seek more weapons",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/security/somali-troops-in-barawe-seek-more-weapons",
+      "date": "2026-12-17",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Several Somali National Army units deployed in the coastal town of Barawe have asked the army's ground forces command for more weapons and ammunition, with most of the requests focused on ammunition, according to documents obtained by Garowe Online."
+    },
+    {
+      "id": "n_367599141b",
+      "type": "news",
+      "title": "Somali MP: Hassan Sheikh derails election talks",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/somali-mp-hassan-sheikh-derails-election-talks",
+      "date": "2026-12-17",
+      "region": "Somalia",
+      "tags": [
+        "Elections"
+      ],
+      "excerpt": "MP Abdullatif Sanyare has accused Hassan Sheikh Mohamud of using the election law amendments approved by the extra-constitutional parliament to undermine political dialogue on the electoral dispute."
+    },
+    {
+      "id": "n_0a9109646d",
+      "type": "news",
+      "title": "Foreign Forces Target ISIS Leaders in Puntland Mountains",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/puntland/foreign-forces-target-isis-leaders-puntland-mountains-somalia",
+      "date": "2026-12-16",
+      "region": "Somalia",
+      "tags": [
+        "Military",
+        "Security",
+        "Puntland"
+      ],
+      "excerpt": "A planned military operation lasting more than four hours targeted senior ISIS leaders in the Cal Miskaad mountains of Puntland, regional security sources told Garowe Online."
+    },
+    {
+      "id": "n_c80e9b80ae",
+      "type": "news",
+      "title": "Satellite Images Show Houthis Digging Trenches Around Bab al-Mandab",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/satellite-images-show-houthis-digging-trenches-around-bab-al-mandab",
+      "date": "2026-12-16",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis"
+      ],
+      "excerpt": "New trenches and earthworks seen in satellite images suggest the Houthis are digging in to hold Yemen's southwestern coast and tighten their grip on the Bab al-Mandab strait, analysts say."
+    },
+    {
+      "id": "n_43d810c9e6",
+      "type": "news",
+      "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+      "date": "2026-12-17",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "Civilians have been the most impacted from the escalating violence near Taiz, especially young children."
+    },
+    {
+      "id": "n_19c6ddce33",
+      "type": "news",
+      "title": "Mawza district gas station targeted in Taiz",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/mawza-district-gas-station-targeted-taiz",
+      "date": "2026-12-16",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "Mawza district gas station targeted in Taiz\n\n    \n    \n\n        \n    \n                Houthi-affiliated media reported an attack on a gas station at the Mocha junction in Mawza District, located in Taiz, on Wednesday.\n\nYemen’s Saudi-backed government forces said earlier they fired artillery and miss"
+    },
+    {
+      "id": "n_9d9c422793",
+      "type": "news",
+      "title": "US embassy in Riyadh urges ‘heightened vigilance’ for Americans in Middle East",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-embassy-riyadh-urges-heightened-vigilance-americans-middle-east",
+      "date": "2026-12-16",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "US embassy in Riyadh urges ‘heightened vigilance’ for Americans in Middle East\n\n    \n    \n\n        \n    \n                The US mission in Saudi Arabia urged US citizens in the Middle East to “exercise heightened vigilance due to the increased threat of armed attacks” from the&nbsp;Houthis on Americ"
+    },
+    {
+      "id": "n_31a0eb4e5e",
+      "type": "news",
+      "title": "One person killed in Houthi shelling of Taiz as 80 percent suffer from food insecurity",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/one-person-killed-houthi-shelling-taiz-80-percent-suffer-food-insecurity",
+      "date": "2026-12-16",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union",
+        "Security"
+      ],
+      "excerpt": "One person killed in Houthi shelling of Taiz as 80 percent suffer from food insecurity\n\n    \n    \n\n        \n    \n                One civilian was killed and three others were injured, including a child, in Houthi shelling of Yemen's Taiz, according to local authorities.\n\nThe Taiz Siege Affairs Offic"
+    },
     {
       "id": "n_f5838c8c9a",
       "type": "news",
@@ -3980,194 +4174,6 @@
         "Ethiopia"
       ],
       "excerpt": "A campaign against the TPLF undermined Tigray’s unity while its people’s urgent needs went unmet.\nThe post Tsadkan’s “Reforms” Have Fragmented Tigray’s Unity appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_af66ae3958",
-      "type": "news",
-      "title": "Ethiopia’s Intellectual Crisis Begins With a Culture of Conformity",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/10/19/ethiopias-intellectual-crisis-begins-with-a-culture-of-conformity/?utm_source=rss&utm_medium=rss&utm_campaign=ethiopias-intellectual-crisis-begins-with-a-culture-of-conformity",
-      "date": "2026-10-19",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "A rejoinder to Mengistu Weldemariam and Girma Berhanu\nThe post Ethiopia’s Intellectual Crisis Begins With a Culture of Conformity appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_f414e62228",
-      "type": "news",
-      "title": "Tigray’s Liberation Must End in Freedom",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/09/30/tigrays-liberation-must-end-in-freedom-2/?utm_source=rss&utm_medium=rss&utm_campaign=tigrays-liberation-must-end-in-freedom-2",
-      "date": "2026-09-30",
-      "region": "Ethiopia",
-      "tags": [
-        "Tigray",
-        "Ethiopia"
-      ],
-      "excerpt": "Liberation secured survival while leaving Tigray’s political order unfinished.\nThe post Tigray’s Liberation Must End in Freedom appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_82416ad33b",
-      "type": "news",
-      "title": "The Error in Tsmido’s Trial and Error",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/09/17/the-error-in-tsmidos-trial-and-error/?utm_source=rss&utm_medium=rss&utm_campaign=the-error-in-tsmidos-trial-and-error",
-      "date": "2026-09-17",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "Why Ethiopia’s emerging anti-Abiy alignment cannot defer what comes next\nThe post The Error in Tsmido’s Trial and Error appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_24f880d482",
-      "type": "news",
-      "title": "The End of Secession, The Dawn of Presidency: Power, Land and Identity in Ethiopia’s New Social Contract",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53901/",
-      "date": "2026-12-05",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "Inside the grand chamber of the House of Peoples’ Representatives on Thursday, the atmosphere broke into prolonged, standing ovations as lawmakers’ faces lit up with relief and jubilation upon ratifying Constitutional Amendment No. 1/2019 (EC). Following a closed-door joint session of Ethiopia’s two"
-    },
-    {
-      "id": "n_fb2fa1b22f",
-      "type": "news",
-      "title": "IMF Begins Ethiopia’s Sixth Programme Review Talks after Missing November Timeline",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53898/",
-      "date": "2026-12-05",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "Executive Board approval expected in early 2027 The International Monetary Fund (IMF) has commenced discussions with the Ethiopian government on the sixth review of its Extended Credit Facility (ECF) programme, after missing the November timeline previously targeted for the start of negotiations. An"
-    },
-    {
-      "id": "n_c1d1a43ea4",
-      "type": "news",
-      "title": "US Lawmaker Proposes Trade, Mineral Deals to Curb Horn of Africa Conflicts",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53895/",
-      "date": "2026-12-05",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Eritrea"
-      ],
-      "excerpt": "A United States lawmaker has introduced a coordinated package of three bills in the House of Representatives seeking to tie bilateral agricultural and critical mineral partnerships with Ethiopia, Eritrea, and Sudan directly to measurable progress on peace, regional stability, and civilian protection"
-    },
-    {
-      "id": "n_2cc7e1a720",
-      "type": "news",
-      "title": "Ethiopia Restricts Inland Waterway Trade to Locally Registered Vessels",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53892/",
-      "date": "2026-12-05",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "Ethiopia has barred foreign-registered vessels from conducting commercial activities on its inland waterways and tightened restrictions on operating rented boats under a sweeping regulatory framework issued by the Ministry of Logistics. Signed by Minister Sadat Nesha Areba and registered by the Mini"
-    },
-    {
-      "id": "n_f8a7a9f87a",
-      "type": "news",
-      "title": "A New Chapter, An Uncharted Path: Making Ethiopia’s Constitutional Reform Work",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53889/",
-      "date": "2026-12-05",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "The Ethiopian state, a nation defined by its profound historical depth and the complexity of its diverse tapestry, has reached a critical juncture. On December 3, 2026, a joint session of Ethiopia’s House of Peoples&#8217; Representatives and House of Federation enacted a series of historic amendmen"
-    },
-    {
-      "id": "n_0a42ef73d3",
-      "type": "news",
-      "title": "Foreign Powers Vie for Africa’s Resources as Horn Corridors Become Geopolitical Flashpoint: Tana Forum Report",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53887/",
-      "date": "2026-12-05",
-      "region": "Ethiopia",
-      "tags": [
-        "Military",
-        "Security",
-        "Maritime"
-      ],
-      "excerpt": "Foreign powers are intensifying their competition for access to Africa’s strategic resources and markets, with the rivalry increasingly extending into security partnerships, military technology, and critical trade infrastructure, according to a report by the Tana Forum Secretariat. The United States"
-    },
-    {
-      "id": "n_518b05fba4",
-      "type": "news",
-      "title": "Sudan Ceasefire Talks Hit Impasse after UAE Pulls Out of Quad Mediation Bloc",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53885/",
-      "date": "2026-12-05",
-      "region": "Ethiopia",
-      "tags": [
-        "African Union"
-      ],
-      "excerpt": "Sudan peace efforts face a major setback after the United Arab Emirates abruptly withdrew from the four-nation ‘Quad’ mediation group, fracturing the primary international forum tasked with ending the country’s civil war and deepening geopolitical fault lines across the Horn of Africa and the Red Se"
-    },
-    {
-      "id": "n_9934a725d2",
-      "type": "news",
-      "title": "State policy Bank Prepares Trio of Market-Based Bonds as Mandatory Bank Purchases End",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53882/",
-      "date": "2026-12-05",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "The Development Bank of Ethiopia (DBE) is preparing to issue three debt instruments—a Sharia-compliant Sukuk, a conventional plain-vanilla bond, and a green and sustainable bond—as the state-owned policy lender pivots to market-based financing following the expiry of a central bank rule that compell"
-    },
-    {
-      "id": "n_fe9a0d067f",
-      "type": "news",
-      "title": "State-Owned Educational Materials Producer Pledges Building for 70 Million Birr Credit",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53879/",
-      "date": "2026-12-05",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "African Union"
-      ],
-      "excerpt": "The Educational Materials Production and Distribution Enterprise (EMPDE), a state-owned textbook and educational supplies manufacturer, has pledged its building as collateral to secure an overdraft facility of up to 70 million Birr from the Commercial Bank of Ethiopia (CBE), according to its audited"
-    },
-    {
-      "id": "n_665e6aba2c",
-      "type": "news",
-      "title": "Ethiopia’s Revised GDP Set to Reshape Sectoral Priorities, Fiscal Strategy",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53877/",
-      "date": "2026-12-05",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "Ethiopia has finally reset the measuring stick for its economy, revising its Gross Domestic Product (GDP) base year last month after allowing the previous benchmark to run for nearly a decade—almost twice the internationally recommended interval. The exercise lifted measured nominal GDP by 59.21 per"
-    },
-    {
-      "id": "n_c4cd31ae61",
-      "type": "news",
-      "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
-      "date": "2026-12-05",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "Maritime"
-      ],
-      "excerpt": "Shipping through the Bab al-Mandeb strait at its highest point since December 2023 despite continued conflict in Yemen"
     }
   ],
   "articles": [
