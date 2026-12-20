@@ -1,6 +1,206 @@
 {
-  "last_updated": "2026-12-19T11:28:47.121895+00:00",
+  "last_updated": "2026-12-20T11:37:39.245444+00:00",
   "news": [
+    {
+      "id": "n_bc1283b13a",
+      "type": "news",
+      "title": "Hamza Barre Says Term Has Ended, Accuses Puntland and Jubaland",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/hamza-barre-says-term-has-ended-accuses-puntland-and-jubaland",
+      "date": "2026-12-20",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Israel",
+        "Puntland",
+        "Jubaland"
+      ],
+      "excerpt": "The prime minister of the extra-constitutional government accused Puntland, Jubaland and self-declared Somaliland of siding with Israel through the Abraham Accords."
+    },
+    {
+      "id": "n_f53bb5d686",
+      "type": "news",
+      "title": "Somalia: Baidoa Welcomes Soldiers Who Left UK Camp",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-baidoa-welcomes-soldiers-who-left-uk-camp",
+      "date": "2026-12-20",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Military",
+        "Security"
+      ],
+      "excerpt": "Southwest State Security Minister Hassan Abdulkadir and military officers welcomed to Baidoa soldiers of the extra-constitutional government who left the UK military training camp."
+    },
+    {
+      "id": "n_d809cef3d3",
+      "type": "news",
+      "title": "Somalia: Troops Seek Refuge at Ethiopian Base in Wajid",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-troops-seek-refuge-at-ethiopian-base-in-wajid",
+      "date": "2026-12-20",
+      "region": "Somalia",
+      "tags": [
+        "Ethiopia",
+        "Somalia",
+        "Maritime"
+      ],
+      "excerpt": "Some reports say most troops of Somalia's extra-constitutional government in Wajid sought refuge at an Ethiopian base at the airport, while others fled to Hudur."
+    },
+    {
+      "id": "n_2447c90e17",
+      "type": "news",
+      "title": "Somalia: Laftagareen's Forces Seize Wajid",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-roundup-laftagareens-forces-take-wajid-some-reports-say-troops-withdraw-toward-hudur-madoobes-stronghold",
+      "date": "2026-12-20",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Maritime"
+      ],
+      "excerpt": "South West State Darawish forces loyal to Abdiaziz Laftagareen seized Wajid in Bakool on Sunday, and some reports say troops of the extra-constitutional government withdrew toward Hudur, the regional capital and stronghold of former Speaker Aadan Madoobe."
+    },
+    {
+      "id": "n_3d075b450a",
+      "type": "news",
+      "title": "Hassan Sheikh Mohamud Promised to Unite Somalia. Now It Risks Collapse Under His Watch.",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/opinions/opinion/hassan-sheikh-mohamud-promised-to-unite-somalia-now-it-risks-collapse-under-his-watch",
+      "date": "2026-12-19",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Opinion by Liban Ahmad: how a president who campaigned on national reconciliation became central to the crisis he promised to resolve."
+    },
+    {
+      "id": "n_3dc5115c44",
+      "type": "news",
+      "title": "Somalia: Reports of Snipers and Shoot Orders at Baidoa UK Camp",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/security/somalia-reports-of-snipers-and-shoot-orders-at-baidoa-uk-camp",
+      "date": "2026-12-19",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Maritime"
+      ],
+      "excerpt": "Soldiers sheltering in the UK camp inside Baidoa's airport perimeter have begun escaping and surrendering to Laftagareen's forces, as reports emerge of snipers on the camp's upper walls and orders to shoot troops who try to leave."
+    },
+    {
+      "id": "n_b801150f3b",
+      "type": "news",
+      "title": "Somalia: Study Finds 93% Success in Drug-Resistant TB Treatment",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/health/somalia-health/somalia-study-finds-93-success-in-drug-resistant-tb-treatment",
+      "date": "2026-12-19",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "A study of Somalia's national tuberculosis programme found that 93.3 percent of patients treated for drug-resistant TB who had enough follow-up were recorded as cured or as having completed treatment."
+    },
+    {
+      "id": "n_6266e0c33a",
+      "type": "news",
+      "title": "UN Internet Forum in Nairobi Ends With Call for Inclusive, Accountable AI",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/science-technology/un-internet-forum-in-nairobi-ends-with-call-for-inclusive-accountable-ai",
+      "date": "2026-12-19",
+      "region": "Kenya",
+      "tags": [
+        "Governance"
+      ],
+      "excerpt": "The 21st UN Internet Governance Forum closed in Nairobi with calls for more inclusive and accountable rules for artificial intelligence, as a Somali delegation joined discussions on AI governance and the digital divide."
+    },
+    {
+      "id": "n_11aced381e",
+      "type": "news",
+      "title": "Somalia Among First to Get UN Climate Loss and Damage Funds",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/environment/droughts-floods/somalia-among-first-to-get-un-climate-loss-and-damage-funds",
+      "date": "2026-12-19",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Drought"
+      ],
+      "excerpt": "Somalia will receive $20 million from the UN Fund for Responding to Loss and Damage, part of the fund's first package of approvals, to help families recover from droughts and floods."
+    },
+    {
+      "id": "n_dc358d47b0",
+      "type": "news",
+      "title": "Somalia: Jubaland Rejects Accusations Against Kenya Intelligence Chief",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-jubaland-rejects-accusations-against-kenya-intelligence-chief",
+      "date": "2026-12-19",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Kenya",
+        "Somalia",
+        "Jubaland",
+        "Maritime"
+      ],
+      "excerpt": "Jubaland says remarks by the Speaker of the extra-constitutional parliament accusing Kenya's Noordin Haji of supporting Al-Shabaab damage ties between the neighbours."
+    },
+    {
+      "id": "n_027b4b7177",
+      "type": "news",
+      "title": "Guyana's Catherine Pollard emerges as choice for acting UN chief",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/international-relations/guyanas-catherine-pollard-emerges-as-choice-for-acting-un-chief",
+      "date": "2026-12-19",
+      "region": "Somalia",
+      "tags": [
+        "Security"
+      ],
+      "excerpt": "The senior UN official has been put forward to lead the world body on a caretaker basis from Jan. 1 after the Security Council failed 11 times to choose a successor to Antonio Guterres."
+    },
+    {
+      "id": "n_70f0714ef0",
+      "type": "news",
+      "title": "Trump White House accused of bypassing Congress on $7bn Israel arms sale",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/north-america/trump-white-house-accused-of-bypassing-congress-on-7bn-israel-arms-sale",
+      "date": "2026-12-19",
+      "region": "Somalia",
+      "tags": [
+        "Israel"
+      ],
+      "excerpt": "Senior Democrats say the Trump administration waited until the holiday recess to push through nearly $7 billion in weapons for Israel, overriding holds placed by lawmakers who oversee arms sales."
+    },
+    {
+      "id": "n_a4a143b011",
+      "type": "news",
+      "title": "Somalia: Deputy PM aide Abdullahi Macalin Barre arrested",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-deputy-pm-aide-abdullahi-macalin-barre-arrested",
+      "date": "2026-12-19",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Maritime"
+      ],
+      "excerpt": "Lt. Col. Abdullahi Macalin Barre, chief of staff to Deputy Prime Minister Salah Ahmed Jama, is reportedly being held over his father's opposition to the Marka offensive."
+    },
+    {
+      "id": "n_f415fff072",
+      "type": "news",
+      "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+      "date": "2026-12-20",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "Red Sea",
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports."
+    },
     {
       "id": "n_cb76001a53",
       "type": "news",
@@ -3976,202 +4176,6 @@
         "Maritime"
       ],
       "excerpt": "KenGen wants to move beyond drilling wells to owning and operating power plants across Africa. From Eswatini to Ethiopia, its regional expansion drive comes with big opportunities and payment risks."
-    },
-    {
-      "id": "n_b6b479b2b7",
-      "type": "news",
-      "title": "Türkiye’s Hakan Fidan calls Israel’s Somaliland recognition ‘unacceptable’",
-      "source": "Africa Report",
-      "url": "https://www.theafricareport.com/438692/turkiyes-hakan-fidan-calls-israels-somaliland-recognition-unacceptable/",
-      "date": "2026-12-07",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Djibouti",
-        "African Union",
-        "Israel"
-      ],
-      "excerpt": "Ankara’s top diplomat accuses ‘self-obsessed actors’ of destabilising the Horn of Africa and outlines Türkiye’s positions on Sudan, Djibouti, and its new defence pacts with Saudi Arabia and Pakistan."
-    },
-    {
-      "id": "n_d5ff1107fb",
-      "type": "news",
-      "title": "Baidoa's humanitarian crisis deepens as fighting drags on",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/baidoas-humanitarian-crisis-deepens-as-fighting-drags-on",
-      "date": "2026-12-06",
-      "region": "Somalia",
-      "tags": [
-        "Maritime"
-      ],
-      "excerpt": "Clinics are overwhelmed, the airport is shut and civilians are reported dead and wounded after more than 12 hours of fighting in the South West State capital."
-    },
-    {
-      "id": "n_9f6619aabe",
-      "type": "news",
-      "title": "Heavy fighting in Baidoa",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/live/heavy-fighting-in-baidoa",
-      "date": "2026-12-06",
-      "region": "Somalia",
-      "tags": [
-        "Maritime"
-      ],
-      "excerpt": "Reports say forces backing former South West president Abdiaziz Laftagareen control parts of Baidoa, while troops of the expired Somali federal government are around the presidency and the airport. Reports put the civilian toll at 25 killed and 30 wounded."
-    },
-    {
-      "id": "n_bd33505a6a",
-      "type": "news",
-      "title": "Somalia reiterates rejection of Israel's recognition of breakaway Somaliland",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/somalia-reiterates-rejection-of-israels-recognition-of-breakaway-somaliland",
-      "date": "2026-12-06",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Somalia",
-        "Israel"
-      ],
-      "excerpt": "Israel announced its recognition of Somaliland as an independent, sovereign state late last year, making Tel Aviv the only country to recognize the breakaway region."
-    },
-    {
-      "id": "n_4340e0ca15",
-      "type": "news",
-      "title": "Somalia: At Least 25 Soldiers Killed in Heavy Fighting in Baidoa",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/somalia-at-least-25-soldiers-killed-in-heavy-fighting-in-baidoa",
-      "date": "2026-12-06",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "The fighting is the latest escalation in a political dispute that has continued for nearly a year between Laftagareen and the federal government. Residents of Baidoa have repeatedly faced armed confrontations as rival groups compete for political control of the region."
-    },
-    {
-      "id": "n_6e143b4bf9",
-      "type": "news",
-      "title": "Fort Hood shooter Nidal Hasan executed by firing squad",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/world/nidal-hasan-executed-by-firing-squad-at-fort-hood",
-      "date": "2026-12-06",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Details of the event were kept under wraps by the Pentagon prior to it taking place, including where on the Fort Hood base the execution would happen, how many service members would make up the firing squad and how they were selected, and the exact number of witnesses."
-    },
-    {
-      "id": "n_72f652f17c",
-      "type": "news",
-      "title": "Heavy fighting rocks Baidoa",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/heavy-fighting-rocks-baidoa",
-      "date": "2026-12-06",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Forces loyal to former South West State president Laftagareen say they have entered the city, while the administration says it repelled the attack. No casualty figures have been confirmed."
-    },
-    {
-      "id": "n_595ce02c9b",
-      "type": "news",
-      "title": "Iran claims five tankers hit in Hormuz",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/live/iran-claims-five-tankers-hit-in-hormuz",
-      "date": "2026-12-05",
-      "region": "Somalia",
-      "tags": [
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "Iran’s Revolutionary Guard Navy said five oil tankers exploded and caught fire in the eastern Strait of Hormuz on Saturday, as a British maritime agency reported a string of attacks on tankers off the United Arab Emirates and the United States investigated the downing of an F-16 near Oman."
-    },
-    {
-      "id": "n_5a734570ce",
-      "type": "news",
-      "title": "Speaker suspends 12 MPs after parliament chaos",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/speaker-suspends-12-mps-after-parliament-chaos",
-      "date": "2026-12-05",
-      "region": "Somalia",
-      "tags": [
-        "Mogadishu"
-      ],
-      "excerpt": "The speaker of the House of the People of the term-expired parliament has barred 12 lawmakers from seven sittings, starting 6 December, after Saturday's chaotic joint session in Mogadishu."
-    },
-    {
-      "id": "n_ec7c094719",
-      "type": "news",
-      "title": "Somalia: Senior Al-Shabaab Bomb-Making Commander killed in Airstrike",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/somalia-senior-al-shabaab-bomb-making-commander-killed-in-airstrike",
-      "date": "2026-12-05",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia",
-        "Airstrikes"
-      ],
-      "excerpt": "The ministry identified the senior commander as Abdirahman Ali Hussein, also known as Carabeey Mahad or Baafi. It said he was responsible for overseeing the manufacture and placement of explosive devices for the militant group’s operations in Lower Shabelle."
-    },
-    {
-      "id": "n_60ae494d53",
-      "type": "news",
-      "title": "Chaos in parliament as Villa Somalia pushes election law",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/chaos-in-parliament-as-villa-somalia-pushes-election-law",
-      "date": "2026-12-05",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Elections"
-      ],
-      "excerpt": "A joint sitting of the expired-term parliament erupted on Saturday as Hassan Sheikh, the expired-term president, pressed his electoral model, while US, UK, EU and Turkish diplomats work to bring the sides to talks."
-    },
-    {
-      "id": "n_f11103677d",
-      "type": "news",
-      "title": "Hormuud Telecom Named AfriSAFE Telecommunications Company of the Year for Second Consecutive Year",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/hormuud-telecom-named-afrisafe-telecommunications-company-of-the-year-for-second-consecutive-year",
-      "date": "2026-12-05",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "The AfriSAFE Awards recognize organizations and individuals across Africa for their contributions to occupational health and safety, environmental protection, sustainability, and responsible business practices."
-    },
-    {
-      "id": "n_51b8b6368a",
-      "type": "news",
-      "title": "UK pledges continued support for Somalia’s fight against Al-Shabaab and AUSSOM funding",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/uk-pledges-continued-support-for-somalias-fight-against-al-shabaab-and-aussom-funding",
-      "date": "2026-12-05",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia",
-        "African Union",
-        "Security",
-        "Maritime"
-      ],
-      "excerpt": "The UK’s support is considered important to sustaining the African Union mission, which works alongside Somali security forces to combat Al-Shabaab and help stabilise areas recovered from the militant group."
-    },
-    {
-      "id": "n_e5cc4b68f4",
-      "type": "news",
-      "title": "Kenya: First commercial crude oil arrives in Mombasa",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/business/kenya-first-commercial-crude-oil-arrives-mombasa",
-      "date": "2026-12-05",
-      "region": "Kenya",
-      "tags": [
-        "Kenya",
-        "African Union"
-      ],
-      "excerpt": "Kenya's first commercial crude oil has reached Mombasa for storage, two days after President Ruto launched production in Turkana."
     }
   ],
   "articles": [
