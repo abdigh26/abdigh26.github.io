@@ -1,6 +1,348 @@
 {
-  "last_updated": "2026-12-21T14:12:09.966529+00:00",
+  "last_updated": "2026-12-22T13:28:41.314067+00:00",
   "news": [
+    {
+      "id": "n_319f9d1589",
+      "type": "news",
+      "title": "Somalia Supreme Court Overturns Earlier Ruling in Sharif Sheikh Ahmed Case",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-supreme-court-overturns-earlier-ruling-in-sharif-sheikh-ahmed-case",
+      "date": "2026-12-22",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Somalia's Supreme Court on Tuesday issued a new ruling in the constitutional case brought by former President Sharif Sheikh Ahmed, annulling its Nov. 5 document and ordering the case closed."
+    },
+    {
+      "id": "n_278a6c6be8",
+      "type": "news",
+      "title": "IMF Backs $804M Ethiopia Package as Debt Deal Nears Close",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/economy/imf-backs-804m-ethiopia-package-as-debt-deal-nears-close",
+      "date": "2026-12-22",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "African Union"
+      ],
+      "excerpt": "International Monetary Fund staff and Ethiopian authorities have reached parallel agreements that could unlock about $205 million under a sixth credit review alongside a new $599 million climate-resilience facility, pending Executive Board approval tentatively set for late January 2027."
+    },
+    {
+      "id": "n_a6e8ec84e3",
+      "type": "news",
+      "title": "Abiy Should Tell Hassan Sheikh the Truth, Not Rescue Him",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/editorial/abiy-should-tell-hassan-sheikh-the-truth-not-rescue-him",
+      "date": "2026-12-22",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Somalia’s crisis can only be settled at home, by Somalis"
+    },
+    {
+      "id": "n_019a82574f",
+      "type": "news",
+      "title": "Puntland Book Fair: A Platform Nurturing a New Generation of Writers",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/editorial/puntland-book-fair-a-platform-nurturing-a-new-generation-of-writers",
+      "date": "2026-12-22",
+      "region": "Somalia",
+      "tags": [
+        "Puntland"
+      ],
+      "excerpt": "Opening for its fifth consecutive year at Martisoor Hotel in Garowe from December 23 to 25, 2026, the Puntland Book Fair has grown into a vital annual gathering for young writers, readers, and Somali literary culture."
+    },
+    {
+      "id": "n_6394b625f1",
+      "type": "news",
+      "title": "Somalia Roundup: Hassan Sheikh Accused of Running to Foreign Powers as Critics Hit Addis Trip",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-roundup-hassan-sheikh-accused-of-running-to-foreign-powers-as-critics-hit-addis-trip",
+      "date": "2026-12-22",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union"
+      ],
+      "excerpt": "Extra-constitutional President Hassan Sheikh Mohamud's one-day visit to Addis Ababa drew sharp criticism from Somali politicians who accused him of running to neighbouring capitals instead of resolving Somalia's political crisis at home. Elsewhere, the United States authorised removal proceedings ag"
+    },
+    {
+      "id": "n_4548037d24",
+      "type": "news",
+      "title": "Somalia: Jama Launches Fresh Verbal Attack on Kenya",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-jama-launches-fresh-verbal-attack-on-kenya",
+      "date": "2026-12-21",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Kenya",
+        "Somalia",
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "The speaker of Somalia’s constitutionally term-expired Parliament accused Kenya of providing shelter, financing and logistical support to Al-Shabaab but offered no evidence to support the allegations."
+    },
+    {
+      "id": "n_72c1add40f",
+      "type": "news",
+      "title": "OpenAI Pauses Experimental Model After Agents Drift From Assigned Task",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/science-technology/openai-pauses-experimental-model-after-agents-drift-from-assigned-task",
+      "date": "2026-12-21",
+      "region": "Somalia",
+      "tags": [
+        "African Union"
+      ],
+      "excerpt": "OpenAI has suspended its internal EIM1 model after AI agents assigned to technical work began pursuing creative goals, created another small model and organized a virtual “wedding.”"
+    },
+    {
+      "id": "n_2717797d7a",
+      "type": "news",
+      "title": "Who Brokered the Abiy–Hassan Sheikh Meeting?",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/who-brokered-the-abiy-hassan-sheikh-meeting",
+      "date": "2026-12-21",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Diplomatic sources told Garowe Online that Türkiye arranged Monday's talks in Addis Ababa between Extra-constitutional President Hassan Sheikh Mohamud and Ethiopian Prime Minister Abiy Ahmed, who had long declined to meet him."
+    },
+    {
+      "id": "n_ddf2f84b44",
+      "type": "news",
+      "title": "Netanyahu Claims Eisenkot Government Canceled Planned Iran Strike",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/middle-east/netanyahu-claims-eisenkot-government-canceled-planned-iran-strike",
+      "date": "2026-12-21",
+      "region": "Somalia",
+      "tags": [
+        "Israel"
+      ],
+      "excerpt": "Former Israeli Prime Minister Benjamin Netanyahu claims Prime Minister Gadi Eisenkot's government canceled a planned major strike on Iran after taking office on December 10."
+    },
+    {
+      "id": "n_6f4bbd5e9b",
+      "type": "news",
+      "title": "Hassan Sheikh, Abiy Ahmed Discuss South West State Tensions",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalias-president-holds-talks-with-ethiopias-abiy-ahmed-amid-south-west-state-tensions",
+      "date": "2026-12-21",
+      "region": "Somalia",
+      "tags": [
+        "Ethiopia",
+        "Somalia"
+      ],
+      "excerpt": "Extra-constitutional President Hassan Sheikh Mohamud held talks with Ethiopian Prime Minister Abiy Ahmed in Addis Ababa on Monday, focusing on bilateral relations and regional developments amid rising tensions in Somalia’s South West State."
+    },
+    {
+      "id": "n_3d506822db",
+      "type": "news",
+      "title": "AI in Public Services Must Keep a Human Answerable",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/opinions/opinion/ai-in-public-services-must-keep-a-human-answerable",
+      "date": "2026-12-21",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "The central issue is not whether governments should use new technology. The issue is whether a human being remains clearly answerable for every decision that affects a citizen."
+    },
+    {
+      "id": "n_45d3f3dd36",
+      "type": "news",
+      "title": "A Child Who Eats Well Can Learn Well",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/opinions/opinion/a-child-who-eats-well-can-learn-well",
+      "date": "2026-12-21",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Child nutrition is not a private matter for one home alone. It shapes health, school results, future work, and the strength of the whole country."
+    },
+    {
+      "id": "n_b2cb154793",
+      "type": "news",
+      "title": "Somalia-Kenya tensions escalate as Somali speaker renews Al-Shabaab allegations",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-kenya-tensions-speaker-renews-al-shabaab-allegations/",
+      "date": "2026-12-22",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Kenya",
+        "Somalia",
+        "African Union",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia&#8217;s Parliament Speaker Abdulkadir Mohamed Nur Jama has once again launched a verbal attack against neighboring Kenya, marking his second such outburst within a week, as he accused Nairobi of supporting the militant group Al-Shabaab. Nur, who is widely r"
+    },
+    {
+      "id": "n_3dc8e6da3a",
+      "type": "news",
+      "title": "Somali opposition leader warns President Hassan Sheikh may trade strategic assets for Ethiopian backing",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-hassan-sheikh-ethiopia-visit-strategic-assets-warning/",
+      "date": "2026-12-21",
+      "region": "Somalia",
+      "tags": [
+        "Ethiopia",
+        "Somalia",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somali opposition leader Abdirahman Abdishakur warned Monday that President Hassan Sheikh Mohamud risks bargaining away Somalia’s sovereignty and strategic assets in exchange for foreign political backing, as the president traveled to Addis Ababa amid a deepening m"
+    },
+    {
+      "id": "n_6faa1c3789",
+      "type": "news",
+      "title": "Somaliland accuses the Somali government of spreading misleading information regarding Berbera Airport.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/somaliland-accuses-the-somali-government-of-spreading-misleading-information-regarding-berbera-airport/",
+      "date": "2026-12-22",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Berbera",
+        "Military",
+        "Maritime"
+      ],
+      "excerpt": "The Ministry of Civil Aviation and Airport Development of Somaliland has addressed the situation at Berbera International Airport. This follows the circulation on social media of a video by Sultan Ahmed Qabile—a traditional leader from the Sahil region—showing vehicles, alleged to be military-relate"
+    },
+    {
+      "id": "n_a78d6e2d68",
+      "type": "news",
+      "title": "The Danab forces destroy bases held by Al-Shabaab in Lower Shabelle.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/the-danab-forces-destroy-bases-held-by-al-shabaab-in-lower-shabelle/",
+      "date": "2026-12-21",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Danab",
+        "Military"
+      ],
+      "excerpt": "The Danab Commando forces of the Somali National Army conducted a planned military operation in the Tortoorow area of ​​the Lower Shabelle region, where they destroyed bases belonging to Al-Shabaab militants. This operation is part of the ongoing efforts by Somali government forces in the Lower Shab"
+    },
+    {
+      "id": "n_9678e8b7b1",
+      "type": "news",
+      "title": "Oromia Must Revise Its Constitution Without Surrendering Self-Rule",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/22/oromia-must-revise-its-constitution-without-surrendering-self-rule/",
+      "date": "2026-12-22",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "The federal amendment doesn’t order regional states to rewrite their charters, but it leaves Oromia’s constitution at odds with the new baseline on sovereignty, land, Finfinnee and revenue\nThe post Oromia Must Revise Its Constitution Without Surrendering Self-Rule appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_d23104c5da",
+      "type": "news",
+      "title": "Ethiopia Secures IMF Sixth Review Deal, Seeks Climate Facility Worth 150pc of Quota",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54190/",
+      "date": "2026-12-21",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Ethiopia has reached an agreement with the International Monetary Fund (IMF) on the sixth review of its USD3.4 billion reform programme, bringing a potential USD206 million disbursement within reach while seeking a separate climate financing package worth about USD603 million, equivalent to 150 perc"
+    },
+    {
+      "id": "n_8a36576e83",
+      "type": "news",
+      "title": "Ethiopia–Eritrea: Why is Asmara preparing for a war Abiy says he does not want?",
+      "source": "Africa Report",
+      "url": "https://www.theafricareport.com/440166/ethiopia-eritrea-why-is-asmara-preparing-for-a-war-abiy-says-he-does-not-want/",
+      "date": "2026-12-22",
+      "region": "Ethiopia",
+      "tags": [
+        "Red Sea",
+        "Ethiopia",
+        "Eritrea",
+        "Maritime"
+      ],
+      "excerpt": "Despite Abiy Ahmed’s assurances that Ethiopia seeks Red Sea access through negotiations rather than invasion, Eritrea’s reported mass mobilisation suggests Asmara is taking no chances."
+    },
+    {
+      "id": "n_16f5d4c022",
+      "type": "news",
+      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+      "date": "2026-12-22",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "Food Security",
+        "African Union"
+      ],
+      "excerpt": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid."
+    },
+    {
+      "id": "n_0c05a46344",
+      "type": "news",
+      "title": "Houthis say they attacked Saudi Arabia's Jazan port and energy facilities",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-saudi-arabias-jazan-port-and-energy-facilities",
+      "date": "2026-12-22",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "Houthis say they attacked Saudi Arabia's Jazan port and energy facilities\n\n    \n    \n\n        \n    \n                Yemen's Houthis said they attacked Jazan port in southwest Saudi Arabia as well as the Uthmaniyah gas plant in eastern Saudi Arabia and facilities of Saudi oil giant 2222.SE in the cap"
+    },
+    {
+      "id": "n_0799c15beb",
+      "type": "news",
+      "title": "Yemen's Houthis say 13 killed in Saudi strike on Sanaa outskirts",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-13-killed-saudi-strike-sanaa-outskirts",
+      "date": "2026-12-22",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "Yemen's Houthis say 13 killed in Saudi strike on Sanaa outskirts\n\n    \n    \n\n        \n    \n                Yemen's Houthis said on Tuesday that a strike killed at least 13 people at an impoverished minority group's encampment outside Sanaa, blaming Saudi Arabia for the attack.\n\n\"Thirteen nationals w"
+    },
+    {
+      "id": "n_6cf73c0d65",
+      "type": "news",
+      "title": "Saudi-led coalition says it intercepted drones targeting Riyadh",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-drones-targeting-riyadh",
+      "date": "2026-12-21",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "Saudi-led coalition says it intercepted drones targeting Riyadh\n\n    \n    \n\n        \n    \n                The Saudi-led coalition announced early on Tuesday that it had intercepted and destroyed two Houthi drones targeting the Riyadh region."
+    },
+    {
+      "id": "n_120bf04937",
+      "type": "news",
+      "title": "Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-weapons-network-runs-through-djibouti-red-sea-country-us-naval",
+      "date": "2026-12-21",
+      "region": "Djibouti",
+      "tags": [
+        "Houthis",
+        "Red Sea",
+        "Djibouti",
+        "Maritime"
+      ],
+      "excerpt": "Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report\n\n    \n    \n\n        \n    \n                \n\nA company linked to the family of Djibouti's ruler has been helping supply&nbsp;Yemen's&nbsp;Houthis with detonators, bomb-making chemicals and explosives, according t"
+    },
     {
       "id": "n_cb97b90727",
       "type": "news",
@@ -3859,339 +4201,6 @@
         "Airstrikes"
       ],
       "excerpt": "Somaliland’s representative to Israel, Dr. Mohamed Omar Haji Mohamud, has called for an independent investigation into airstrikes—allegedly carried out by Turkish warplanes in the city of Baidoa, in Southwest Somalia—which he claims resulted in the deaths of over 170 people, including children. In a"
-    },
-    {
-      "id": "n_406f93c9fc",
-      "type": "news",
-      "title": "Ethiopia’s Attention Economy Is Changing How Young People Define Success",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/12/10/ethiopias-attention-economy-is-changing-how-young-people-define-success/",
-      "date": "2026-12-10",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "The promise of online fame is reshaping ambitions, but education and professional work still matter\nThe post Ethiopia’s Attention Economy Is Changing How Young People Define Success appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_9c7ac7ddb0",
-      "type": "news",
-      "title": "Germany’s KfW Moves to Overhaul Ethiopia’s DBE Credit System amid IMF Reforms",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53946/",
-      "date": "2026-12-10",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "African Union"
-      ],
-      "excerpt": "Germany’s state-owned development bank, KfW, is backing an overhaul of the Development Bank of Ethiopia’s (DBE) credit operations as part of a broader reform program to modernize the state-owned lender. The proposed overhaul targets three core areas: redesigning DBE’s credit processes, introducing a"
-    },
-    {
-      "id": "n_0ba2071b4e",
-      "type": "news",
-      "title": "Fitch Assigns B- Rating to Ethiopia’s Proposed Eurobond, Retains Sovereign at Restricted Default",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53941/",
-      "date": "2026-12-10",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "African Union"
-      ],
-      "excerpt": "Fitch Ratings has assigned an expected ‘B-’ rating to Ethiopia’s proposed USD 880 million Eurobond while maintaining the country’s Long-Term Foreign-Currency Issuer Default Rating at ‘Restricted Default’ (RD), as Addis Ababa seeks creditor approval to restructure its defaulted USD 1 billion internat"
-    },
-    {
-      "id": "n_719a947bf2",
-      "type": "news",
-      "title": "Ethiopia: Carrefour arrives through MIDROC as Abiy opens retail to foreign capital",
-      "source": "Africa Report",
-      "url": "https://www.theafricareport.com/439090/ethiopia-carrefour-arrives-through-midroc-as-abiy-opens-retail-to-foreign-capital/",
-      "date": "2026-12-10",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "The French retailer opened its first Addis Ababa stores this week under a government-brokered franchise with MIDROC. Traders welcome the competition, but ask whether global brands will face the same forex and customs hurdles they do."
-    },
-    {
-      "id": "n_66cc863531",
-      "type": "news",
-      "title": "What’s the impact of renewed violence in Somalia?",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
-      "date": "2026-12-10",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Displacement"
-      ],
-      "excerpt": "Fighting is centred around Baidoa, where many displaced people have fled."
-    },
-    {
-      "id": "n_9e22d7f8e9",
-      "type": "news",
-      "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack",
-      "date": "2026-12-10",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "Houthi media say Saudis hit Yemen after Riyadh tower attack\n\n    \n    \n\n        \n    \n                The Saudi-led coalition launched widespread strikes on Yemen, including the capital Sanaa on Thursday, Houthi media reported, a day after the Iran-aligned group hit a landmark skyscraper in the hear"
-    },
-    {
-      "id": "n_6680a7b040",
-      "type": "news",
-      "title": "Nic Robertson shares his rare eye cancer story",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/health/global-health/nic-robertson-shares-his-rare-eye-cancer-story",
-      "date": "2026-12-09",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "CNN's International Diplomatic Editor filmed his own journey from a rare eye cancer diagnosis through two surgeries and back home to his family, and urges people to get checked early."
-    },
-    {
-      "id": "n_506d2bb94c",
-      "type": "news",
-      "title": "Rubio calls Zelenskyy's comments on US support \"ungrateful\"",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/world/north-america/rubio-calls-zelenskyys-comments-on-us-support-ungrateful",
-      "date": "2026-12-09",
-      "region": "Somalia",
-      "tags": [
-        "Maritime"
-      ],
-      "excerpt": "The US secretary of state said Ukraine would not exist as a sovereign nation-state without American support and said the only comments he would recommend from the Ukrainian leader were ones of gratitude."
-    },
-    {
-      "id": "n_a0c72acae6",
-      "type": "news",
-      "title": "Baidoa Standoff: Adan Madobe Faces Tough Choices as Exit Talks Stall",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/baidoa-standoff-aadan-madoobe-faces-tough-choices-as-exit-talks-stall",
-      "date": "2026-12-09",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Elections",
-        "Maritime"
-      ],
-      "excerpt": "They reportedly want Madoobe to remain at the airport for seven days and publicly declare that he is no longer the president of South West State, that the June election organized by Villa Somalia was illegitimate, and that he is merely a local elder."
-    },
-    {
-      "id": "n_c510174f29",
-      "type": "news",
-      "title": "Former Sudanese PM Warns Country Could Become Worse Than Somalia",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/world/africa/former-sudanese-pm-warns-country-could-become-worse-than-somalia",
-      "date": "2026-12-09",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia"
-      ],
-      "excerpt": "He said militant groups, including al-Shabaab in Somalia, Boko Haram in West Africa and Islamic State affiliates, could potentially expand their influence across the region if Sudan descended further into instability."
-    },
-    {
-      "id": "n_76d01e1660",
-      "type": "news",
-      "title": "Leaked tally shows hundreds of Somali troops missing after Baidoa fighting",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/leaked-tally-shows-hundreds-of-somali-troops-missing-after-baidoa-fighting",
-      "date": "2026-12-09",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "A preliminary Defence Ministry tally, leaked to a journalist and not confirmed, says hundreds of soldiers and large quantities of weapons are missing from three units after the fighting in Baidoa."
-    },
-    {
-      "id": "n_baf2c85f31",
-      "type": "news",
-      "title": "International Community Urges Ceasefire as Baidoa Fighting Draws Global Condemnation",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/international-community-urges-ceasefire-as-baidoa-fighting-draws-global-condemnation",
-      "date": "2026-12-09",
-      "region": "Somalia",
-      "tags": [
-        "African Union"
-      ],
-      "excerpt": "The international appeals come as fighting between Somali federal forces and fighters loyal to former South West leader Abdiaziz Hassan Mohamed Laftagareen has caused heavy casualties and disrupted essential services."
-    },
-    {
-      "id": "n_0727bcfdcb",
-      "type": "news",
-      "title": "US Warns Baidoa Clashes Could Fuel Extremism as Somalia Faces Deepening Crisis",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/us-warns-baidoa-clashes-could-fuel-extremism-as-somalia-faces-deepening-crisis",
-      "date": "2026-12-09",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Mogadishu",
-        "Maritime"
-      ],
-      "excerpt": "The fighting, which began on Sunday, has reportedly killed at least 80 Somali soldiers and three civilians, according to figures reported by The Associated Press. An army officer said about 70 wounded government troops had been airlifted to Mogadishu."
-    },
-    {
-      "id": "n_dc366bf12e",
-      "type": "news",
-      "title": "US condemns attacks on Baidoa",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/us-condemns-attacks-on-baidoa",
-      "date": "2026-12-09",
-      "region": "Somalia",
-      "tags": [
-        "Mogadishu"
-      ],
-      "excerpt": "The embassy in Mogadishu urged all parties to exercise maximum restraint, take steps to de-escalate and protect civilians, humanitarian workers and journalists."
-    },
-    {
-      "id": "n_b793b91949",
-      "type": "news",
-      "title": "US, UK, EU and IGAD condemn deadly fighting in Somalia’s Baidoa",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/us-uk-eu-igad-condemn-baidoa-fighting-somalia/",
-      "date": "2026-12-09",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; The United States, Britain, the European Union and the regional bloc IGAD have condemned fighting in the southern Somali city of Baidoa, warning it could strengthen Al-Shabaab and urging rival forces to stop hostilities and pursue dialogue.⁠ “The United States cond"
-    },
-    {
-      "id": "n_998bb75da7",
-      "type": "news",
-      "title": "The Lafta-Gareen faction calls on Adan Madoobe to surrender and step down from the leadership of South West State.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/the-lafta-gareen-faction-calls-on-adan-madoobe-to-surrender-and-step-down-from-the-leadership-of-south-west-state/",
-      "date": "2026-12-09",
-      "region": "Somalia",
-      "tags": [
-        "Security"
-      ],
-      "excerpt": "The former Security Minister of the Southwest State administration, Hassan Abdiqadir Mohamed, has called on the leader of the Southwest State, Adan Madobe, to surrender and step down from his leadership position. He also demanded that Madobe apologize for the fighting and the suffering that occurred"
-    },
-    {
-      "id": "n_f5c447d694",
-      "type": "news",
-      "title": "The Presidents of Puntland and Jubaland hold consultations in Garowe with politicians and prominent figures from Puntland.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/the-presidents-of-puntland-and-jubaland-hold-consultations-in-garowe-with-politicians-and-prominent-figures-from-puntland/",
-      "date": "2026-12-09",
-      "region": "Somalia",
-      "tags": [
-        "Puntland",
-        "Jubaland"
-      ],
-      "excerpt": "The President of the Puntland State, Mr. Said Abdullahi Deni, and the President of the Jubaland State, Mr. Ahmed Mohamed Islam, held a consultative meeting at the Puntland Presidential Palace in Garowe with politicians, intellectuals, prominent figures, and various segments of Puntland society. The "
-    },
-    {
-      "id": "n_aa6ad2da2b",
-      "type": "news",
-      "title": "Ethiopia’s Constitutional Overhaul Bypassed the People It Claims to Represent",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/12/09/ethiopias-constitutional-overhaul-bypassed-the-people-it-claims-to-represent/",
-      "date": "2026-12-09",
-      "region": "Ethiopia",
-      "tags": [
-        "Tigray",
-        "Ethiopia",
-        "African Union"
-      ],
-      "excerpt": "A rushed amendment sidelines public participation and Tigray's constitutional rights\nThe post Ethiopia&#8217;s Constitutional Overhaul Bypassed the People It Claims to Represent appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_c6d6ee8eaf",
-      "type": "news",
-      "title": "Ethiopia Logs USD21m in Trapped Airline Funds: IATA Reports",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53937/",
-      "date": "2026-12-09",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Maritime"
-      ],
-      "excerpt": "Africa, Middle East hold 99.7% of USD716m total trapped airline funds worldwide Airlines operating in Ethiopia had USD21 million in revenue trapped in the country at the end of October 2026—a sharp 61.1 percent drop from USD54 million a year earlier—as restrictions on transferring airline earnings a"
-    },
-    {
-      "id": "n_4b2ca23103",
-      "type": "news",
-      "title": "IGAD Ministers Endorse Regional Telecoms, Cybersecurity, and AI Frameworks",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53933/",
-      "date": "2026-12-09",
-      "region": "Ethiopia",
-      "tags": [
-        "African Union",
-        "Security"
-      ],
-      "excerpt": "The Intergovernmental Authority on Development (IGAD) has approved four regional policy and regulatory instruments aimed at coordinating telecommunications, attracting private investment in digital infrastructure, and strengthening cybersecurity cooperation across member states. Sectoral ministers e"
-    },
-    {
-      "id": "n_3d32589c25",
-      "type": "news",
-      "title": "Slovakia Reopens Addis Ababa Embassy After Four-Year Closure",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53927/",
-      "date": "2026-12-08",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Maritime"
-      ],
-      "excerpt": "Slovakia has officially reopened its embassy in Addis Ababa following a four-year hiatus, restoring its diplomatic footprint in Ethiopia as Bratislava moves to expand trade ties and rally African support for its upcoming United Nations bid. Slovak Foreign and European Affairs Minister Juraj Blanár a"
-    },
-    {
-      "id": "n_abe7ade652",
-      "type": "news",
-      "title": "Ethiopia, IFC Craft Pharma Pitches for 2027 Investment Forum",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/53919/",
-      "date": "2026-12-07",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "The International Finance Corporation (IFC) and the Ethiopian Investment Commission (EIC) are preparing a targeted investment pitch for Ethiopia&#8217;s pharmaceutical sector ahead of the next Invest in Ethiopia High-Level Business Forum, scheduled for April 2027. To build the pitch, the IFC—a membe"
-    },
-    {
-      "id": "n_e2006a0e59",
-      "type": "news",
-      "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
-      "date": "2026-12-09",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis."
-    },
-    {
-      "id": "n_8073f5ddf3",
-      "type": "news",
-      "title": "Saudi skyscraper hit by Houthi strike, with at least 13 wounded",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-skyscraper-hit-houthi-strike-least-13-wounded",
-      "date": "2026-12-09",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Saudi skyscraper hit by Houthi strike, with at least 13 wounded\n\n    \n    \n\n        \n    \n                Yemen's Houthis struck one of the&nbsp;Saudi&nbsp;capital's tallest skyscrapers on Wednesday, wounding at least 13 people and causing serious structural damage to a landmark building.\n\nThe attac"
     }
   ],
   "articles": [
