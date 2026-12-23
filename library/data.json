@@ -1,6 +1,204 @@
 {
-  "last_updated": "2026-12-22T13:28:41.314067+00:00",
+  "last_updated": "2026-12-23T13:04:50.463251+00:00",
   "news": [
+    {
+      "id": "n_cb81b5a518",
+      "type": "news",
+      "title": "Motion to ban Kenyan khat reaches extra-constitutional parliament",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/motion-to-ban-kenyan-khat-reaches-extra-constitutional-parliament",
+      "date": "2026-12-23",
+      "region": "Somalia",
+      "tags": [
+        "Kenya",
+        "Somalia",
+        "Mogadishu",
+        "Maritime"
+      ],
+      "excerpt": "The leadership of Somalia's extra-constitutional parliament has received a motion calling for a ban on khat imports from Kenya, as tensions between Mogadishu and Nairobi continue."
+    },
+    {
+      "id": "n_7338533eb8",
+      "type": "news",
+      "title": "Puntland Health Minister Defends New Rules on Medicine Imports",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/puntland/puntland-health-minister-defends-new-rules-on-medicine-imports",
+      "date": "2026-12-23",
+      "region": "Somalia",
+      "tags": [
+        "Puntland",
+        "Maritime"
+      ],
+      "excerpt": "Dr. Mohamed Abdirahman Farole said the Puntland Ministry of Health issued the directive to tighten control of medicines entering and sold in the state, citing public concern over drug quality."
+    },
+    {
+      "id": "n_d42e2ebff3",
+      "type": "news",
+      "title": "US Gives Somali Refugees Until Feb. 15 to Self-Deport",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/north-america/us-gives-somali-refugees-until-feb-15-to-self-deport",
+      "date": "2026-12-23",
+      "region": "Somalia",
+      "tags": [
+        "Security",
+        "Maritime"
+      ],
+      "excerpt": "The Department of Homeland Security says Somali nationals with refugee status must leave voluntarily by Feb. 15, 2027, and collect $3,000 and a free flight home, or face immediate deportation, as advocacy groups sue to block the policy."
+    },
+    {
+      "id": "n_11d22768fb",
+      "type": "news",
+      "title": "Gold Slides Below $3,600 as Oil Surge Lifts U.S. Rate Fears",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/markets/gold-slides-below-3600-as-oil-surge-lifts-us-rate-fears",
+      "date": "2026-12-23",
+      "region": "Somalia",
+      "tags": [
+        "Maritime"
+      ],
+      "excerpt": "Spot gold touched a more than three-week low of $3,567.71 an ounce as attacks on shipping in the Strait of Hormuz drove crude prices higher, reviving inflation fears and pushing benchmark U.S. Treasury yields above 5 percent."
+    },
+    {
+      "id": "n_8e2fca63d7",
+      "type": "news",
+      "title": "WMO Warns Exceptional El Niño Impacts Will Persist Through 2027",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/environment/climate-change/wmo-warns-exceptional-el-nino-impacts-will-persist-through-2027",
+      "date": "2026-12-23",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "As a powerful El Niño approaches its peak, the World Meteorological Organization says East Africa faces heightened flood risks and extreme heat well into 2027 even after Pacific Ocean anomalies begin to ease."
+    },
+    {
+      "id": "n_db42139061",
+      "type": "news",
+      "title": "WHO, Africa CDC Push Community Ebola Plan Amid Eastern DRC Violence",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/health/infectious-diseases/who-africa-cdc-push-community-ebola-plan-amid-eastern-drc-violence",
+      "date": "2026-12-23",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Health leaders have relocated Ebola response coordination to Kinshasa and called for a truce after 138 verified attacks in eastern Democratic Republic of the Congo hampered teams fighting an outbreak that has killed nearly 6,900 people."
+    },
+    {
+      "id": "n_e987346faa",
+      "type": "news",
+      "title": "UN Security Council Set to Vote on AUSSOM Extension",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/un-security-council-set-to-vote-on-aussom-extension",
+      "date": "2026-12-23",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union",
+        "Security",
+        "Elections"
+      ],
+      "excerpt": "The UN Security Council is expected to vote Wednesday on a British-drafted resolution that would extend the African Union mission in Somalia, AUSSOM, until Dec. 31, 2027, with up to 11,826 personnel, amid divisions over how far the text should address Somalia's politics and elections under the unila"
+    },
+    {
+      "id": "n_ed65a193ab",
+      "type": "news",
+      "title": "Exclusive: Hassan Sheikh Returns Empty-Handed From Addis Ababa Talks",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/exclusive-hassan-sheikh-returns-empty-handed-from-addis-ababa-talks",
+      "date": "2026-12-22",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Maritime"
+      ],
+      "excerpt": "Extra-constitutional President Hassan Sheikh Mohamud has reportedly returned without securing the outcomes he sought from his one-day meeting with Ethiopian Prime Minister Abiy Ahmed in Addis Ababa, after Ethiopia rejected his three requests on South West State, diplomatic sources told Garowe Online"
+    },
+    {
+      "id": "n_a04bcae5a2",
+      "type": "news",
+      "title": "Ethiopia Demands $22.5B From Egypt Over Nile Projects",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/world/africa/ethiopia-demands-225b-from-egypt-over-nile-projects",
+      "date": "2026-12-22",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Ethiopia has demanded $22.5 billion in compensation from Egypt, accusing Cairo of obstructing the financing and implementation of its Nile-linked water projects, a claim Egypt rejects."
+    },
+    {
+      "id": "n_471b6dbb1d",
+      "type": "news",
+      "title": "Abiy Ahmed, Somalia’s president and Ethiopia-Somalia tensions",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/abiy-ahmed-somalia-president-ethiopia-somalia-relations/",
+      "date": "2026-12-22",
+      "region": "Somalia",
+      "tags": [
+        "Ethiopia",
+        "Somalia",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; A photograph shared on social media by Ethiopian Prime Minister Abiy Ahmed following his meeting yesterday with Somali President Hassan Sheikh Mohamud has triggered considerable discussion online, particularly among Somalis. The image is striking: Abiy appears unus"
+    },
+    {
+      "id": "n_1aec5584ea",
+      "type": "news",
+      "title": "Danab forces and Jubbaland troops kill members of Al-Shabaab in Lower Juba.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/danab-forces-and-jubbaland-troops-kill-members-of-al-shabaab-in-lower-juba/",
+      "date": "2026-12-22",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Danab"
+      ],
+      "excerpt": "Last night, the Danab Commando forces and the Jubbaland Dervish forces (Daraawiish) conducted a planned operation on the outskirts of the Weelmaaro area in the Lower Juba region. During the operation, they destroyed a base belonging to Al-Shabaab militants and killed approximately 17 fighters. The o"
+    },
+    {
+      "id": "n_73b98644e6",
+      "type": "news",
+      "title": "Tigray Should Not Be a Strategic Instrument in Eritrea’s Quarrel With Ethiopia",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/23/tigray-should-not-be-a-strategic-instrument-in-eritreas-quarrel-with-ethiopia/",
+      "date": "2026-12-23",
+      "region": "Ethiopia",
+      "tags": [
+        "Tigray",
+        "Ethiopia",
+        "Eritrea"
+      ],
+      "excerpt": "Tsimdo is only the latest project to treat Tigrayan sacrifice as a resource for others; Tigray now needs to set its own red lines\nThe post Tigray Should Not Be a Strategic Instrument in Eritrea’s Quarrel With Ethiopia appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_9a336a4e71",
+      "type": "news",
+      "title": "Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-purchase-ballistic-missile-early-warning-system-amid-houthi",
+      "date": "2026-12-22",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks\n\n    \n    \n\n        \n    \n                The&nbsp;US&nbsp;State Department has notified Congress that it plans to sell&nbsp;Saudi Arabia&nbsp;a ballistic missile warning and satellite communications system, as the k"
+    },
+    {
+      "id": "n_3310eb2c61",
+      "type": "news",
+      "title": "Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/news/saudi-arabia-purchase-satellite-ballistic-missile-early-warning-system-amid-houthi-attacks",
+      "date": "2026-12-22",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks\n\n    \n    \n\n          \n      \n      \n        Submitted by \nSean Mathews\n on \nTue, 12/22/2026 - 18:28\n\n        \n      \n    \n      \n    \n                The $12bn purchase comes as Riyadh looks to repel Houthi attacks "
+    },
     {
       "id": "n_319f9d1589",
       "type": "news",
@@ -4008,199 +4206,6 @@
         "Maritime"
       ],
       "excerpt": "Residents say fighters loyal to Laftagareen, the ousted South West leader, control most of Baidoa, a claim the federal side disputes, as the airport stays closed and aid groups warn of growing harm to civilians."
-    },
-    {
-      "id": "n_30363e3c93",
-      "type": "news",
-      "title": "Puntland police seize truck hiding illegal weapons in Garowe",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/puntland/puntland-police-seize-truck-hiding-illegal-weapons-in-garowe",
-      "date": "2026-12-07",
-      "region": "Somalia",
-      "tags": [
-        "Puntland"
-      ],
-      "excerpt": "Puntland police seized a large truck in which illegal weapons were hidden at the eastern vehicle checkpoint in Garowe and arrested the suspects who were driving it, the Nugaal region police division said."
-    },
-    {
-      "id": "n_47e3c916ad",
-      "type": "news",
-      "title": "Correction: Aden Madobe still in Baidoa",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/adan-madoobe-flies-out-of-baidoa",
-      "date": "2026-12-07",
-      "region": "Somalia",
-      "tags": [
-        "Maritime"
-      ],
-      "excerpt": "Garowe Online has confirmed that South West leader Adan Madoobe is still in Baidoa, correcting an earlier report that he had left the city."
-    },
-    {
-      "id": "n_e4c3113468",
-      "type": "news",
-      "title": "Laftagareen says his forces have taken control of Baidoa",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/laftagareen-says-his-forces-have-taken-control-of-baidoa",
-      "date": "2026-12-07",
-      "region": "Somalia",
-      "tags": [
-        "Maritime"
-      ],
-      "excerpt": "Fighting that entered its second day has disrupted flights to Baidoa, and reports from the city say federal forces still hold a few positions."
-    },
-    {
-      "id": "n_ef4c800342",
-      "type": "news",
-      "title": "Turkish media report claims of F-16 strikes on Baidoa civilians",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/turkish-media-report-claims-of-f-16-strikes-on-baidoa-civilians",
-      "date": "2026-12-07",
-      "region": "Somalia",
-      "tags": [
-        "Maritime"
-      ],
-      "excerpt": "Residents say strikes hit a market and a mosque in Baidoa, as a Turkish outlet reports claims that Turkish F-16 jets attacked civilians, which Ankara denies."
-    },
-    {
-      "id": "n_b7e26cc30e",
-      "type": "news",
-      "title": "Somalia: At least 40 killed as fighting between Govt forces and Laftagareen loyalists enters second day",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-at-least-40-killed-as-fighting-between-govt-forces-and-laftagareen-loyalists-enters-second-day",
-      "date": "2026-12-07",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "The businessman, Osman Ali, said he had seen the bodies of 40 people, most of them soldiers and fighters, in two neighbourhoods he had visited. He said other parts of the city remained inaccessible, suggesting the death toll could be higher."
-    },
-    {
-      "id": "n_110866fd0a",
-      "type": "news",
-      "title": "Somalia: Hospital hit as fighting flares up in Baidoa City",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-hospital-hit-as-fighting-flares-up-in-baidoa-city",
-      "date": "2026-12-06",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "The mortar round landed on hospital grounds and damaged a warehouse wall and equipment used to protect medical supplies, even though it did not explode, said Dennis Habaasa, the aid group’s head of programs in Somalia."
-    },
-    {
-      "id": "n_1fb23df8b8",
-      "type": "news",
-      "title": "Baidoa's humanitarian crisis deepens as fighting drags on",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/baidoas-humanitarian-crisis-deepens-as-fighting-drags-on",
-      "date": "2026-12-06",
-      "region": "Somalia",
-      "tags": [
-        "Maritime"
-      ],
-      "excerpt": "Clinics are overwhelmed, the airport is shut and civilians are reported dead and wounded after more than 12 hours of fighting in the South West State capital."
-    },
-    {
-      "id": "n_22d461159e",
-      "type": "news",
-      "title": "Turkey drawn deeper into Somalia power struggle as f-16s hit Baidoa",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/turkey-drawn-deeper-somalia-power-struggle-f16s-hit-baidoa/",
-      "date": "2026-12-10",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia",
-        "Airstrikes",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Turkey is being pulled ever deeper into Somalia’s internal power struggle, and civilians are paying the highest price. Its airstrikes no longer distinguish between city and countryside, between Al-Shabaab and ordinary political rivals, opposition leaders, Somali in"
-    },
-    {
-      "id": "n_b93ffed27e",
-      "type": "news",
-      "title": "Laftagaren signals Somaliland-style breakaway from Somalia after Baidoa recapture",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/laftagaren-signals-somaliland-style-breakaway-from-somalia-after-baidoa-recapture/",
-      "date": "2026-12-10",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Somalia",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Former Southwest State president Abdiasis Laftagaren has declared that his forces are prepared to abandon Somalia’s federal framework and pursue full independence on the Somaliland model. The statement came only days after they retook Baidoa. In an interview with G"
-    },
-    {
-      "id": "n_f13ec9d32c",
-      "type": "news",
-      "title": "The Director General of the Somaliland Ministry of Foreign Affairs Meets with Representatives from Denmark",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/the-director-general-of-the-somaliland-ministry-of-foreign-affairs-meets-with-representatives-from-denmark/",
-      "date": "2026-12-10",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland"
-      ],
-      "excerpt": "The Director General of the Ministry of Foreign Affairs and International Cooperation of the Republic of Somaliland, Mohamed Abdirahman Hassan, held a meeting with representatives from the Government of Denmark. The delegation included Camilla Christensen, Head of the Danish Office in Somaliland, an"
-    },
-    {
-      "id": "n_76e9df39ce",
-      "type": "news",
-      "title": "Federal Government blames Al-Shabaab and foreigners for the fighting in Baidoa, and issues a warning to anyone providing support.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/federal-government-blames-al-shabaab-and-foreigners-for-the-fighting-in-baidoa-and-issues-a-warning-to-anyone-providing-support/",
-      "date": "2026-12-10",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia",
-        "Maritime"
-      ],
-      "excerpt": "The Council of Ministers of Somalia has officially condemned an attack carried out by the Al-Shabaab group—allegedly with the support of foreign entities—against areas in the city of Baidoa. A resolution issued by the Council of Ministers, signed by the Prime Minister of Somalia, stated that the att"
-    },
-    {
-      "id": "n_8b8607a2f0",
-      "type": "news",
-      "title": "A soldier from the Sool Administration, driving a vehicle mounted with heavy weaponry, joins the Somaliland forces.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/a-soldier-from-the-sool-administration-driving-a-vehicle-mounted-with-heavy-weaponry-joins-the-somaliland-forces/",
-      "date": "2026-12-10",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland"
-      ],
-      "excerpt": "A soldier formerly with the Sool Administration has joined Somaliland forces stationed in the town of Oog, in the Sool region, arriving with a vehicle mounted with various heavy weapons. The soldier, identified as Emi Yasin Hirsi, stated that prior to the conflict in Las Anod, he served in the &#822"
-    },
-    {
-      "id": "n_9ce84599e6",
-      "type": "news",
-      "title": "Laftagareen accuses Turkey of the airstrikes in Baidoa and calls on Hassan Sheikh to hand over power honorably.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/laftagareen-accuses-turkey-of-the-airstrikes-in-baidoa-and-calls-on-hassan-sheikh-to-hand-over-power-honorably/",
-      "date": "2026-12-10",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Airstrikes"
-      ],
-      "excerpt": "The former president of the Southwest State, Abdiaziz Hassan Mohamed (Laftagareen), has accused Turkish aircraft of carrying out airstrikes in the city of Baidoa, stating that the order for these attacks was issued by the outgoing President of Somalia, Hassan Sheikh Mohamud. In his first interview s"
-    },
-    {
-      "id": "n_5f40dc5851",
-      "type": "news",
-      "title": "Somaliland calls for an independent investigation into airstrikes it claims were carried out by Turkey in Baidoa.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/somaliland-calls-for-an-independent-investigation-into-airstrikes-it-claims-were-carried-out-by-turkey-in-baidoa/",
-      "date": "2026-12-10",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Somalia",
-        "Israel",
-        "Airstrikes"
-      ],
-      "excerpt": "Somaliland’s representative to Israel, Dr. Mohamed Omar Haji Mohamud, has called for an independent investigation into airstrikes—allegedly carried out by Turkish warplanes in the city of Baidoa, in Southwest Somalia—which he claims resulted in the deaths of over 170 people, including children. In a"
     }
   ],
   "articles": [
