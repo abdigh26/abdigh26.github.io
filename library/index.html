@@ -645,9 +645,10 @@ const BLUF_URL    = 'https://hoa-gemini-proxy.vercel.app/api/bluf';
 const ANALYZE_URL = 'https://hoa-gemini-proxy.vercel.app/api/analyze';
 const ANALYSTS_URL = '/analysts/data.json';
 const ANALYST_PREVIEW_COUNT = 2;
-// The proxy can take longer on a cold start; ten seconds caused valid BLUF
-// requests to be aborted before the model had finished generating.
-const AI_TIMEOUT_MS = 30000;
+// Keep the interaction responsive; show a useful source excerpt if the proxy
+// is slow, unavailable, or blocked by a transient network failure.
+const AI_TIMEOUT_MS = 15000;
+const BLUF_CACHE_PREFIX = 'sob-bluf-v1:';
 
 async function fetchAI(url, options = {}) {
   const controller = new AbortController();
@@ -657,6 +658,24 @@ async function fetchAI(url, options = {}) {
   } finally {
     clearTimeout(timer);
   }
+}
+
+function getCachedBluf(id) {
+  try { return JSON.parse(localStorage.getItem(BLUF_CACHE_PREFIX + id) || 'null'); }
+  catch { return null; }
+}
+
+function cacheBluf(id, value) {
+  try { localStorage.setItem(BLUF_CACHE_PREFIX + id, JSON.stringify(value)); }
+  catch { /* Storage can be unavailable in private browsing. */ }
+}
+
+function showBlufFallback(textEl, cachedEl, item, reason) {
+  const excerpt = (item.excerpt || '').trim();
+  textEl.textContent = excerpt
+    ? `Source excerpt: ${excerpt}`
+    : 'BLUF is temporarily unavailable. Please try again shortly.';
+  cachedEl.textContent = excerpt ? `source excerpt · ${reason}` : reason;
 }
 
 // ── STATE ──────────────────────────────────────────────────────────────────
@@ -735,6 +754,15 @@ async function getBluf(btn) {
   textEl.innerHTML = '<span class="bluf-thinking">Generating BLUF…</span>';
   cachedEl.textContent = '';
 
+  const cached = getCachedBluf(articleId);
+  if (cached && typeof cached.bluf === 'string' && cached.bluf) {
+    textEl.textContent = cached.bluf;
+    cachedEl.textContent = 'cached';
+    btn.classList.remove('loading');
+    btn.innerHTML = '<span class="bolt">⚡</span> BLUF';
+    return;
+  }
+
   try {
     const res = await fetchAI(BLUF_URL, {
       method: 'POST',
@@ -747,12 +775,11 @@ async function getBluf(btn) {
     if (!data || typeof data.bluf !== 'string') throw new Error('Invalid BLUF response');
     textEl.textContent   = data.bluf || 'BLUF unavailable.';
     cachedEl.textContent = data.cached ? '✓ cached' : 'live';
+    if (data.bluf) cacheBluf(articleId, { bluf: data.bluf });
 
   } catch(e) {
-    const message = e.name === 'AbortError'
-      ? 'The BLUF service is taking longer than usual. Please try again in a moment.'
-      : `Service unavailable. Please try again or check your connection. (Detail: ${e.message})`;
-    textEl.innerHTML = `<span class="bluf-thinking">${message}</span>`;
+    const reason = e.name === 'AbortError' ? 'AI timeout' : 'AI unavailable';
+    showBlufFallback(textEl, cachedEl, item, reason);
   } finally {
     btn.classList.remove('loading');
     btn.innerHTML = '<span class="bolt">⚡</span> BLUF';
