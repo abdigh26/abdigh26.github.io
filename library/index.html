@@ -1008,7 +1008,15 @@ async function runSearch() {
     return;
   }
 
-  const analysisItems = getFiltered().slice(0, 8);
+  // A natural-language question often does not literally match a title or
+  // excerpt. Build context from the active library scope before the exact
+  // text filter, otherwise the model receives an empty source set.
+  const analysisPoolKey = S.tab === 'all' ? 'all' : (S.tab === 'news' ? 'news' : S.tab + 's');
+  let analysisPool = analysisPoolKey === 'all' ? allItems() : (DB[analysisPoolKey] || []);
+  if (S.region !== 'all') analysisPool = analysisPool.filter(item => item.region === S.region);
+  // The proxy can return a placeholder when too many source records are
+  // submitted; four gives the model enough context while remaining reliable.
+  const analysisItems = analysisPool.slice(0, 4);
   const analysisSources = analysisItems.map(item => ({
     title: item.title || '',
     url: item.url || '',
