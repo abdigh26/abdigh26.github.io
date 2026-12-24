@@ -649,7 +649,7 @@ const ANALYST_PREVIEW_COUNT = 2;
 // is slow, unavailable, or blocked by a transient network failure.
 const AI_TIMEOUT_MS = 15000;
 const BLUF_CACHE_PREFIX = 'sob-bluf-v1:';
-const ANALYSIS_CACHE_PREFIX = 'sob-analysis-v1:';
+const ANALYSIS_CACHE_PREFIX = 'sob-analysis-v2:';
 
 async function fetchAI(url, options = {}) {
   const controller = new AbortController();
@@ -680,7 +680,10 @@ function showBlufFallback(textEl, cachedEl, item, reason) {
 }
 
 function getCachedAnalysis(query) {
-  try { return localStorage.getItem(ANALYSIS_CACHE_PREFIX + query.toLowerCase()); }
+  try {
+    const value = localStorage.getItem(ANALYSIS_CACHE_PREFIX + query.toLowerCase());
+    return value && value !== 'Analysis unavailable.' ? value : null;
+  }
   catch { return null; }
 }
 
