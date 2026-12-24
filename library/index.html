@@ -1008,15 +1008,27 @@ async function runSearch() {
     return;
   }
 
+  const analysisItems = getFiltered().slice(0, 8);
+  const analysisSources = analysisItems.map(item => ({
+    title: item.title || '',
+    url: item.url || '',
+    excerpt: item.excerpt || ''
+  }));
+  const analysisContext = analysisItems.map(item =>
+    `${item.title || 'Untitled'}\n${item.excerpt || ''}`
+  ).join('\n\n').slice(0, 12000);
+
   try {
     const res = await fetchAI(ANALYZE_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ query: q })
+      body: JSON.stringify({ query: q, context: analysisContext, sources: analysisSources })
     });
     if (!res.ok) throw new Error(`Proxy error (${res.status})`);
     const data = await res.json();
-    if (!data || typeof data.analysis !== 'string') throw new Error('Invalid analysis response');
+    if (!data || typeof data.analysis !== 'string' || !data.analysis.trim() || data.analysis === 'Analysis unavailable.') {
+      throw new Error('Invalid analysis response');
+    }
     const text = data.analysis || 'Analysis unavailable.';
     aiBody.textContent = text;
     if (text) cacheAnalysis(q, text);
