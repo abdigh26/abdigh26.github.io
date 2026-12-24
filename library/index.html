@@ -649,6 +649,7 @@ const ANALYST_PREVIEW_COUNT = 2;
 // is slow, unavailable, or blocked by a transient network failure.
 const AI_TIMEOUT_MS = 15000;
 const BLUF_CACHE_PREFIX = 'sob-bluf-v1:';
+const ANALYSIS_CACHE_PREFIX = 'sob-analysis-v1:';
 
 async function fetchAI(url, options = {}) {
   const controller = new AbortController();
@@ -676,6 +677,16 @@ function showBlufFallback(textEl, cachedEl, item, reason) {
     ? `Source excerpt: ${excerpt}`
     : 'BLUF is temporarily unavailable. Please try again shortly.';
   cachedEl.textContent = excerpt ? `source excerpt · ${reason}` : reason;
+}
+
+function getCachedAnalysis(query) {
+  try { return localStorage.getItem(ANALYSIS_CACHE_PREFIX + query.toLowerCase()); }
+  catch { return null; }
+}
+
+function cacheAnalysis(query, value) {
+  try { localStorage.setItem(ANALYSIS_CACHE_PREFIX + query.toLowerCase(), value); }
+  catch { /* Storage can be unavailable in private browsing. */ }
 }
 
 // ── STATE ──────────────────────────────────────────────────────────────────
@@ -989,6 +1000,14 @@ async function runSearch() {
   aiBody.innerHTML = '<span class="ai-thinking">Generating intelligence analysis…</span>';
   searchBtn.disabled = true;
 
+  const cachedAnalysis = getCachedAnalysis(q);
+  if (cachedAnalysis) {
+    aiBody.textContent = cachedAnalysis;
+    aiBody.insertAdjacentHTML('afterbegin', '<div class="ai-thinking" style="margin-bottom:8px;">Cached analysis</div>');
+    searchBtn.disabled = false;
+    return;
+  }
+
   try {
     const res = await fetchAI(ANALYZE_URL, {
       method: 'POST',
@@ -1000,11 +1019,9 @@ async function runSearch() {
     if (!data || typeof data.analysis !== 'string') throw new Error('Invalid analysis response');
     const text = data.analysis || 'Analysis unavailable.';
     aiBody.textContent = text;
+    if (text) cacheAnalysis(q, text);
   } catch(e) {
-    const message = e.name === 'AbortError'
-      ? 'The analysis request timed out after 30 seconds. Please try again.'
-      : `AI Analysis currently unavailable. Please try again later. (Detail: ${e.message})`;
-    aiBody.innerHTML = `<span class="ai-thinking">${message}</span>`;
+    aiBody.innerHTML = '<span class="ai-thinking">AI analysis is temporarily unavailable. Your filtered results are still shown below; please try again shortly.</span>';
   } finally {
     searchBtn.disabled = false;
   }
