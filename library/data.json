@@ -1,6 +1,302 @@
 {
-  "last_updated": "2026-12-23T13:04:50.463251+00:00",
+  "last_updated": "2026-12-24T13:13:21.210937+00:00",
   "news": [
+    {
+      "id": "n_66d8ba7b84",
+      "type": "news",
+      "title": "Somalia: Baidoa Protesters Demand Palace Handover",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-baidoa-protesters-demand-palace-handover",
+      "date": "2026-12-24",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union"
+      ],
+      "excerpt": "Residents and South West officials rallied in Baidoa as Laftagareen's AUSSOM deadline on Villa KGS nears."
+    },
+    {
+      "id": "n_8cd9121a13",
+      "type": "news",
+      "title": "Ghana Becomes First African Nation to Certify 6.57 Million Forest Carbon Credits",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/environment/conservation/ghana-becomes-first-african-nation-to-certify-657-million-forest-carbon-credits",
+      "date": "2026-12-24",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Nearly two decades of community-led farming shifts have delivered Africa's first TREES-certified credits — but experts warn upfront costs remain steep."
+    },
+    {
+      "id": "n_9411b4e29e",
+      "type": "news",
+      "title": "Brent Crude Slides 3.5% to $90.65 as Iran Strike Fears Ease",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/markets/brent-crude-slides-35-to-9065-as-iran-strike-fears-ease",
+      "date": "2026-12-24",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Oil pulled back from a five-day rally after Washington signaled no immediate plans for fresh attacks on Iran, even as tanker strikes persisted off Iraq."
+    },
+    {
+      "id": "n_4d0933c26e",
+      "type": "news",
+      "title": "Egypt's Central Bank Holds Key Rates at 20% Amid Inflation Risks",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/economy/egypts-central-bank-holds-key-rates-at-20-amid-inflation-risks",
+      "date": "2026-12-24",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Policymakers kept borrowing costs tight after October's 100-basis-point hike, balancing resilient growth against fuel price increases and regional tensions."
+    },
+    {
+      "id": "n_14759dc599",
+      "type": "news",
+      "title": "Emirati Royal Investors Pull Stake in Trump Crypto Firm",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/emirati-royal-investors-pull-stake-in-trump-crypto-firm",
+      "date": "2026-12-24",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "The UAE says a 49% stake in World Liberty Financial, bought for $500 million, is being donated to a trust controlled by former Sen. Tom Harkin."
+    },
+    {
+      "id": "n_4d6b2f37aa",
+      "type": "news",
+      "title": "Somalia: Five Key Points in UN Decision Extending AUSSOM Mandate",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-five-key-points-in-un-decision-extending-aussom-mandate",
+      "date": "2026-12-24",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union"
+      ],
+      "excerpt": "Resolution 2847 keeps 11,826 AU troops through 2027, sets base-handover deadlines and leaves funding and politics in dispute."
+    },
+    {
+      "id": "n_144376c19b",
+      "type": "news",
+      "title": "Catherine Pollard Sworn In as UN Caretaker Secretary-General",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/international-relations/catherine-pollard-sworn-in-as-un-caretaker-secretary-general",
+      "date": "2026-12-24",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Pollard took the oath in the General Assembly hall and pledged \"consistency, stability, and service.\""
+    },
+    {
+      "id": "n_0c56339797",
+      "type": "news",
+      "title": "Somalia: Morning Brief — Puntland Gives Somaliland Officials 48 Hours to Leave Eastern Sanaag",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-morning-brief-puntland-gives-somaliland-officials-48-hours-to-leave-eastern-sanaag",
+      "date": "2026-12-24",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Somalia",
+        "African Union",
+        "Security",
+        "Puntland"
+      ],
+      "excerpt": "Puntland police issue a 48-hour ultimatum in eastern Sanaag, the UN Security Council extends AUSSOM as Washington warns aid is not open-ended, and the term-expired House of the People closes its eighth session amid a police nepotism uproar."
+    },
+    {
+      "id": "n_3672f90989",
+      "type": "news",
+      "title": "Iran's AI LEGO Video 'Wall Kissers' Mocks U.S. Politicians",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/middle-east/irans-ai-lego-video-wall-kissers-mocks-us-politicians",
+      "date": "2026-12-23",
+      "region": "Somalia",
+      "tags": [
+        "Israel",
+        "Maritime"
+      ],
+      "excerpt": "The new animated music video portrays American politicians from both parties as subservient to Israel."
+    },
+    {
+      "id": "n_bf6a9577b9",
+      "type": "news",
+      "title": "UN General Assembly Appoints Catherine Pollard as Caretaker Chief",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/international-relations/un-general-assembly-appoints-catherine-pollard-as-caretaker-chief",
+      "date": "2026-12-23",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Pollard took the oath of office in the UN General Assembly hall and will lead the world body from Jan. 1 to Feb. 28, 2027."
+    },
+    {
+      "id": "n_00497eee48",
+      "type": "news",
+      "title": "Ronaldo Lifts Saudi Super Cup as Al-Nassr Beat Al-Ahli",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/sports/football/ronaldo-lifts-saudi-super-cup-as-al-nassr-beat-al-ahli",
+      "date": "2026-12-23",
+      "region": "Somalia",
+      "tags": [
+        "African Union"
+      ],
+      "excerpt": "Cristiano Ronaldo scored a second-half penalty as Al-Nassr beat Al-Ahli 3-1 in Kuwait City to win the Saudi Super Cup."
+    },
+    {
+      "id": "n_6681c061d7",
+      "type": "news",
+      "title": "Somalia: Future Council Agrees on Technical Committee for Governance Conference",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-future-council-agrees-on-technical-committee-for-governance-conference",
+      "date": "2026-12-23",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Security",
+        "Governance"
+      ],
+      "excerpt": "Leaders of the Somali Future Council meeting in Nairobi agreed to take steps on Somalia's political and security crisis, sources say."
+    },
+    {
+      "id": "n_e53c441f57",
+      "type": "news",
+      "title": "Somalia: Federal Judge Halts Trump Plan to Deport Somali Refugees",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/north-america/somalia-federal-judge-halts-trump-plan-to-deport-somali-refugees",
+      "date": "2026-12-23",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Maritime"
+      ],
+      "excerpt": "A Boston court stayed the Somali Refugee Removal Policy through Jan. 8, shielding more than 4,400 refugees without green cards."
+    },
+    {
+      "id": "n_61283e03c4",
+      "type": "news",
+      "title": "Somalia: UN Security Council Extends AUSSOM Mandate Through 2027",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-un-security-council-extends-aussom-mandate-through-2027",
+      "date": "2026-12-23",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union",
+        "Security",
+        "Maritime"
+      ],
+      "excerpt": "Resolution 2847 keeps up to 11,826 AU troops in Somalia and continued U.N. logistical support, while setting a timetable for handing security to Somali forces."
+    },
+    {
+      "id": "n_bd7ec8731e",
+      "type": "news",
+      "title": "Somalia: Adviser Says Turkish Officials Met Laftagareen in Nairobi",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-adviser-says-turkish-officials-met-laftagareen-in-nairobi",
+      "date": "2026-12-23",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Turkish officials pledged neutrality and said their F-16 jets would no longer be used in Somalia's internal conflicts, the adviser said."
+    },
+    {
+      "id": "n_86f277015d",
+      "type": "news",
+      "title": "Somalia’s Speaker Owes Noordin Haji Evidence or an Apology",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/editorial/somalias-speaker-owes-noordin-haji-evidence-or-an-apology",
+      "date": "2026-12-23",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia",
+        "Mogadishu"
+      ],
+      "excerpt": "To accuse a neighbour’s intelligence chief of arming Al-Shabaab is among the gravest charges a Somali leader can make. Abdulkadir Mohamed Nur “Jama”, Speaker of the extra-constitutional parliament in Mogadishu, has now made it without showing the public a single piece of proof."
+    },
+    {
+      "id": "n_da2b6769dc",
+      "type": "news",
+      "title": "Türkiye pledges to Laftagareen: F-16s out of Somalia conflicts",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/turkiye-pledges-laftagareen-f16s-stay-out-somalia-political-conflicts/",
+      "date": "2026-12-23",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Military",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Turkish officials met in Nairobi with Abdiaziz Laftagareen, the former president of Somalia’s South West State, who was ousted by the Somali federal government in a military offensive last March that involved Turkish aircraft. The meeting was announced on Wednesday"
+    },
+    {
+      "id": "n_9da31d731a",
+      "type": "news",
+      "title": "Former President of South West State meets with Turkish officials in Nairobi",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/former-president-of-south-west-state-meets-with-turkish-officials-in-nairobi/",
+      "date": "2026-12-24",
+      "region": "Somalia",
+      "tags": [
+        "Kenya",
+        "Somalia",
+        "Security"
+      ],
+      "excerpt": "The former President of the South West State, Abdiaziz Hassan Mohamed &#8220;Laftagareen,&#8221; met with Turkish government officials in Nairobi, Kenya. The discussion focused on the political and security situation in Somalia, with a particular emphasis on the South West State.  According to a pos"
+    },
+    {
+      "id": "n_b738e468f8",
+      "type": "news",
+      "title": "Israel’s Foreign Minister says he discussed security and economic cooperation with President Irro",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/israels-foreign-minister-says-he-discussed-security-and-economic-cooperation-with-president-irro/",
+      "date": "2026-12-24",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Israel",
+        "Security",
+        "Maritime"
+      ],
+      "excerpt": "Israeli Foreign Minister Yair Lapid, reporting on a conversation held with the President of Somaliland, Abdirahman Mohamed Abdullahi (Cirro), stated that they discussed strengthening diplomatic relations and bilateral cooperation. In a post on X (formerly Twitter), Lapid noted that President Cirro c"
+    },
+    {
+      "id": "n_cc9d19a3ac",
+      "type": "news",
+      "title": "Attacks by Yemen's Houthis injure civilians in Taiz as clashes continue with Saudi-led coalition",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/news/attacks-yemen-houthis-injure-civilians-taiz-clashes-continue-saudi-led-coalition",
+      "date": "2026-12-24",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "Attacks by Yemen's Houthis injure civilians in Taiz as clashes continue with Saudi-led coalition\n\n    \n    \n\n          \n      \n      \n        Submitted by \nMEE staff\n on \nThu, 12/24/2026 - 09:48\n\n        \n      \n    \n      \n    \n                Strikes by Riyadh across Yemen have injured dozens of c"
+    },
+    {
+      "id": "n_a49a590ec0",
+      "type": "news",
+      "title": "Houthi attacks wound 14 civilians, including six children, in Yemen’s Taiz",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-wound-14-civilians-including-six-children-yemens-taiz",
+      "date": "2026-12-23",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis"
+      ],
+      "excerpt": "Houthi attacks wound 14 civilians, including six children, in Yemen’s Taiz\n\n    \n    \n\n        \n    \n                A spokesperson for Yemen’s Taiz governorate said Houthi attacks on Wednesday wounded 14 civilians, including six children and two women.\n\nIn a statement on X, Osama al-Sharabi accused"
+    },
     {
       "id": "n_cb81b5a518",
       "type": "news",
@@ -3919,293 +4215,6 @@
         "Somalia"
       ],
       "excerpt": "Last month was 2.05C hotter than pre-industrial times, Europe's climate service says, and forecasters warn 2027 will almost certainly be the hottest year ever recorded. In the Horn of Africa, the El Niño rains have so far been patchy."
-    },
-    {
-      "id": "n_448bd7e8e6",
-      "type": "news",
-      "title": "WHO Asks UN for Six-Month Truce as Congo's Ebola Cases Pass 13,000",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/health/infectious-diseases/who-asks-un-for-six-month-truce-as-congos-ebola-cases-pass-13000",
-      "date": "2026-12-11",
-      "region": "Kenya",
-      "tags": [
-        "Kenya"
-      ],
-      "excerpt": "The World Health Organization says fighting, not money or vaccines, is now the biggest obstacle to ending the second-deadliest Ebola outbreak on record, which has already reached Kenya and Uganda."
-    },
-    {
-      "id": "n_d54445f93e",
-      "type": "news",
-      "title": "Bibi's balance sheet",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/opinions/bibis-balance-sheet",
-      "date": "2026-12-11",
-      "region": "Somalia",
-      "tags": [
-        "Israel"
-      ],
-      "excerpt": "Israel's longest-serving prime minister has left office. His legacy is as divided as the country he leaves behind"
-    },
-    {
-      "id": "n_3f4ca65483",
-      "type": "news",
-      "title": "Analysis: How Sanctions and a Blockade Are Squeezing Iran's Economy",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/world/middle-east/analysis-how-sanctions-and-a-blockade-are-squeezing-irans-economy",
-      "date": "2026-12-10",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "The rial has lost more than half its value in a year, food prices have more than doubled and oil sales have all but stopped. Here is what years of sanctions, now combined with war and a naval blockade, have done to Iran's economy."
-    },
-    {
-      "id": "n_816efacc05",
-      "type": "news",
-      "title": "A military aircraft belonging to the Armed Forces has crashed on the outskirts of Baidoa.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/a-military-aircraft-belonging-to-the-armed-forces-has-crashed-on-the-outskirts-of-baidoa/",
-      "date": "2026-12-11",
-      "region": "Somalia",
-      "tags": [
-        "African Union",
-        "Military"
-      ],
-      "excerpt": "A helicopter belonging to the Somali National Army has crashed on the outskirts of Baidoa, the capital of the Bay region, following an engine malfunction that occurred while the aircraft was in flight. The Somali Civil Aviation Authority confirmed that the aircraft—a Bell 412 model, registered with "
-    },
-    {
-      "id": "n_465dd29429",
-      "type": "news",
-      "title": "The President of Somaliland Sends Congratulations to the New Prime Minister of Israel, Following the End of Netanyahu’s Rule",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/the-president-of-somaliland-sends-congratulations-to-the-new-prime-minister-of-israel-following-the-end-of-netanyahus-rule/",
-      "date": "2026-12-11",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Israel"
-      ],
-      "excerpt": "The President of Somaliland, Dr. Abdirahman Mohamed Abdullahi (Irro), has sent a congratulatory message to Gadi Eisenkot, the new Prime Minister of Israel, following the electoral defeat of Benjamin Netanyahu—who had long led the Israeli government and was the leader who recognized Somaliland. Presi"
-    },
-    {
-      "id": "n_d123a6e668",
-      "type": "news",
-      "title": "A delegation from the Somali government and the African Union has travelled to Baidoa to conduct a fact-finding mission regarding the fighting that took place there.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/a-delegation-from-the-somali-government-and-the-african-union-has-travelled-to-baidoa-to-conduct-a-fact-finding-mission-regarding-the-fighting-that-took-place-there/",
-      "date": "2026-12-11",
-      "region": "Somalia",
-      "tags": [
-        "Security"
-      ],
-      "excerpt": "A delegation from the Somali Ministry of Defense, accompanied by officials from the African Union, visited the city of Baidoa—the administrative center of the Bay region—to assess the security situation and the ongoing conflict in the city. These tensions are linked to a political dispute between ri"
-    },
-    {
-      "id": "n_17aebd6808",
-      "type": "news",
-      "title": "Al-Shabaab kills five Kenyan soldiers in an ambush near the Somali border",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/al-shabaab-kills-five-kenyan-soldiers-in-an-ambush-near-the-somali-border/",
-      "date": "2026-12-11",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Kenya",
-        "Somalia",
-        "Security"
-      ],
-      "excerpt": "At least five Kenyan security personnel were killed in an ambush carried out by Al-Shabaab militants in the Wantey Dam area of ​​Mandera County, near the Somalia-Kenya border, according to Kenyan police. The attack targeted a vehicle carrying five officers from the Special Operations Group (SOG) and"
-    },
-    {
-      "id": "n_50e498ec97",
-      "type": "news",
-      "title": "Ethiopia Is Manufacturing Tigray’s Separation in the Name of Unity",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/12/11/ethiopia-is-manufacturing-tigrays-separation-in-the-name-of-unity/",
-      "date": "2026-12-11",
-      "region": "Ethiopia",
-      "tags": [
-        "Tigray",
-        "Ethiopia"
-      ],
-      "excerpt": "By dismantling the political, economic, and constitutional foundations of Tigray's place in Ethiopia, Prime Minister Abiy Ahmed's administration appears to be manufacturing the separation it claims to oppose\nThe post Ethiopia Is Manufacturing Tigray&#8217;s Separation in the Name of Unity appeared f"
-    },
-    {
-      "id": "n_b71becf568",
-      "type": "news",
-      "title": "Analysis: Ankara Says It Knows Who Is Trying to Destabilise Somalia Through Al-Shabaab",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/analysis-ankara-says-it-knows-who-is-trying-to-destabilise-somalia-through-al-shabaab",
-      "date": "2026-12-10",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia"
-      ],
-      "excerpt": "Turkey's parliament speaker named no one, but his words, delivered beside Somalia's term-expired speaker as the Baidoa crisis deepens, were clearly meant to be heard."
-    },
-    {
-      "id": "n_5669e788ef",
-      "type": "news",
-      "title": "Aden Madobe barred from leaving Baidoa, sources say",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/aden-madobe-barred-from-leaving-baidoa-sources-say",
-      "date": "2026-12-10",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Hassan Sheikh, the expired-term president, has refused to allow Aden Madobe, a former parliament speaker who lost control of the South West State administration, to leave Baidoa, sources told Garowe Online."
-    },
-    {
-      "id": "n_cc01c613f4",
-      "type": "news",
-      "title": "Somalia: FGS Rejects Reports of 172 Deaths in Baidoa Market Attack, Denies Turkish Role",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-fgs-rejects-reports-of-172-deaths-in-baidoa-market-attack-denies-turkish-role",
-      "date": "2026-12-10",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia",
-        "Maritime"
-      ],
-      "excerpt": "The ministry instead blamed Al-Shabaab militants and the United Arab Emirates (UAE) for the attack, alleging that the market had been struck by a suicide drone operated by the militant group with UAE support."
-    },
-    {
-      "id": "n_5090c8e35c",
-      "type": "news",
-      "title": "Trump Says U.S. Is Winning Iran War, Rejects Calls to Withdraw Troops",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/world/middle-east/trump-says-us-is-winning-iran-war-rejects-calls-to-withdraw-troops",
-      "date": "2026-12-10",
-      "region": "Somalia",
-      "tags": [
-        "African Union",
-        "Military"
-      ],
-      "excerpt": "Trump also hinted at the possibility of further military action against Iran's nuclear facilities during a White House Hanukkah reception on Wednesday. He mentioned the Pickaxe Mountain facility but did not announce a decision to launch another strike."
-    },
-    {
-      "id": "n_256913c08e",
-      "type": "news",
-      "title": "Laftagareen says Turkish aircraft carried out strikes on Baidoa",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/laftagareen-says-turkish-aircraft-carried-out-strikes-on-baidoa",
-      "date": "2026-12-09",
-      "region": "Somalia",
-      "tags": [
-        "Airstrikes"
-      ],
-      "excerpt": "In his first interview since his forces retook most of Baidoa, the South West State president accused Turkey's aircraft of carrying out airstrikes on the city and called on Hassan Sheikh, the expired-term president, to seek forgiveness and hand over power honourably."
-    },
-    {
-      "id": "n_f40c71e4cd",
-      "type": "news",
-      "title": "Mbappé double puts Real Madrid 3-2 up at Arsenal",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/sports/football/mbappe-double-puts-real-madrid-3-2-up-at-arsenal",
-      "date": "2026-12-09",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Kylian Mbappé scored twice as Real Madrid led Arsenal 3-2 in a thrilling first half at the Emirates Stadium, while Shakhtar Donetsk won 3-0 at Slovan Bratislava in the early kick-off."
-    },
-    {
-      "id": "n_9c7cfbfe88",
-      "type": "news",
-      "title": "Unconfirmed reports say Aden Madobe returned to Baidoa airport",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/aden-madobe-returned-to-baidoa-airport-after-palace-shelled",
-      "date": "2026-12-09",
-      "region": "Somalia",
-      "tags": [
-        "Maritime"
-      ],
-      "excerpt": "According to unconfirmed reports, Madobe was taken to the South West State presidential palace on Wednesday afternoon, but mortar shells struck the compound in the evening."
-    },
-    {
-      "id": "n_854b15f2ee",
-      "type": "news",
-      "title": "Baidoa Standoff: Aden Madobe Faces Tough Choices as Exit Talks Stall",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/baidoa-standoff-aadan-madoobe-faces-tough-choices-as-exit-talks-stall",
-      "date": "2026-12-09",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Elections",
-        "Maritime"
-      ],
-      "excerpt": "They reportedly want Madoobe to remain at the airport for seven days and publicly declare that he is no longer the president of South West State, that the June election organized by Villa Somalia was illegitimate, and that he is merely a local elder."
-    },
-    {
-      "id": "n_7748808715",
-      "type": "news",
-      "title": "International Community Urges Ceasefire as Baidoa Fighting Draws Global Condemnation",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/international-community-urges-ceasefire-as-baidoa-fighting-draws-global-condemnation",
-      "date": "2026-12-09",
-      "region": "Somalia",
-      "tags": [
-        "African Union"
-      ],
-      "excerpt": "The international appeals come as fighting between Somali federal forces and fighters loyal to former South West leader Abdiaziz Hassan Mohamed Laftagareen has caused heavy casualties and disrupted essential services."
-    },
-    {
-      "id": "n_8980f684f7",
-      "type": "news",
-      "title": "US Warns Baidoa Clashes Could Fuel Extremism as Somalia Faces Deepening Crisis",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/us-warns-baidoa-clashes-could-fuel-extremism-as-somalia-faces-deepening-crisis",
-      "date": "2026-12-09",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Mogadishu",
-        "Maritime"
-      ],
-      "excerpt": "The fighting, which began on Sunday, has reportedly killed at least 80 Somali soldiers and three civilians, according to figures reported by The Associated Press. An army officer said about 70 wounded government troops had been airlifted to Mogadishu."
-    },
-    {
-      "id": "n_377060a9af",
-      "type": "news",
-      "title": "Residents gather in Baidoa streets as Laftagareen expected back",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/residents-gather-in-baidoa-streets-as-laftagareen-expected-back",
-      "date": "2026-12-08",
-      "region": "Somalia",
-      "tags": [
-        "Maritime"
-      ],
-      "excerpt": "New video shows crowds out on the streets of Baidoa after reports that forces loyal to Laftagareen, the ousted South West leader, took most of the city, as preparations are under way for the handover of the South West presidency."
-    },
-    {
-      "id": "n_16d0d7ebb0",
-      "type": "news",
-      "title": "Laftagareen expected back as South West presidency handover prepared",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/laftagareen-expected-back-as-south-west-presidency-handover-prepared",
-      "date": "2026-12-08",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Sources close to his office say the ousted South West leader is expected to return to Somalia after nearly nine months abroad, as preparations get under way for the handover of the South West presidency in Baidoa."
-    },
-    {
-      "id": "n_2d46829b05",
-      "type": "news",
-      "title": "Sources say nearly 80 soldiers killed as Baidoa fighting drags on",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/sources-say-nearly-80-soldiers-killed-as-baidoa-fighting-drags-on",
-      "date": "2026-12-08",
-      "region": "Somalia",
-      "tags": [
-        "Maritime"
-      ],
-      "excerpt": "Residents say fighters loyal to Laftagareen, the ousted South West leader, control most of Baidoa, a claim the federal side disputes, as the airport stays closed and aid groups warn of growing harm to civilians."
     }
   ],
   "articles": [
