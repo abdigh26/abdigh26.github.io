@@ -92,8 +92,18 @@ title: Home
       <p>Interactive maps and charts covering 60,000+ security incidents across all Somali Federal Member States, sourced from UCDP, live RSS monitoring, and GDELT — updated daily.</p>
       <a href="/dashboard.html" class="btn-primary">Open Dashboard →</a>
     </div>
-    <div class="dashboard-promo-visual" style="background: var(--surface2); border: 1px dashed var(--border2); border-radius: var(--radius); display: flex; align-items: center; justify-content: center; min-height: 200px; position: relative; overflow: hidden;">
-      <span style="font-family: var(--font-mono); font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.1em;">[ Dashboard Visual Placeholder ]</span>
+    <div class="dashboard-promo-visual" role="img" aria-label="Preview of incident trend data by Federal Member State" style="background: var(--surface2); border: 1px solid var(--border2); border-radius: var(--radius); min-height: 200px; position: relative; overflow: hidden; padding: 1.25rem;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);">
+        <span>Incident trend</span><span style="color:var(--accent);">Live preview</span>
+      </div>
+      <svg viewBox="0 0 520 150" width="100%" height="150" preserveAspectRatio="none" aria-hidden="true" style="display:block;">
+        <defs><linearGradient id="trend-fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".28"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></linearGradient></defs>
+        <path d="M0 128H520M0 92H520M0 56H520M0 20H520" stroke="var(--border2)" stroke-width="1"/>
+        <path d="M0 128 L45 115 L90 120 L135 84 L180 96 L225 62 L270 74 L315 40 L360 58 L405 32 L450 46 L520 16 L520 150 L0 150 Z" fill="url(#trend-fill)"/>
+        <path d="M0 128 L45 115 L90 120 L135 84 L180 96 L225 62 L270 74 L315 40 L360 58 L405 32 L450 46 L520 16" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="520" cy="16" r="4" fill="var(--accent)"/>
+      </svg>
+      <div style="display:flex;justify-content:space-between;margin-top:.65rem;font-family:var(--font-mono);font-size:9px;color:var(--text-muted);"><span>1997</span><span>2007</span><span>2017</span><span>2026</span></div>
     </div>
     <div class="dashboard-promo-stats">
       <div class="mini-stat">Incidents by FMS</div>
