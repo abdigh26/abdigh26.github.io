@@ -645,7 +645,9 @@ const BLUF_URL    = 'https://hoa-gemini-proxy.vercel.app/api/bluf';
 const ANALYZE_URL = 'https://hoa-gemini-proxy.vercel.app/api/analyze';
 const ANALYSTS_URL = '/analysts/data.json';
 const ANALYST_PREVIEW_COUNT = 2;
-const AI_TIMEOUT_MS = 10000;
+// The proxy can take longer on a cold start; ten seconds caused valid BLUF
+// requests to be aborted before the model had finished generating.
+const AI_TIMEOUT_MS = 30000;
 
 async function fetchAI(url, options = {}) {
   const controller = new AbortController();
@@ -748,7 +750,7 @@ async function getBluf(btn) {
 
   } catch(e) {
     const message = e.name === 'AbortError'
-      ? 'The BLUF request timed out. Please try again.'
+      ? 'The BLUF service is taking longer than usual. Please try again in a moment.'
       : `Service unavailable. Please try again or check your connection. (Detail: ${e.message})`;
     textEl.innerHTML = `<span class="bluf-thinking">${message}</span>`;
   } finally {
