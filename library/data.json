@@ -1,6 +1,168 @@
 {
-  "last_updated": "2026-12-25T13:01:40.139847+00:00",
+  "last_updated": "2026-12-26T12:24:46.275624+00:00",
   "news": [
+    {
+      "id": "n_03af5c269d",
+      "type": "news",
+      "title": "Fewer Than 200 Zanzibar Tree Hyraxes Left as Study Points to Distinct Species",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/environment/conservation/fewer-than-200-zanzibar-tree-hyraxes-left-as-study-points-to-distinct-species",
+      "date": "2026-12-26",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Researchers say the nocturnal island mammal — a distant relative of elephants — differs sharply from mainland cousins and urgently needs forest and cave protection."
+    },
+    {
+      "id": "n_1ed16a3af1",
+      "type": "news",
+      "title": "Japan Approves Record ¥151.6 Trillion Budget as Debt Costs Climb",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/markets/japan-approves-record-yen1516-trillion-budget-as-debt-costs-climb",
+      "date": "2026-12-26",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Tokyo’s draft spending plan for fiscal 2027 jumps roughly 24 percent while capping new bond sales at ¥39.5 trillion, testing investor confidence as interest rates rise."
+    },
+    {
+      "id": "n_78a995d41d",
+      "type": "news",
+      "title": "Tanzania Central Bank Sells $22.2 Million in Latest Forex Intervention",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/economy/tanzania-central-bank-sells-222-million-in-latest-forex-intervention",
+      "date": "2026-12-26",
+      "region": "Somalia",
+      "tags": [
+        "Maritime"
+      ],
+      "excerpt": "The Bank of Tanzania stepped into the interbank market on Dec. 24 as surging year-end imports pressure the shilling and foreign reserves hover just above the four-month minimum."
+    },
+    {
+      "id": "n_91db3787d7",
+      "type": "news",
+      "title": "Somalia: Opposition Leaders Conclude Nairobi Talks, Agree to Attend Mid-January Conference",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-opposition-leaders-conclude-nairobi-talks-agree-to-attend-mid-january-conference",
+      "date": "2026-12-25",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Puntland",
+        "Jubaland",
+        "Mogadishu"
+      ],
+      "excerpt": "Puntland, Jubaland and the Mogadishu-based opposition agreed to join an international community-backed conference expected in mid-January."
+    },
+    {
+      "id": "n_fa4e677088",
+      "type": "news",
+      "title": "How Hassan Sheikh Traded Reconciliation for Power",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/opinions/opinion/how-hassan-sheikh-traded-reconciliation-for-power",
+      "date": "2026-12-25",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union"
+      ],
+      "excerpt": "He won office in 2022 on a promise to reconcile Somalia. The author argues he pursued personal and party control instead."
+    },
+    {
+      "id": "n_6dca47737a",
+      "type": "news",
+      "title": "A Man in Dirty Clothes Cannot Clean Others’ Clothes: Mogadishu’s Land Dispute",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/opinions/a-man-in-dirty-clothes-cannot-clean-others-clothes-mogadishus-land-dispute",
+      "date": "2026-12-25",
+      "region": "Somalia",
+      "tags": [
+        "Mogadishu"
+      ],
+      "excerpt": "Recovering occupied public land is a duty, but those doing it must first show that their own hands are clean."
+    },
+    {
+      "id": "n_be2559ba5e",
+      "type": "news",
+      "title": "Why Ethiopia’s ‘New’ Constitution Feels Like a Betrayal",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/26/why-ethiopias-new-constitution-feels-like-a-betrayal/",
+      "date": "2026-12-26",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Moving sovereignty away from Ethiopia’s nations, nationalities and peoples threatens the gains of half a century of Oromo struggle\nThe post Why Ethiopia’s ‘New’ Constitution Feels Like a Betrayal appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_0820d2408b",
+      "type": "news",
+      "title": "Questionable Sequencing: Intellectual Courage Beyond Conformity",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/12/questionable-sequencing-intellectual-courage-beyond-conformity/",
+      "date": "2026-12-12",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Ethiopia’s intellectuals have not failed to emerge—they have been silenced, and the question of where they have gone cannot wait\nThe post Questionable Sequencing: Intellectual Courage Beyond Conformity appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_c68f8e7a53",
+      "type": "news",
+      "title": "What’s happening along the Sudan-Ethiopia border?",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+      "date": "2026-12-26",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire."
+    },
+    {
+      "id": "n_22b54505d1",
+      "type": "news",
+      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+      "date": "2026-12-26",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Addis Ababa says it rejects attempts to attribute the RSF&#039;s recent attacks in Sudan to the Ethiopian state."
+    },
+    {
+      "id": "n_f4d06938ff",
+      "type": "news",
+      "title": "Saudi-led coalition destroys missile headed towards Riyadh",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-destroys-missile-headed-towards-riyadh",
+      "date": "2026-12-26",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "Saudi-led coalition destroys missile headed towards Riyadh\n\n    \n    \n\n        \n    \n                The Saudi-led coalition for Yemen has announced that its air defences have \"intercepted and destroyed\" a cruise missile which it said was launched by the Houthis towards the Riyadh region of Saudi Ar"
+    },
+    {
+      "id": "n_0c5d3a84e4",
+      "type": "news",
+      "title": "Air strikes hit Yemeni capital of Sanaa",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-hit-yemeni-capital-sanaa",
+      "date": "2026-12-26",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "Maritime"
+      ],
+      "excerpt": "Air strikes hit Yemeni capital of Sanaa\n\n    \n    \n\n        \n    \n                Air strikes have hit the Yemeni capital of Sanaa, Houthi-affiliated media have reported.&nbsp;\n\nThe strikes reportedly targeted&nbsp;the Hamdan and Qaa al-Munqab districts in the capital.&nbsp;\n\nIt is not yet clear whe"
+    },
     {
       "id": "n_e22da34088",
       "type": "news",
@@ -4056,171 +4218,6 @@
         "Ethiopia"
       ],
       "excerpt": "By Ambassador Muhammed Seid The Horn of Africa stands at a critical historical and geopolitical crossroads. While contemporary political dynamics often push toward fragmentation and the creation of insular, closed entities, sustainable development demands a broader, more integrated vision. Examining"
-    },
-    {
-      "id": "n_35a8e0b73f",
-      "type": "news",
-      "title": "CAF Spreads 2027 AFCON Opening Ceremonies Across Kenya, Tanzania, and Uganda",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54035/",
-      "date": "2026-12-12",
-      "region": "Kenya",
-      "tags": [
-        "Kenya"
-      ],
-      "excerpt": "Kenya, Tanzania, and Uganda will each stage an official opening ceremony on the day their national teams play their first match at the 2027 Africa Cup of Nations, the Confederation of African Football (CAF) announced on Friday.&#160; The confederation said that the tournament runs from June 19 to Ju"
-    },
-    {
-      "id": "n_4ccf43dcbc",
-      "type": "news",
-      "title": "Ethiopia Retools COP32 Strategy after Türkiye Stalemate Tests Multilateralism",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54032/",
-      "date": "2026-12-12",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "African Union"
-      ],
-      "excerpt": "Foreign policy, national protocol drafts also pulled back from Council of Ministers for revision Ethiopia is overhauling its diplomatic strategy for the upcoming COP32 climate summit after disagreements and an inconclusive finish at COP31 in Türkiye pushed unresolved global climate agendas onto Addi"
-    },
-    {
-      "id": "n_1a78c76551",
-      "type": "news",
-      "title": "Executive Reshuffle Trims Direct Reporting to the PM",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54029/",
-      "date": "2026-12-12",
-      "region": "Ethiopia",
-      "tags": [
-        "Maritime"
-      ],
-      "excerpt": "Palace Admin Repealed Amid Constitutional Change; EIH and Regulators Realigned A sweeping federal reshuffle trims direct accountability to the Prime Minister by shifting at least six key institutions toward sectoral ministries, while repealing the Palace Administration to bring it under the Prime Mi"
-    },
-    {
-      "id": "n_71aa9e02c0",
-      "type": "news",
-      "title": "Tigray Caretaker Admin Sets Rules to Reassign Ousted Officials into Civil Service",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54025/",
-      "date": "2026-12-12",
-      "region": "Ethiopia",
-      "tags": [
-        "Tigray",
-        "African Union"
-      ],
-      "excerpt": "The Tigray Regional State Caretaker Administration’s Bureau of Public Service and Human Resource Development has issued a new directive governing the civil service reassignment and salary payments of officials removed from leadership positions across regional, zonal, woreda, city, and sub-city struc"
-    },
-    {
-      "id": "n_b29451f40e",
-      "type": "news",
-      "title": "Accounting Watchdog Exposes Widespread Reporting Breaches across 300 Entities",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54022/",
-      "date": "2026-12-12",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "The Accounting and Auditing Board of Ethiopia (AABE) has uncovered widespread financial reporting violations across more than 300 entities reviewed over the past five years, ordering nearly eight in 10 to take corrective action ranging from retrospective adjustments to the full withdrawal and reissu"
-    },
-    {
-      "id": "n_fd9583f514",
-      "type": "news",
-      "title": "COP32: Ethiopia’s Chance to Restore Trust in Global Climate Diplomacy",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54019/",
-      "date": "2026-12-12",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Diplomacy",
-        "Governance"
-      ],
-      "excerpt": "When COP31 ended in Antalya, Türkiye, on November 22, 2026, without a consensus on the main political cover decision dubbed the Antalya Pact, it sent a sobering tremor through the architecture of global climate governance. Two days of grueling overtime negotiations had failed to bridge the chasm bet"
-    },
-    {
-      "id": "n_195f02c0fc",
-      "type": "news",
-      "title": "Africa Faces Acute Jet Fuel Squeeze into 2027 as Airline Margins Slide",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54016/",
-      "date": "2026-12-12",
-      "region": "Ethiopia",
-      "tags": [
-        "Maritime"
-      ],
-      "excerpt": "Africa is among the regions most exposed to a severe jet fuel supply squeeze expected to persist into 2027, as the global airline industry’s net profit margin is forecast to drop from 1.8 percent to 1.1 percent, according to the International Air Transport Association (IATA). Notes accompanying IATA"
-    },
-    {
-      "id": "n_7edd8edceb",
-      "type": "news",
-      "title": "Contraband Seizures Surge 35% as Officials Warn of Armed, Tech-Driven Smuggling Networks",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54013/",
-      "date": "2026-12-12",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Djibouti"
-      ],
-      "excerpt": "Ethiopia’s contraband seizures rose 35 percent in the 2018 Ethiopian fiscal year (2025/26), even as a World Bank-backed study revealed that small-scale cross-border trade with Djibouti has effectively ground to a halt in its current form, according to data presented at the Fifth National Anti-Illici"
-    },
-    {
-      "id": "n_a87aa8a5cd",
-      "type": "news",
-      "title": "Somalia relaunches national airline after 35-year absence from the skies",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
-      "date": "2026-12-13",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union"
-      ],
-      "excerpt": "Somalia seeks to boost its economy and strengthen ties with its diaspora as its airline enters a competitive market."
-    },
-    {
-      "id": "n_208a3849d6",
-      "type": "news",
-      "title": "Man City and Chelsea Draw 3-3 in Thriller Settled by VAR Drama",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/sports/football/man-city-and-chelsea-draw-3-3-in-thriller-settled-by-var-drama",
-      "date": "2026-12-12",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Levi Colwill put Chelsea ahead, City hit back through Erling Haaland and Iliman Ndiaye, and two long VAR reviews shaped a chaotic finale at the Etihad."
-    },
-    {
-      "id": "n_9dd5fadc35",
-      "type": "news",
-      "title": "Helicopter Crash Sparks Ugandan Unease Over Somalia Role",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/helicopter-crash-sparks-ugandan-unease-over-somalia-role",
-      "date": "2026-12-12",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Military"
-      ],
-      "excerpt": "Ugandans flew and maintained the military's only two helicopters, and Uganda is now pulling its air crew out, sources told Garowe Online."
-    },
-    {
-      "id": "n_b02b0b30c9",
-      "type": "news",
-      "title": "Uganda Pulls All Technical Staff From Somali Air Force, Army Chief Says",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/uganda-pulls-all-technical-staff-from-somali-air-force-army-chief-says",
-      "date": "2026-12-12",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Gen. Muhoozi Kainerugaba says Uganda does not want its personnel “sucked into a fratricidal conflict between Somalis” as the Baidoa crisis deepens."
     }
   ],
   "articles": [
