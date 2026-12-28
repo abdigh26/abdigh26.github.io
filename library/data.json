@@ -1,6 +1,346 @@
 {
-  "last_updated": "2026-12-27T12:39:14.255646+00:00",
+  "last_updated": "2026-12-28T15:33:04.039123+00:00",
   "news": [
+    {
+      "id": "n_a06754c442",
+      "type": "news",
+      "title": "Somalia: Jubaland Forces Launch Operation Against Al-Shabaab Near Jamaame",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/security/somalia-jubaland-forces-launch-operation-against-al-shabaab-near-jamaame",
+      "date": "2026-12-28",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia",
+        "African Union",
+        "Security",
+        "Jubaland"
+      ],
+      "excerpt": "Special forces and Jubaland regional troops carried out an operation against Al-Shabaab militants in areas near Jamaame district in the Lower Jubba region, security sources said."
+    },
+    {
+      "id": "n_a687d6ce55",
+      "type": "news",
+      "title": "Sheikh Hasina denied entry to Bangladesh, vows to try again",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/sheikh-hasina-denied-entry-to-bangladesh-vows-to-try-again",
+      "date": "2026-12-28",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Ousted former Bangladeshi Prime Minister Sheikh Hasina was denied entry at the Benapole border on Monday and vowed to try again, saying: “I will try again, again and again.”"
+    },
+    {
+      "id": "n_76c0799983",
+      "type": "news",
+      "title": "Brent Eases Near $90 as U.S.-Iran Talks Hopes Offset Fresh Tanker Attacks",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/markets/brent-eases-near-90-as-us-iran-talks-hopes-offset-fresh-tanker-attacks",
+      "date": "2026-12-28",
+      "region": "Somalia",
+      "tags": [
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "The global benchmark slipped on Monday as a reported U.S. offer of direct talks with Tehran and expectations of a supply surplus in 2027 weighed on prices, even as Iran said four tankers caught fire after hitting mines near the Strait of Hormuz."
+    },
+    {
+      "id": "n_5bb00a2465",
+      "type": "news",
+      "title": "LIVE: Trump Says US Launched Strike Against Cuba",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/live/live-trump-says-us-launched-strike-against-cuba",
+      "date": "2026-12-28",
+      "region": "Somalia",
+      "tags": [
+        "African Union",
+        "Military",
+        "Maritime"
+      ],
+      "excerpt": "U.S. President Donald Trump says the U.S. military launched a “precision strike” against Cuba, destroying a military facility and a naval shipyard in the Port of Havana. Follow live updates."
+    },
+    {
+      "id": "n_e14a921470",
+      "type": "news",
+      "title": "Sudan and Ethiopia edge towards a war neither can afford",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/opinions/sudan-and-ethiopia-edge-towards-a-war-neither-can-afford",
+      "date": "2026-12-28",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Eritrea"
+      ],
+      "excerpt": "A border battle at Gallabat is pulling Egypt, Eritrea and the Gulf powers into one connected conflict."
+    },
+    {
+      "id": "n_81acd1800e",
+      "type": "news",
+      "title": "Somalia: Morning Brief — Embassy Warns on Remittance Ban, Biihi Named Land Forces Chief",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-morning-brief-embassy-warns-on-remittance-ban-biihi-named-land-forces-chief",
+      "date": "2026-12-28",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "The Somali Embassy in Washington warns that Donald Trump’s planned remittance ban would immediately affect millions of Somali families, as CAIR-Minnesota urges Congress to block the plan."
+    },
+    {
+      "id": "n_38a79be5af",
+      "type": "news",
+      "title": "Vodafone hit by cyber attack affecting fewer than 25,000 UK customers",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/science-technology/cybersecurity/vodafone-hit-by-cyber-attack-affecting-fewer-than-25000-uk-customers",
+      "date": "2026-12-27",
+      "region": "Somalia",
+      "tags": [
+        "African Union"
+      ],
+      "excerpt": "Vodafone says an “unauthorised third party” accessed “limited information” about some of its UK customers in a breach on Dec. 22, including bank details for some of those affected."
+    },
+    {
+      "id": "n_4fd2eca6d5",
+      "type": "news",
+      "title": "Trump’s Planned Ban on Remittances to Somalia",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/opinions/economic-analysis/trumps-planned-ban-on-remittances-to-somalia",
+      "date": "2026-12-27",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "A broad US ban on remittances could cost Somalia an estimated $500–630 million a year, with families feeling it first."
+    },
+    {
+      "id": "n_00a34119f4",
+      "type": "news",
+      "title": "Somalia: Hassan Sheikh appoints Gen. Biihi as land forces chief",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-hassan-sheikh-appoints-gen-biihi-as-land-forces-chief",
+      "date": "2026-12-27",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Extra-constitutional President Hassan Sheikh Mohamud has appointed Maj. Gen. Mohamed Tahliil Biihi as commander of the Somali National Army’s Land Forces, a post Biihi previously held."
+    },
+    {
+      "id": "n_4fcac43a67",
+      "type": "news",
+      "title": "Somalia: Trump Directs Ban on U.S. Remittances",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-trump-directs-ban-on-us-remittances",
+      "date": "2026-12-27",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "U.S. President Donald Trump said he has directed his administration to ban money transfers from the United States to Somalia, a measure he said would be fully implemented through an upcoming executive order."
+    },
+    {
+      "id": "n_19f68cc632",
+      "type": "news",
+      "title": "Salaam Somali Bank Named 2026 Bank of the Year for Financial Inclusion, Advancing Somalia’s Economic Transformation",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/economy/salaam-somali-bank-takes-centre-stage-in-somalias-economic-transformation",
+      "date": "2026-12-27",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Among the institutions contributing to this transformation is Salaam Somali Bank, established in 2009. Over the years, it has expanded its presence in the country’s financial services market, offering personal, corporate, business and investment banking products."
+    },
+    {
+      "id": "n_0bd55fafa3",
+      "type": "news",
+      "title": "Somalia: Year in Review 2026",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-year-in-review-2026",
+      "date": "2026-12-27",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia"
+      ],
+      "excerpt": "Expired mandates, a disputed electoral law and Al-Shabaab gains marked Somalia’s 2026."
+    },
+    {
+      "id": "n_f8ce243d14",
+      "type": "news",
+      "title": "Somalia: Tensions Rise in Hudur Over Possible Offensive",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-tensions-rise-in-hudur-over-possible-offensive",
+      "date": "2026-12-27",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Forces of the extra-constitutional government and troops loyal to South West State leader Adan Mohamed Nur Madobe have been placed on high alert in Hudur amid concerns over a possible offensive by forces aligned with former regional leader Abdiaziz Hassan Mohamed Laftagareen."
+    },
+    {
+      "id": "n_5cc119b0e9",
+      "type": "news",
+      "title": "Trump plans executive order to ban US remittances to Somalia",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/trump-plans-executive-order-ban-us-remittances-somalia/",
+      "date": "2026-12-28",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; US President Donald Trump said on Sunday that he will soon issue an executive order banning remittances — money transfers — from the United States to Somalia. He alleged, without providing evidence in his statement, that funds sent by Somali immigrants routinely en"
+    },
+    {
+      "id": "n_11e9f08b64",
+      "type": "news",
+      "title": "Somaliland tightens visa checks for Turkey, Egypt and China",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/somaliland-visa-checks-turkey-egypt-china19300/",
+      "date": "2026-12-27",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Somalia",
+        "African Union",
+        "Security",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Authorities in the self-declared republic of Somaliland have introduced enhanced security screening and verification checks for citizens of Turkey, Egypt, and China arriving at airports under their control. All three nations are close allies of Somalia’s federal go"
+    },
+    {
+      "id": "n_00e5fe24e9",
+      "type": "news",
+      "title": "Somalia reaffirms One China policy amid Somaliland-Taiwan ties",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-one-china-policy-somaliland-taiwan/",
+      "date": "2026-12-27",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Somalia",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somali Prime Minister Hamza Abdi Barre has reaffirmed his government&#8217;s commitment to the &#8220;One China&#8221; policy, as Mogadishu strengthens ties with Beijing and Moscow amid growing strains with its traditional Western allies. Speaking on Sunday, Mr Bar"
+    },
+    {
+      "id": "n_ecdd15597a",
+      "type": "news",
+      "title": "Former US ambassador Larry André says Al-Shabaab more organized and reliable than Somali government",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/larry-andre-al-shabab-more-organized-than-somali-government/",
+      "date": "2026-12-26",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Former U.S. Ambassador to Somalia Larry André has claimed that Al-Shabaab is more effective than the Somali government, describing the militant group as “better organized, reliable and dependable.” Speaking in an interview with Mario Nawfal broadcast on Friday, Mr."
+    },
+    {
+      "id": "n_987ebd2dd0",
+      "type": "news",
+      "title": "Somalia opposition agrees to join upcoming internationally mediated talks with government",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-opposition-agrees-join-upcoming-internationally-mediated-talks/",
+      "date": "2026-12-26",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaligaurdian) &#8211; A coalition of Somali opposition figures and regional leaders has agreed to attend internationally mediated talks in Mogadishu, while warning it will form a parallel administration if the negotiations collapse. The Somali Future Council — which brings together form"
+    },
+    {
+      "id": "n_c59b0b78d4",
+      "type": "news",
+      "title": "Sudan declares Ethiopia ‘aggressor state’ as thousands flee border fighting",
+      "source": "Africa Report",
+      "url": "https://www.theafricareport.com/440712/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/",
+      "date": "2026-12-28",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Sudan declared neighbouring Ethiopia an “aggressor state” on Sunday, accusing it of allowing cross-border attacks as thousands flee fighting that has raised fears of a new front in the country’s nearly four-year war."
+    },
+    {
+      "id": "n_de0cd5acef",
+      "type": "news",
+      "title": "Ethiopia has had a hard year: 10 stories to remember 2026",
+      "source": "Africa Report",
+      "url": "https://www.theafricareport.com/438100/ethiopia-has-had-a-hard-year-10-stories-to-remember-2026/",
+      "date": "2026-12-27",
+      "region": "Ethiopia",
+      "tags": [
+        "Tigray",
+        "Ethiopia",
+        "Eritrea",
+        "Maritime"
+      ],
+      "excerpt": "The Africa Report’s top Ethiopian stories of the year ranged from the Tigray crisis and the looming Ethiopia-Eritrea war to regional issues, including trade, business, and GERD."
+    },
+    {
+      "id": "n_5a75d77a2a",
+      "type": "news",
+      "title": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss",
+      "date": "2026-12-28",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis"
+      ],
+      "excerpt": "Yemen&#039;s government says it has bombed Houthi positions in Taiz, Lahij and Marib amid intense fighting."
+    },
+    {
+      "id": "n_9a90d74030",
+      "type": "news",
+      "title": "Saudi-led coalition says it intercepted three Houthi drones launched at Saudi Arabia",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched",
+      "date": "2026-12-27",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union"
+      ],
+      "excerpt": "Saudi-led coalition says it intercepted three Houthi drones launched at Saudi Arabia\n\n    \n    \n\n        \n    \n                Saudi-led coalition forces have “intercepted and destroyed” three Houthi drones launched towards the kingdom, according to spokesperson Colonel Turki al-Maliki.\n\nMaliki said"
+    },
+    {
+      "id": "n_0d9d0175f5",
+      "type": "news",
+      "title": "Houthis say 18 killed in strike on Taiz, Yemen government denies blame",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-18-killed-strike-taiz-yemen-government-denies-blame",
+      "date": "2026-12-27",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "Houthis say 18 killed in strike on Taiz, Yemen government denies blame\n\n    \n    \n\n        \n    \n                We earlier reported Houthi-run Al Masirah TV saying that&nbsp;air strikes by the Saudi-led coalition killed 11 people.\n\nYemen's Houthis now say that Saudi strikes killed 18 people at the "
+    },
+    {
+      "id": "n_e4c31c084e",
+      "type": "news",
+      "title": "Houthis launch 14 ballistic missiles, drones towards Taiz city, report says",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-launch-14-ballistic-missiles-drones-towards-taiz-city-report",
+      "date": "2026-12-27",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "Houthis launch 14 ballistic missiles, drones towards Taiz city, report says\n\n    \n    \n\n        \n    \n                Forces belonging to Yemen’s internationally recognised government say the Houthis have launched 14 ballistic missiles and several explosive-laden drones towards the city of Taiz over"
+    },
     {
       "id": "n_4ad99b2e03",
       "type": "news",
@@ -3861,339 +4201,6 @@
         "Clan Conflict"
       ],
       "excerpt": "The Darod Traditional Elders Council has issued its ruling to reconcile Reer Maxamuud Yuusuf and Reer Nuux Yuusuf, who fought each other in Sanaag region."
-    },
-    {
-      "id": "n_4c649bf6c8",
-      "type": "news",
-      "title": "Technical Fault Hits WhatsApp Business",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/science-technology/technology/technical-fault-hits-whatsapp-business",
-      "date": "2026-12-14",
-      "region": "Somalia",
-      "tags": [
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "Users in several countries have reported a technical fault affecting the WhatsApp Business messaging service, leaving some people struggling to send and receive messages."
-    },
-    {
-      "id": "n_35451d26e6",
-      "type": "news",
-      "title": "From Cairo 1997 to 2026: Somalia’s Stagnation",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/opinions/opinion/from-cairo-1997-to-2026-somalias-stagnation",
-      "date": "2026-12-13",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": ""
-    },
-    {
-      "id": "n_a054bb2571",
-      "type": "news",
-      "title": "Light at the End of Somalia’s Tunnel?",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/opinions/opinion/light-at-the-end-of-somalias-tunnel",
-      "date": "2026-12-13",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": ""
-    },
-    {
-      "id": "n_e25e4a21b5",
-      "type": "news",
-      "title": "More than 70 soldiers captured in the battle of Baidoa have been released.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/more-than-70-soldiers-captured-in-the-battle-of-baidoa-have-been-released/",
-      "date": "2026-12-14",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Officers loyal to the former president of the Southwest State administration, Abdiaziz Hassan Mohamed &#8220;Laftagaren,&#8221; have released more than 70 soldiers from the Federal Government of Somalia’s forces who were captured during recent fighting in the city of Baidoa, in the Bay region. The r"
-    },
-    {
-      "id": "n_2767e047a5",
-      "type": "news",
-      "title": "NISA Confirms that Al-Shabaab’s chief financial officer has been killed",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/nisa-confirms-that-al-shabaabs-chief-financial-officer-has-been-killed/",
-      "date": "2026-12-14",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Security"
-      ],
-      "excerpt": "The Somali National Intelligence and Security Agency (NISA) announced that a senior Al-Shabaab official—who had long managed the group’s finances—was killed in an operation conducted jointly by intelligence forces and international partners. In a statement released on its X (formerly Twitter) accoun"
-    },
-    {
-      "id": "n_c0200120dc",
-      "type": "news",
-      "title": "Somali Airlines relaunched after 35 years",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/somali-airlines-relaunched-after-35-years/",
-      "date": "2026-12-14",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union"
-      ],
-      "excerpt": "Somali Airlines, the national carrier of Somalia, has been officially reactivated after a 35-year hiatus that began with the collapse of the central government in 1991. The airline’s return was marked by the arrival of its first aircraft—a Bombardier Dash 8-400 bearing the Somali Airlines livery—whi"
-    },
-    {
-      "id": "n_51244c35ee",
-      "type": "news",
-      "title": "Israel’s new government Pledges to strengthen relations and cooperation with Somaliland.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/israels-new-government-pledges-to-strengthen-relations-and-cooperation-with-somaliland/",
-      "date": "2026-12-14",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Israel"
-      ],
-      "excerpt": "The new government of Israel has expressed its desire to further strengthen its relationship and cooperation with Somaliland. This follows a congratulatory message sent by Somaliland’s Minister of Foreign Affairs, Abdirahman Dahir Adan, to Israel’s new leadership—a gesture that received a prompt res"
-    },
-    {
-      "id": "n_37463bce55",
-      "type": "news",
-      "title": "Ethiopia Needs More Than Geopolitical Leverage",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/12/14/ethiopia-needs-more-than-geopolitical-leverage/",
-      "date": "2026-12-14",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Maritime"
-      ],
-      "excerpt": "Gulf partnerships and maritime routes widen options while risking new dependencies\nThe post Ethiopia Needs More Than Geopolitical Leverage appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_19c2c42234",
-      "type": "news",
-      "title": "Habesha Breweries Registers Additional Shares after Raising ETB524m",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54053/",
-      "date": "2026-12-14",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "African Union"
-      ],
-      "excerpt": "Habesha Breweries has secured regulatory approval to register an additional 249,837 shares, following an earlier share offer that generated 523.76 million birr through the conversion of shareholder dividends into equity. According to a statement issued on Monday, the Ethiopian Capital Market Authori"
-    },
-    {
-      "id": "n_5a2301c202",
-      "type": "news",
-      "title": "Moscow’s Africa Ambition Meets a Continent with Wider Options, Sharper Leverage",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54050/",
-      "date": "2026-12-14",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "The post-war international order is fraying, yet no durable replacement has taken its place. Washington’s influence is being tested, Beijing is extending its economic reach, and Moscow is seeking to reclaim strategic ground. As alignments grow more transactional, Africa has become a central arena in"
-    },
-    {
-      "id": "n_d1ee809d08",
-      "type": "news",
-      "title": "India’s BHEL Wins Equipment Order for Dangote’s Ethiopian Fertiliser Project",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54046/",
-      "date": "2026-12-14",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "India’s state-owned engineering giant, Bharat Heavy Electricals Limited (BHEL), has secured a contract worth up to 25 billion Indian rupees (approximately USD 295 million) to supply nine gas turbine generator packages for fertiliser projects being developed by Nigeria’s Dangote Group in Ethiopia and"
-    },
-    {
-      "id": "n_a1d4d5136f",
-      "type": "news",
-      "title": "Mozambique: Ethiopian Airlines gets LAM’s controls, but not its shares",
-      "source": "Africa Report",
-      "url": "https://www.theafricareport.com/439287/mozambique-ethiopian-airlines-gets-lams-controls-but-not-its-shares/",
-      "date": "2026-12-14",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "Maputo has handed its loss-making flag carrier to Africa’s largest airline for a decade without selling a single share. Whether that rescues LAM depends less on who owns the airline than on who is allowed to make its hardest decisions."
-    },
-    {
-      "id": "n_77124220fb",
-      "type": "news",
-      "title": "How do the Houthis keep attacking Saudi Arabia?",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
-      "date": "2026-12-14",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Yemen’s Houthis are attacking Saudi Arabia with increasing frequency and intensity."
-    },
-    {
-      "id": "n_8b6a35b301",
-      "type": "news",
-      "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
-      "date": "2026-12-14",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Fighting around the city of Taiz, besieged by the Houthis, remains intense."
-    },
-    {
-      "id": "n_2aa4cf7e98",
-      "type": "news",
-      "title": "'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/news/disappointment-saudi-arabia-wants-help-against-houthis-trump-presses-israel-normalisation",
-      "date": "2026-12-14",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Israel"
-      ],
-      "excerpt": "'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation \n\n    \n    \n\n          \n      \n      \n        Submitted by \nSean Mathews\n on \nMon, 12/14/2026 - 20:04\n\n        \n      \n    \n      \n    \n                Saudi Arabia has received few assurances of addition"
-    },
-    {
-      "id": "n_0e2d6bc133",
-      "type": "news",
-      "title": "Saudi-backed Yemeni government says it struck Houthi positions west of Taiz",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-backed-yemeni-government-says-it-struck-houthi-positions-west-taiz",
-      "date": "2026-12-14",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Saudi-backed Yemeni government says it struck Houthi positions west of Taiz\n\n    \n    \n\n        \n    \n                The Saudi-backed Yemeni government said it had carried out air strikes on Houthi positions in Milat, in the Dhubab area west of Taiz."
-    },
-    {
-      "id": "n_4e22b0fb22",
-      "type": "news",
-      "title": "Saudi-led coalition says it 'thwarted' Houthi attempt to hit civilian object in Riyadh",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-thwarted-houthi-attempt-hit-civilian-object",
-      "date": "2026-12-14",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "Saudi-led coalition says it 'thwarted' Houthi attempt to hit civilian object in Riyadh\n\n    \n    \n\n        \n    \n                The Saudi-led coalition said on Monday that it had thwarted a Houthi drone attack on a civilian object in Riyadh.\n\nThe statement was released after AFP had reported that a"
-    },
-    {
-      "id": "n_6efde80c2d",
-      "type": "news",
-      "title": "UK-made munition apparently used in Saudi air strike that killed 57 in Yemen",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/news/uk-made-munition-apparently-used-saudi-airstrike-killed-57-yemen",
-      "date": "2026-12-14",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "UK-made munition apparently used in Saudi air strike that killed 57 in Yemen\n\n    \n    \n\n          \n      \n      \n        Submitted by \nImran Mulla\n on \nMon, 12/14/2026 - 12:57\n\n        \n      \n    \n      \n    \n                Fragments recovered from Friday's Saudi strike on a Houthi-run detention "
-    },
-    {
-      "id": "n_4ed7ac6c0d",
-      "type": "news",
-      "title": "Somali Airlines Returns After 35 Years, to Pride and Hard Questions",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/business/somali-airlines-returns-after-35-years-to-pride-and-hard-questions",
-      "date": "2026-12-13",
-      "region": "Somalia",
-      "tags": [
-        "Mogadishu"
-      ],
-      "excerpt": "The national carrier's planes touched down in Mogadishu to celebration. Online, many Somalis are asking whether this is the airline they were promised."
-    },
-    {
-      "id": "n_4a3f1db731",
-      "type": "news",
-      "title": "IGAD Deputy: Al-Shabaab Gains From Feud",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/igad-deputy-al-shabaab-gains-from-feud",
-      "date": "2026-12-13",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab"
-      ],
-      "excerpt": "IGAD Deputy Executive Secretary Mohamed Abdi Ware said Al-Shabaab is the biggest beneficiary of the fighting between the expired-term federal government and opposition forces, and urged dialogue."
-    },
-    {
-      "id": "n_16b9a7ced4",
-      "type": "news",
-      "title": "Somali Airlines Back on Leased Planes",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/business/somali-airlines-back-on-leased-planes",
-      "date": "2026-12-13",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Kenya",
-        "Somalia",
-        "African Union"
-      ],
-      "excerpt": "Hassan Sheikh used the Somali Airlines relaunch to say some governments see a strong Somalia as more dangerous than Al-Shabaab. The jets on show are leased and Kenya-registered."
-    },
-    {
-      "id": "n_78535531a7",
-      "type": "news",
-      "title": "Leaked AU Report: Baidoa Camp Could Become a Battleground",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/leaked-au-report-baidoa-camp-could-become-a-battleground",
-      "date": "2026-12-13",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "An estimated 1,500 to 2,000 troops of Somalia's expired-term federal government are massed next to an African Union peacekeeping camp in Baidoa and are preparing for combat, a confidential AU report says."
-    },
-    {
-      "id": "n_9c8a7a3942",
-      "type": "news",
-      "title": "Baidoa Standoff Deepens as Federal Forces Face Pressure",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-baidoa-standoff-deepens-as-federal-forces-face-growing-pressure",
-      "date": "2026-12-13",
-      "region": "Somalia",
-      "tags": [
-        "Military",
-        "Maritime"
-      ],
-      "excerpt": "Senior federal officers in Baidoa have reportedly gone into hiding amid growing fears for their safety inside their military camp near the airport."
-    },
-    {
-      "id": "n_0439b7a796",
-      "type": "news",
-      "title": "Somalia’s Inflation Hits 8.2% in 2026, Highest Level Since 2022",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/somalias-inflation-hits-82-in-2026-highest-level-since-2022",
-      "date": "2026-12-13",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Maritime"
-      ],
-      "excerpt": "The bank also cited a weak harvest during the 2025 Deyr rainy season and declining food reserves as factors making local markets more vulnerable to price increases. Higher international fuel prices and shipping supply disruptions have further increased transportation and distribution costs."
     }
   ],
   "articles": [
