@@ -1,6 +1,480 @@
 {
-  "last_updated": "2026-12-28T15:33:04.039123+00:00",
+  "last_updated": "2026-12-29T14:31:28.179386+00:00",
   "news": [
+    {
+      "id": "n_2a08f22a08",
+      "type": "news",
+      "title": "Muhoozi Threatens to Shut Starlink in Uganda Over Cuba Strikes",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/world/africa/muhoozi-threatens-to-shut-starlink-in-uganda-over-cuba-strikes",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "The Uganda People's Defence Forces chief also called on Washington to hold peace talks and said Cuban flags would fly at all UPDF offices."
+    },
+    {
+      "id": "n_821789db60",
+      "type": "news",
+      "title": "Somalia: Extra-Constitutional Government Urges US Not to Restrict Remittances",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-extra-constitutional-government-urges-us-not-to-restrict-remittances",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "The foreign ministry warned that cutting off the money would hurt vulnerable families and offered to work with Washington on targeted measures against illicit finance."
+    },
+    {
+      "id": "n_067304dcf2",
+      "type": "news",
+      "title": "Somalia: Minnesotans Warn US Remittance Ban Could Spark Humanitarian Crisis",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-minnesotans-warn-us-remittance-ban-could-spark-humanitarian-crisis",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Community leaders and imams urged Congress to act against President Trump’s plan, warning that families in Somalia depend on the money for food and schooling."
+    },
+    {
+      "id": "n_8c88718513",
+      "type": "news",
+      "title": "Raúl Castro Tells Family to Kill Him if US Tries to Capture Him",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/north-america/raul-castro-tells-family-to-kill-him-if-us-tries-to-capture-him",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "A source close to the Cuban foreign ministry says the former president would rather die than be captured amid escalating tensions with the United States."
+    },
+    {
+      "id": "n_769127c14e",
+      "type": "news",
+      "title": "Morning Brief: Puntland Rejects Fartaag's Sudan Troops Claim",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-morning-brief-puntland-rejects-security-minister-fartaags-accusation-it-sent-troops-to-sudan-cuba-cuts-ties-with-us",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Security",
+        "Puntland"
+      ],
+      "excerpt": "Internal Security Minister Fartaag of the extra-constitutional government accused Puntland of sending troops to Sudan, a claim Puntland rejects."
+    },
+    {
+      "id": "n_a26e09f4c5",
+      "type": "news",
+      "title": "Sudan Protests Closed UN Security Council Meeting on Ethiopia",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/world/africa/sudan-protests-closed-un-security-council-meeting-on-ethiopia",
+      "date": "2026-12-29",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Security"
+      ],
+      "excerpt": "Sudan's envoy says the public should hear the council discuss Khartoum's accusations against Addis Ababa."
+    },
+    {
+      "id": "n_d9caff4030",
+      "type": "news",
+      "title": "Puntland: Government Rejects Security Minister Fartaag’s Accusation It Sent Troops to Sudan",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/puntland/puntland-government-rejects-security-minister-fartaags-accusation-it-sent-troops-to-sudan",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Security",
+        "Puntland",
+        "Maritime"
+      ],
+      "excerpt": "Internal Security Minister Fartaag of the extra-constitutional government accused Puntland of sending troops to fight alongside Sudan’s Rapid Support Forces, a claim Puntland rejects."
+    },
+    {
+      "id": "n_fbc111336a",
+      "type": "news",
+      "title": "Cuban President Urges International Community to Defend His Country After U.S. Strikes on Havana",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/cuban-president-urges-international-community-to-defend-his-country-after-us-strikes-on-havana",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Airstrikes"
+      ],
+      "excerpt": "President Díaz-Canel called the strike illegal and said one person was wounded in the bombing, while Cuba's armed forces remain on full alert against further attacks."
+    },
+    {
+      "id": "n_f4458ff591",
+      "type": "news",
+      "title": "African Union Urges Ethiopia and Sudan to Halt Border Hostilities",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/world/africa/african-union-urges-ethiopia-and-sudan-to-halt-border-hostilities",
+      "date": "2026-12-29",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Security"
+      ],
+      "excerpt": "The appeal came after Sudan's Security and Defence Council on Sunday accused Ethiopia of aggression against Sudan, following a meeting in Khartoum chaired by Sudanese army chief Gen. Abdel Fattah al-Burhan."
+    },
+    {
+      "id": "n_96baabb4cf",
+      "type": "news",
+      "title": "Trump Says He Will Not Sign AI Chip Export Bill but Will Let It Become Law",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/science-technology/technology/trump-says-he-will-not-sign-ai-chip-export-bill-but-will-let-it-become-law",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Maritime"
+      ],
+      "excerpt": "President Donald Trump said he will not sign a bipartisan bill tightening export controls on advanced AI chips, saying it damages relations with China, but that he will allow it to become law without his signature."
+    },
+    {
+      "id": "n_b5a210c518",
+      "type": "news",
+      "title": "Brent Climbs Above $91 as Hormuz Vessel Attacks Keep Supply Fears Alive",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/markets/brent-climbs-above-91-as-hormuz-vessel-attacks-keep-supply-fears-alive",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Brent crude rose more than 1 percent to above $91 a barrel on Tuesday as attacks on ships in the Strait of Hormuz and stalled U.S.-Iran talks kept concerns over Gulf oil supplies in focus."
+    },
+    {
+      "id": "n_63e95eb967",
+      "type": "news",
+      "title": "Ethiopia Mobilises $35 Million in Emergency Aid as Poor Rains Threaten Harvests",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/environment/droughts-floods/ethiopia-mobilises-35-million-in-emergency-aid-as-poor-rains-threaten-harvests",
+      "date": "2026-12-29",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Maritime"
+      ],
+      "excerpt": "Ethiopia's Disaster Risk Management Commission says the government is mobilising more than 5.7 billion birr, about $35 million, to support 2.9 million people affected by water stress after below-average rains."
+    },
+    {
+      "id": "n_72895d670e",
+      "type": "news",
+      "title": "Somalia: Health Ministry Launches Five-Year Climate Adaptation Plan",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/health/somalia-health/somalia-health-ministry-launches-five-year-climate-adaptation-plan",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Drought",
+        "African Union"
+      ],
+      "excerpt": "Somalia's Ministry of Health and Human Services has launched a 2026–2030 Health National Adaptation Plan aimed at protecting health facilities, improving water and sanitation and preparing health workers for drought, floods and extreme heat."
+    },
+    {
+      "id": "n_852ecf3c10",
+      "type": "news",
+      "title": "CAF President Motsepe to Lead Inspection of 2027 AFCON Hosts in January",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/sports/african-sports/caf-president-motsepe-to-lead-inspection-of-2027-afcon-hosts-in-january",
+      "date": "2026-12-29",
+      "region": "Kenya",
+      "tags": [
+        "Kenya"
+      ],
+      "excerpt": "Patrice Motsepe said he will lead a CAF delegation to Kenya, Tanzania and Uganda at the end of January to assess preparations for the 2027 Africa Cup of Nations, which the three countries will co-host from June 19 to July 17."
+    },
+    {
+      "id": "n_f85b882b07",
+      "type": "news",
+      "title": "Somalia: IGAD Urges US Talks Over Planned Remittance Ban",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/economy/somalia-igad-urges-us-talks-over-planned-remittance-ban",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Security"
+      ],
+      "excerpt": "The regional bloc says safe remittance channels are vital for Somali families and regional security."
+    },
+    {
+      "id": "n_aa4e7ad1da",
+      "type": "news",
+      "title": "UK financial watchdog warns consumers not to share bank logins with AI agents",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/science-technology/technology/uk-financial-watchdog-warns-consumers-not-to-share-bank-logins-with-ai-agents",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "African Union"
+      ],
+      "excerpt": "The UK’s Financial Conduct Authority warned on Dec. 29 that consumers should not share banking passwords or login details with AI agents, after its research found some adults would let the tools invest money without approving every trade."
+    },
+    {
+      "id": "n_bc9ff2eb93",
+      "type": "news",
+      "title": "Somalia: Security Minister Fartaag Accuses Puntland of Sending Troops to Sudan, Denies Kenya Meddling in South West",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-fartaag-denies-kenya-and-ethiopia-are-interfering-in-south-west-state",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Kenya",
+        "Somalia",
+        "Security",
+        "Puntland",
+        "Maritime"
+      ],
+      "excerpt": "Internal Security Minister Fartaag of the extra-constitutional government accused Puntland of sending troops to fight alongside Sudan’s Rapid Support Forces, a claim Puntland rejects."
+    },
+    {
+      "id": "n_1c16d0ba5b",
+      "type": "news",
+      "title": "Somalia: Mogadishu business leaders urge immediate consensus-based elections",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-mogadishu-business-leaders-urge-immediate-consensus-elections/",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Security",
+        "Elections",
+        "Mogadishu",
+        "Clan Conflict"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Influential business leaders from Somalia’s Hawiye clan have urged President Hassan Sheikh Mohamud to hold immediate elections to pull the country back from deep political, security and economic crises. The appeal, detailed on Monday by two former Villa Somalia spo"
+    },
+    {
+      "id": "n_1ec9420994",
+      "type": "news",
+      "title": "Former US ambassador suggests Somali government struck deal with Al-Shabaab",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-us-ambassador-al-shabab-baidoa-deal/",
+      "date": "2026-12-28",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; A former US ambassador to Somalia has questioned whether the federal government struck a deal with the Islamist militant group Al-Shabaab to allow troops to march on the city of Baidoa. Larry André, who served in Mogadishu during part of President Hassan Sheikh Moh"
+    },
+    {
+      "id": "n_8fa5059572",
+      "type": "news",
+      "title": "Minister of Livestock: Up to 4.5 Million Head of Livestock Are Exported Annually Through the Port of Berbera",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/minister-of-livestock-up-to-4-5-million-head-of-livestock-are-exported-annually-through-the-port-of-berbera/",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Berbera",
+        "Maritime"
+      ],
+      "excerpt": "The Minister of Livestock and Rural Development of Somaliland, Dr. Omar Shuaib Mohamed, stated that between three and 4.5 million head of livestock are exported annually through the Port of Berbera. He noted that the port’s strategic location plays a significant role in facilitating trade and transp"
+    },
+    {
+      "id": "n_80d6adea80",
+      "type": "news",
+      "title": "The Deputy Commander of the Armed Forces inspected officers and soldiers being prepared to serve as military trainers.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/the-deputy-commander-of-the-armed-forces-inspected-officers-and-soldiers-being-prepared-to-serve-as-military-trainers/",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Military"
+      ],
+      "excerpt": "The Deputy Chief of the Somali National Armed Forces, Lieutenant General Mohamed Ali Barise, paid a visit to the Dhaga-badan Training School—a visit intended for inspection, encouragement, and a formal send-off. The facility currently hosts officers, non-commissioned officers, and soldiers who are b"
+    },
+    {
+      "id": "n_f0fd9a3d01",
+      "type": "news",
+      "title": "The National Armed Forces Conduct an Operation in the Mandhooy Area of ​​the Hiiraan Region",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/the-national-armed-forces-conduct-an-operation-in-the-mandhooy-area-of-the-hiiraan-region/",
+      "date": "2026-12-28",
+      "region": "Somalia",
+      "tags": [
+        "Military"
+      ],
+      "excerpt": "The Somali National Army—specifically the 601st Battalion of the 60th Brigade—conducted a military operation in the Mandhooy area, located within the Mahaas District of the Hiiraan region. Meanwhile, local residents in Mandhooy welcomed the government forces upon their arrival, expressing their supp"
+    },
+    {
+      "id": "n_717b740626",
+      "type": "news",
+      "title": "Somaliland President grants amnesty to 681 prisoners",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/somaliland-president-grants-amnesty-to-681-prisoners/",
+      "date": "2026-12-27",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland"
+      ],
+      "excerpt": "The President of Somaliland, Abdirahman Irro, has granted a presidential pardon to 681 prisoners held in various prisons across Somaliland, all of whom were convicted of minor offenses. Today, a decree issued by the President states that this general amnesty is being granted in observance of Decembe"
+    },
+    {
+      "id": "n_d858d0aabd",
+      "type": "news",
+      "title": "Xudur placed on high alert amid fears of an attack by Laftagareen’s forces.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/xudur-placed-on-high-alert-amid-fears-of-an-attack-by-laftagareens-forces/",
+      "date": "2026-12-27",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Military",
+        "Security"
+      ],
+      "excerpt": "A security tension has emerged in Hudur, the capital of the Bakool region, following a visit by a delegation to military camps in the area—a visit marked by heightened troop movements and security preparations. Forces of the Federal Government of Somalia stationed in Hudur, alongside units loyal to "
+    },
+    {
+      "id": "n_e94f50b55c",
+      "type": "news",
+      "title": "Deaths and injuries result from an explosion targeting Puntland forces in Galgala",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/deaths-and-injuries-result-from-an-explosion-targeting-puntland-forces-in-galgala/",
+      "date": "2026-12-27",
+      "region": "Somalia",
+      "tags": [
+        "Security",
+        "Puntland"
+      ],
+      "excerpt": "At least one soldier from the Puntland security forces was killed, and three others were wounded, in two landmine explosions on the Galgala road in the Bari region, according to security sources. The explosions occurred while Puntland security forces were conducting mine-clearing operations aimed at"
+    },
+    {
+      "id": "n_1166a8bc30",
+      "type": "news",
+      "title": "Somaliland Council of Ministers Approves the 2027 National Budget Estimate",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/somaliland-council-of-ministers-approves-the-2027-national-budget-estimate/",
+      "date": "2026-12-26",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland"
+      ],
+      "excerpt": "The Council of Ministers of the Republic of Somaliland has approved the draft National Budget for the year 2027, with a total estimated value of 5,120,047,189,465 Somaliland Shillings (SLSH). The 2027 budget exceeds that of 2026, which stood at 4,656,032,231,742 SLSH. According to the released data,"
+    },
+    {
+      "id": "n_8ca7852ba1",
+      "type": "news",
+      "title": "President Irro Sends Congratulations to the People of Somaliland on the First Anniversary of Recognition Day",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/president-irro-sends-congratulations-to-the-people-of-somaliland-on-the-first-anniversary-of-recognition-day/",
+      "date": "2026-12-26",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland"
+      ],
+      "excerpt": "The President of the Republic of Somaliland, Mr. Abdirahman Mohamed Abdullahi (Irro), has extended his heartfelt congratulations and commendations to all the people of Somaliland—both at home and abroad—on the occasion of the first anniversary of the Republic of Somaliland’s recognition, marked on D"
+    },
+    {
+      "id": "n_5a91b3f148",
+      "type": "news",
+      "title": "A delegation from the Somali Parliament and the Southwest administration Visits Hudur.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/a-delegation-from-the-somali-parliament-and-the-southwest-administration-visits-hudur/",
+      "date": "2026-12-26",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia",
+        "Military",
+        "Security",
+        "Maritime"
+      ],
+      "excerpt": "A high-level delegation—comprising members of the Federal Parliament of Somalia, ministers from the South West State administration, politicians, and military officers—has arrived in Hudur, the capital of the Bakool region, to express support for security operations against Al-Shabaab. The delegatio"
+    },
+    {
+      "id": "n_2228f9d7ed",
+      "type": "news",
+      "title": "Somaliland envoy to Israel speaks about the growing partnership with Israel",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/somaliland-envoy-to-israel-speaks-about-the-growing-partnership-with-israel/",
+      "date": "2026-12-26",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Israel"
+      ],
+      "excerpt": "Mohamed Haji, the Ambassador of the Republic of Somaliland to Israel, has spoken about the achievements resulting from the diplomatic relationship between the two nations, one year after Israel’s recognition of Somaliland. In a post shared on his Facebook page, the Ambassador stated that the relatio"
+    },
+    {
+      "id": "n_a3aa8fa808",
+      "type": "news",
+      "title": "What Went Wrong With Fano?",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/29/what-went-wrong-with-fano/",
+      "date": "2026-12-29",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Lacking a strategy or political program, the Amhara insurgency has drifted into an alliance with its old enemies that undercuts its own stated goals\nThe post What Went Wrong With Fano? appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_37463bce55",
+      "type": "news",
+      "title": "Ethiopia Needs More Than Geopolitical Leverage",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/14/ethiopia-needs-more-than-geopolitical-leverage/",
+      "date": "2026-12-14",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Maritime"
+      ],
+      "excerpt": "Gulf partnerships and maritime routes widen options while risking new dependencies\nThe post Ethiopia Needs More Than Geopolitical Leverage appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_9ac234f36f",
+      "type": "news",
+      "title": "Gold, infrastructure, military alliances: How UAE is expanding its African empire",
+      "source": "Africa Report",
+      "url": "https://www.theafricareport.com/440742/gold-infrastructure-military-alliances-how-uae-is-expanding-its-african-empire/",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Military"
+      ],
+      "excerpt": "Abu Dhabi is deploying every available lever to extend its influence across the continent. The offensive, driven by the highest echelons of power, is fuelling acute tensions from the Sahel to the Horn of Africa."
+    },
+    {
+      "id": "n_af0f0bdc4c",
+      "type": "news",
+      "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+      "date": "2026-12-29",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Military",
+        "Maritime"
+      ],
+      "excerpt": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia."
+    },
+    {
+      "id": "n_b5612aa2c4",
+      "type": "news",
+      "title": "Trump wants to ban US remittances to Somalia",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/news/trump-wants-ban-us-remittances-somalia",
+      "date": "2026-12-28",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Trump wants to ban US remittances to Somalia\n\n    \n    \n\n          \n      \n      \n        Submitted by \nMEE staff\n on \nMon, 12/28/2026 - 17:42\n\n        \n      \n    \n      \n    \n                It's the latest move in the president's intensifying crackdown on the diaspora community\n                  "
+    },
     {
       "id": "n_a06754c442",
       "type": "news",
@@ -3733,474 +4207,6 @@
         "Somalia"
       ],
       "excerpt": "Moscow circulated pictures of the US secretary of state and vice president with Russia's foreign minister and captioned them \"Isolation of Russia in process.\" Marco Rubio called the talks \"mostly casual and social.\""
-    },
-    {
-      "id": "n_77cee7c8e5",
-      "type": "news",
-      "title": "G20 Ends With Doral Declaration on Hormuz, Bab al-Mandab Shipping",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/world/g20-ends-with-doral-declaration-on-hormuz-bab-al-mandab-shipping",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Maritime"
-      ],
-      "excerpt": "G20 leaders closed their Miami summit with the Doral Declaration, saying free and safe navigation through the Strait of Hormuz, the Bab al-Mandab and the Black Sea is essential to durable growth."
-    },
-    {
-      "id": "n_292313623e",
-      "type": "news",
-      "title": "European Leaders Tell Putin at G20 to End the War in Ukraine",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/world/european-leaders-tell-putin-at-g20-to-end-the-war-in-ukraine",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Britain's Andy Burnham, European Commission President Ursula von der Leyen and Italy's Giorgia Meloni each urged Russian President Vladimir Putin to accept a ceasefire and end the war, after he addressed the G20 by video link."
-    },
-    {
-      "id": "n_5b24e6b12b",
-      "type": "news",
-      "title": "Somalia: Supreme Court Schedules New Hearing in Sheikh Sharif’s Constitutional Case",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/supreme-court-sets-new-sheikh-sharif-hearing",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Somalia's Supreme Court has set a hearing for Dec. 17 in Sheikh Sharif's constitutional case. His lawyer says the Nov. 5 ruling already settled the dispute."
-    },
-    {
-      "id": "n_aeade0d5e1",
-      "type": "news",
-      "title": "Al-Shabaab Seizes Third Town in Lower Shabelle in Less Than 18 Hours",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/security/al-shabaab-seizes-third-town-in-lower-shabelle-in-less-than-18-hours",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Mogadishu",
-        "Maritime"
-      ],
-      "excerpt": "Militants have reportedly moved into Daarusalaam, about 50 km from Mogadishu, after forces of the extra-constitutional government pulled out. It is the third locality reported lost in under 18 hours."
-    },
-    {
-      "id": "n_ae08a7ad19",
-      "type": "news",
-      "title": "Araghchi: Ghana Is Iran's Top Trade Partner",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/world/africa/araghchi-ghana-is-irans-top-trade-partner",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Iran's Foreign Minister Abbas Araghchi has called Ghana Iran's biggest trading partner in West Africa after meeting his Ghanaian counterpart in Accra."
-    },
-    {
-      "id": "n_f885f229d5",
-      "type": "news",
-      "title": "Iran Says It Still Sells Oil Despite Blockade",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/world/gulf-states/iran-says-it-still-sells-oil-despite-blockade",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Iran’s acting oil minister says the country is still selling crude despite a US naval blockade, contradicting US Treasury Secretary Scott Bessent, who said last week that Iran had “no oil on the water”."
-    },
-    {
-      "id": "n_d6a3890e59",
-      "type": "news",
-      "title": "Kaseya Fights to Keep Africa CDC Post",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/health/global-health/kaseya-fights-to-keep-africa-cdc-post",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Africa CDC's board has left a second term for its director general to African leaders, as staff critics allege intimidation and weak financial controls. Dr Jean Kaseya denies wrongdoing."
-    },
-    {
-      "id": "n_c2d5538d86",
-      "type": "news",
-      "title": "Somaliland Bars Somali Airlines From Airports",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somaliland/somaliland-bars-somali-airlines-from-airports",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "Self-declared Somaliland says Somali Airlines may not fly to or from any airport there, or operate in the airspace it claims. Its aviation ministry said no airline may operate without its prior authorisation."
-    },
-    {
-      "id": "n_fdcf017ead",
-      "type": "news",
-      "title": "Claim Aadan Madoobe Is in UK Base Denied",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/madoobe-spokesman-denies-uk-base-claim",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "The spokesman also described the fighting as a pre-planned attack, accusing foreign countries, some administrations and Somali politicians of involvement in a plan to weaken and destroy the South West administration."
-    },
-    {
-      "id": "n_b3a89f3fbb",
-      "type": "news",
-      "title": "Somalia: AUSSOM Warns of Possible Clashes in Baidoa",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/somalia-aussom-warns-of-possible-clashes-in-baidoa",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union",
-        "Military",
-        "Maritime"
-      ],
-      "excerpt": "According to the report, between 1,500 and 2,000 federal government troops are conducting military movements around Baidoa and preparing for a possible confrontation involving weapons and drones. The troops are also reportedly carrying out military reconnaissance operations."
-    },
-    {
-      "id": "n_67be040f8d",
-      "type": "news",
-      "title": "Fuel Crisis Drained Ethiopia's Flood Funds",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/environment/droughts-floods/fuel-crisis-drained-ethiopias-flood-funds",
-      "date": "2026-12-15",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Drought"
-      ],
-      "excerpt": "Ethiopia moved US$100 million out of flood and drought programmes to cope with its fuel emergency. The World Bank now plans grants to refill them as El Niño bites."
-    },
-    {
-      "id": "n_a129ce42aa",
-      "type": "news",
-      "title": "Africa CDC Chief's Fate Goes to Leaders",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/health/global-health/africa-cdc-chiefs-fate-goes-to-leaders",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "The agency's board could not agree on a second term for Director General Jean Kaseya, who calls the misconduct allegations against him a smear campaign, as the Ebola response strains its resources."
-    },
-    {
-      "id": "n_0d3e8246c4",
-      "type": "news",
-      "title": "Kenya Cuts Pump Prices as Oil Holds Low",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/business/markets/kenya-cuts-pump-prices-as-oil-holds-low",
-      "date": "2026-12-15",
-      "region": "Kenya",
-      "tags": [
-        "Kenya",
-        "Maritime"
-      ],
-      "excerpt": "Petrol and diesel fall by KSh3 a litre and kerosene by KSh24.63, but the regulator has also cut the support that held prices down, while crude stays near a four-month low."
-    },
-    {
-      "id": "n_cf87225738",
-      "type": "news",
-      "title": "Villa Somalia Grows More Isolated by the Day",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/villa-somalia-grows-more-isolated-by-the-day",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia"
-      ],
-      "excerpt": "As the extra-constitutional government trades accusations with the UAE and its neighbours and calls its opponents terrorists, soldiers and civilians in Baidoa pay the price, and regional officials warn that only Al-Shabaab stands to gain."
-    },
-    {
-      "id": "n_35e0b4aba7",
-      "type": "news",
-      "title": "Hormuz Tensions Flare as Iran Warns US",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/live/hormuz-tensions-flare-as-iran-warns-us",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Iran says more tankers have hit mines in Hormuz and has ordered its forces to strike US warships enforcing the blockade, while a Qatari LNG carrier was hit by an unidentified object. Here is what happened overnight and this morning, newest first."
-    },
-    {
-      "id": "n_ac625368e8",
-      "type": "news",
-      "title": "Baidoa Roundup: Probe Call, AU Directive",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/baidoa-roundup-probe-call-au-directive",
-      "date": "2026-12-15",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "African Union",
-        "Security"
-      ],
-      "excerpt": "56 South West lawmakers seek an independent probe of Ethiopian troops in Baidoa, as a leaked AUSSOM directive stresses security at the base."
-    },
-    {
-      "id": "n_9a99f59888",
-      "type": "news",
-      "title": "Somalia requests five-month IMF extension as $40 million budget support remains undisbursed",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-requests-five-month-imf-extension-40-million-budget-support/",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Mogadishu",
-        "Maritime"
-      ],
-      "excerpt": "MOGADISHU &#8211; (Somaliguardian) &#8211; Somalia has asked the International Monetary Fund to extend its Extended Credit Facility by five months, to 17 May 2027, after domestic revenue fell well short of targets and delayed the program’s final reviews. Roughly $40 million in remaining budget suppo"
-    },
-    {
-      "id": "n_66861e678f",
-      "type": "news",
-      "title": "AU warns Somali federal troops in Baidoa preparing for combat",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/au-warns-somali-forces-baidoa-preparing-combat-rivals-control-city/",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Ethiopia",
-        "Somalia",
-        "African Union",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Ethiopian peacekeepers with the African Union mission in Somalia have warned that federal government troops gathered at a camp beside their base in Baidoa are preparing to resume fighting, while opposition forces that seized control of the the city have closed in o"
-    },
-    {
-      "id": "n_e133598486",
-      "type": "news",
-      "title": "Somaliland bans Somali Airlines flights from its airspace and airports",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/somaliland-bans-somali-airlines-flights-from-its-airspace-and-airports/",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Maritime"
-      ],
-      "excerpt": "The Ministry of Civil Aviation and Airport Development of Somaliland has officially prohibited Somali Airlines from conducting flights to or from airports in Somaliland, as well as from utilizing Somaliland’s airspace. A press release issued by the office of the Minister of Civil Aviation and Airpor"
-    },
-    {
-      "id": "n_cbfeabb840",
-      "type": "news",
-      "title": "SOLJA warns against interference in the independent media conference expected to open today in Borama.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/solja-warns-against-interference-in-the-independent-media-conference-expected-to-open-today-in-borama/",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland"
-      ],
-      "excerpt": "The Somaliland Journalists Association (SOLJA) has warned the Somaliland Ministry of Information, Culture, and Awareness against interfering with the consultative meeting of the independent media, which is set to open today in the city of Borama. SOLJA Chairperson Ahmed Khalid Farah stated that the "
-    },
-    {
-      "id": "n_496e4e55c0",
-      "type": "news",
-      "title": "Military Commanders Are Taking Over Ethiopia’s Police",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/12/15/military-commanders-are-taking-over-ethiopias-police/",
-      "date": "2026-12-15",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Military"
-      ],
-      "excerpt": "Installing army generals at the head of civilian police forces threatens human rights, democracy, and institutional independence\nThe post Military Commanders Are Taking Over Ethiopia’s Police appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_6245ce0398",
-      "type": "news",
-      "title": "How is Sudan’s war testing regional alliances?",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
-      "date": "2026-12-16",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Military"
-      ],
-      "excerpt": "Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options."
-    },
-    {
-      "id": "n_30a9ba2ce4",
-      "type": "news",
-      "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
-      "date": "2026-12-15",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Security"
-      ],
-      "excerpt": "Sudan accuses Ethiopia of backing an RSF build-up along its border as Egypt warns that its own security is at stake."
-    },
-    {
-      "id": "n_2d8f44de47",
-      "type": "news",
-      "title": "Starlink Phone Service Reaches Seychelles",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/science-technology/technology/starlink-phone-service-reaches-seychelles",
-      "date": "2026-12-14",
-      "region": "Somalia",
-      "tags": [
-        "African Union"
-      ],
-      "excerpt": "Airtel Africa has launched its Starlink satellite-to-mobile service in Seychelles, letting compatible phones send texts and use WhatsApp and maps outside normal network coverage."
-    },
-    {
-      "id": "n_2e0291f9f0",
-      "type": "news",
-      "title": "MTN Launches First 5G in Ivory Coast",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/science-technology/technology/mtn-launches-first-5g-in-ivory-coast",
-      "date": "2026-12-14",
-      "region": "Somalia",
-      "tags": [
-        "African Union"
-      ],
-      "excerpt": "MTN has become the first operator in Côte d'Ivoire to offer commercial 5G, starting in 19 cities including Abidjan, Bouaké and Yamoussoukro."
-    },
-    {
-      "id": "n_994eadcb04",
-      "type": "news",
-      "title": "Villa Crush Coventry 6-0, Jackson Hat-Trick",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/sports/football/villa-crush-coventry-6-0-jackson-hat-trick",
-      "date": "2026-12-14",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Nicolas Jackson scored his first Aston Villa hat-trick and Alysson added two as Unai Emery's side equalled their biggest away win in the Premier League."
-    },
-    {
-      "id": "n_dbbddce056",
-      "type": "news",
-      "title": "Arsenal Beat Bournemouth 4-1, Lead by Six",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/sports/football/arsenal-beat-bournemouth-4-1-lead-by-six",
-      "date": "2026-12-14",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Martin Odegaard scored twice as Arsenal ended a run of draws at the Emirates and moved six points clear after Manchester City's 3-3 draw with Chelsea."
-    },
-    {
-      "id": "n_49075e8dfe",
-      "type": "news",
-      "title": "G20 Opens in Miami, South Africa Excluded",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/world/g20-opens-in-miami-south-africa-excluded",
-      "date": "2026-12-14",
-      "region": "Kenya",
-      "tags": [
-        "Kenya"
-      ],
-      "excerpt": "The G20 leaders' summit opened at Trump's Doral resort in Florida, with Putin joining by video and only Nigeria and Kenya invited from Africa."
-    },
-    {
-      "id": "n_04c01f6d2e",
-      "type": "news",
-      "title": "Somalia: Soldiers Captured in Baidoa Released After Elders’ Mediation",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/somalia-soldiers-captured-in-baidoa-released-after-elders-mediation",
-      "date": "2026-12-14",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Military"
-      ],
-      "excerpt": "The handover marks a new development in efforts to address the fate of military personnel captured during the escalating conflict between forces loyal to the ousted Southwest State President Abdiaziz Hassan Mohamed Laftagareen and troops aligned with the term-expired federal government."
-    },
-    {
-      "id": "n_a8c88df5f4",
-      "type": "news",
-      "title": "Who Owns Somali Airlines? Law Says 51%",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/business/who-owns-somali-airlines-law-says-51",
-      "date": "2026-12-14",
-      "region": "Somalia",
-      "tags": [
-        "African Union"
-      ],
-      "excerpt": "A 1979 law says the Somali state must hold at least 51% of Somali Airlines. Officials have not said who owns the relaunched carrier, and critics say Daallo is behind it."
-    },
-    {
-      "id": "n_ffa6844ee3",
-      "type": "news",
-      "title": "Troops at Baidoa Airport in Dire Condition",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/baidoa-troops-cut-off-camp-in-dire-state",
-      "date": "2026-12-14",
-      "region": "Somalia",
-      "tags": [
-        "Maritime"
-      ],
-      "excerpt": "Federal troops remain cut off at the UK camp in Baidoa and conditions are described as dire. New reports sent to Garowe Online, not yet verified, point to movements by senior figures and detainees."
-    },
-    {
-      "id": "n_bc661a8fb2",
-      "type": "news",
-      "title": "Somalia: FGS Troops Face Uncertainty at Baidoa Airport",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/somalia-fgs-troops-face-uncertainty-at-baidoa-airport",
-      "date": "2026-12-14",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Military",
-        "Maritime"
-      ],
-      "excerpt": "The meeting comes amid reported disagreements between military officers and soldiers over what should happen next. A senior officer reportedly told troops on Saturday that they would leave the camp, but Elay and other officials said Sunday that they would remain there until a solution was reached."
-    },
-    {
-      "id": "n_d31a758eb2",
-      "type": "news",
-      "title": "Ship Carrying Livestock From Somalia Catches Fire After Missile Attack Off Oman",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/ship-carrying-livestock-from-somalia-catches-fire-after-missile-attack-off-oman",
-      "date": "2026-12-14",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "Oman's Coast Guard launched a search and rescue operation, with help from local fishermen, to locate the missing sailors and assist the surviving crew members. Those rescued were taken to Khasab Port for assistance."
-    },
-    {
-      "id": "n_be2f6055cd",
-      "type": "news",
-      "title": "Darod Elders Rule on Deadly Sanaag Clan Clash",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/puntland/darod-elders-rule-on-deadly-sanaag-clan-clash",
-      "date": "2026-12-14",
-      "region": "Somalia",
-      "tags": [
-        "Clan Conflict"
-      ],
-      "excerpt": "The Darod Traditional Elders Council has issued its ruling to reconcile Reer Maxamuud Yuusuf and Reer Nuux Yuusuf, who fought each other in Sanaag region."
     }
   ],
   "articles": [
