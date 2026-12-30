@@ -1,6 +1,191 @@
 {
-  "last_updated": "2026-12-29T14:31:28.179386+00:00",
+  "last_updated": "2026-12-30T13:39:25.177249+00:00",
   "news": [
+    {
+      "id": "n_3ff10edc03",
+      "type": "news",
+      "title": "Puntland: Suspected Pirates Seize Fishing Dhow Off Durdura",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/puntland-suspected-pirates-seize-fishing-dhow-off-durdura",
+      "date": "2026-12-30",
+      "region": "Somalia",
+      "tags": [
+        "African Union",
+        "Puntland"
+      ],
+      "excerpt": "UKMTO warned vessels to use caution after the hijacking off the Bari region’s coast."
+    },
+    {
+      "id": "n_e0876299a9",
+      "type": "news",
+      "title": "Ethiopia Rejects Arab League Resolution on Sudan",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/world/africa/ethiopia-rejects-arab-league-resolution-on-sudan",
+      "date": "2026-12-30",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "The foreign ministry denied attacking Sudan and called for dialogue amid rising tensions between the two neighbors."
+    },
+    {
+      "id": "n_992125bce6",
+      "type": "news",
+      "title": "MSF Suspends Two South Sudan Clinics for Six Weeks After Armed Attacks",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/health/healthcare/msf-suspends-two-south-sudan-clinics-for-six-weeks-after-armed-attacks",
+      "date": "2026-12-30",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Médecins Sans Frontières has halted all work at clinics in Boma and Maruwa in Greater Pibor after armed men held staff at gunpoint, leaving local communities without essential medical care."
+    },
+    {
+      "id": "n_131449d8e0",
+      "type": "news",
+      "title": "Climate Change Intensified 19 of 24 Extreme Weather Events Studied in 2026",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/environment/climate-change/climate-change-intensified-19-of-24-extreme-weather-events-studied-in-2026",
+      "date": "2026-12-30",
+      "region": "Somalia",
+      "tags": [
+        "Drought",
+        "African Union"
+      ],
+      "excerpt": "World Weather Attribution says human-caused warming made most of the major heatwaves, floods, droughts and fires it analysed this year more likely or more severe, and warns that some hazards are already exceeding the limits of adaptation."
+    },
+    {
+      "id": "n_0f238fc267",
+      "type": "news",
+      "title": "U.S. Dollar Holds Near 22-Month High Ahead of Federal Reserve Minutes",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/markets/us-dollar-holds-near-22-month-high-ahead-of-federal-reserve-minutes",
+      "date": "2026-12-30",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "The U.S. dollar is heading for its biggest annual gain in more than a decade as expectations of further Federal Reserve interest rate increases weigh on the euro and leave the Japanese yen near a five-month low."
+    },
+    {
+      "id": "n_cc1f2f8038",
+      "type": "news",
+      "title": "Morning Brief: South West Offensive Before January Talks",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/morning-brief-south-west-offensive-before-january-talks",
+      "date": "2026-12-30",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "The extra-constitutional government is preparing an offensive in South West State before the January meeting with the opposition, mobilising troops at the Baledogle airbase for a planned attack on Buurhakaba."
+    },
+    {
+      "id": "n_1ddf6cc3c1",
+      "type": "news",
+      "title": "Somalia: One Government, Conflicting Voices on Kenya and Ethiopia",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-one-government-conflicting-voices-on-kenya-and-ethiopia",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Ethiopia",
+        "Kenya",
+        "Somalia",
+        "Security"
+      ],
+      "excerpt": "The Speaker says Kenya is behind the war in South West State. The security minister says Kenya and Ethiopia are not enemies. The split shows how often Villa Somalia’s foreign policy changes direction."
+    },
+    {
+      "id": "n_9ce94b137e",
+      "type": "news",
+      "title": "Ethiopian Embassy Accuses TPLF of Operating in Sudan and Planning Advance on Addis Ababa",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/world/africa/ethiopian-embassy-accuses-tplf-of-operating-in-sudan-and-planning-advance-on-addis-ababa",
+      "date": "2026-12-29",
+      "region": "Ethiopia",
+      "tags": [
+        "TPLF",
+        "Ethiopia"
+      ],
+      "excerpt": "The embassy released footage of armed fighters as tensions between Ethiopia and Sudan continue to rise."
+    },
+    {
+      "id": "n_7479d1b64d",
+      "type": "news",
+      "title": "Saudi Broadcaster’s Reporting Adds to Debate Over Gallabat Tensions",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/world/africa/saudi-broadcasters-reporting-adds-to-debate-over-gallabat-tensions",
+      "date": "2026-12-29",
+      "region": "Ethiopia",
+      "tags": [
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "French President Emmanuel Macron said he had spoken by phone with Abiy, and called on all external parties to stop supporting, financing and assisting either side in Sudan's war, whether directly or through proxies."
+    },
+    {
+      "id": "n_496e4e55c0",
+      "type": "news",
+      "title": "Military Commanders Are Taking Over Ethiopia’s Police",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/15/military-commanders-are-taking-over-ethiopias-police/",
+      "date": "2026-12-15",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Military"
+      ],
+      "excerpt": "Installing army generals at the head of civilian police forces threatens human rights, democracy, and institutional independence\nThe post Military Commanders Are Taking Over Ethiopia’s Police appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_3ac1f8d69a",
+      "type": "news",
+      "title": "Yemen's Houthis call for evacuation of all Saudi Red Sea ports",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-call-evacuation-all-saudi-red-sea-ports",
+      "date": "2026-12-29",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "Red Sea",
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "Yemen's Houthis call for evacuation of all Saudi Red Sea ports\n\n    \n    \n\n        \n    \n                Yemen's Houthis have called for the immediate evacuation of all Saudi Arabian ports on the Red Sea, according to a notice issued by the Houthi-run&nbsp;Humanitarian Operations Coordination Centre"
+    },
+    {
+      "id": "n_2d05fc179a",
+      "type": "news",
+      "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia",
+      "date": "2026-12-29",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis",
+        "African Union",
+        "Military"
+      ],
+      "excerpt": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia\n\n    \n    \n\n        \n    \n                Yemen's Houthis said on Tuesday they launched four attacks&nbsp;in western and southwestern Saudi Arabia in retaliation for strikes on Houthi oil facilities.\n\nMilitary spokesperson Yahya"
+    },
+    {
+      "id": "n_a913fc4ce3",
+      "type": "news",
+      "title": "Death toll from Saudi strike on Yemen's Red Sea port city rises to 37, says health ministry",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll",
+      "date": "2026-12-29",
+      "region": "Red Sea",
+      "tags": [
+        "Red Sea",
+        "Bab el-Mandeb",
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "Death toll from Saudi strike on Yemen's Red Sea port city rises to 37, says health ministry\n\n    \n    \n\n        \n    \n                The death toll from a Saudi air strike on the Red Sea port city of Mocha near the Bab el-Mandeb Strait has risen to 37, according to Yemen's health ministry.\n\nSpokesp"
+    },
     {
       "id": "n_2a08f22a08",
       "type": "news",
@@ -4024,189 +4209,6 @@
         "Somalia"
       ],
       "excerpt": "Members of both houses of Somalia's extra-constitutional parliament approved the disputed amendments to the electoral law on Wednesday, as more than 100 lawmakers stayed away from the session and declared it illegal."
-    },
-    {
-      "id": "n_76c8e5da98",
-      "type": "news",
-      "title": "Ethiopia Readies COP32 as Africa Gets a Third of Climate Cash",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/environment/climate-change/ethiopia-readies-cop32-as-africa-gets-a-third-of-climate-cash",
-      "date": "2026-12-16",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "A UN agency says climate finance reaching Africa covers only about 36% of what countries need, as Ethiopia sets out how it will run next year's summit in Addis Ababa after talks in Türkiye ended without a deal."
-    },
-    {
-      "id": "n_953b6e0950",
-      "type": "news",
-      "title": "Gold's Slide Puts Ethiopia's Export Boom to the Test",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/business/markets/golds-slide-puts-ethiopias-export-boom-to-the-test",
-      "date": "2026-12-16",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Maritime"
-      ],
-      "excerpt": "Bullion has lost about a third of its value since January, cutting what Ethiopia's central bank pays miners just as gold has become the country's biggest source of hard currency."
-    },
-    {
-      "id": "n_a1d3d2dce9",
-      "type": "news",
-      "title": "Somalia Roundup: Envoys Meet Opposition as Mogadishu Blames Foreign Actors for Baidoa",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/somalia-roundup-envoys-meet-opposition-as-mogadishu-blames-foreign-actors-for-baidoa",
-      "date": "2026-12-16",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia",
-        "African Union",
-        "Security",
-        "Mogadishu"
-      ],
-      "excerpt": "Western and Turkish diplomats reportedly offered security guarantees for planned talks in Mogadishu, the extra-constitutional government told envoys that Al-Shabaab and \"foreign actors\" are behind the Baidoa offensive, and Somali Airlines flew its first Umrah pilgrims to Saudi Arabia amid questions."
-    },
-    {
-      "id": "n_a1476d69a8",
-      "type": "news",
-      "title": "Uganda will withdraw all of its troops from Somalia by August, army chief says",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/uganda-withdraw-all-troops-somalia-august-army-chief/",
-      "date": "2026-12-16",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union",
-        "Military",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; On a mid-December afternoon, Uganda’s Chief of Defence Forces, General Muhoozi Kainerugaba, reduced two decades of military presence in Somalia to a single sentence. “In August of next year all Ugandan troops will be out of Somalia,” he wrote on X. The post restate"
-    },
-    {
-      "id": "n_98f72a01b6",
-      "type": "news",
-      "title": "When a Pastoralist Child Moves, Her Education Should Travel Too",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/12/16/when-a-pastoralist-child-moves-her-education-should-travel-too/",
-      "date": "2026-12-16",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Maritime"
-      ],
-      "excerpt": "Portable learning records, flexible calendars, and supported teachers could stop each seasonal move from becoming an educational restart\nThe post When a Pastoralist Child Moves, Her Education Should Travel Too appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_2f687caf40",
-      "type": "news",
-      "title": "Western Envoys, Regional Powers Sound Alarm over Ethiopia-Sudan Border Buildup",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54076/",
-      "date": "2026-12-16",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "Back-to-back diplomatic interventions from Western powers and Middle Eastern states have underscored growing international anxiety that Sudan’s civil war is threatening to spill across its eastern frontier into Ethiopia. On December 16, 2026, ambassadors and special envoys representing the Group of "
-    },
-    {
-      "id": "n_6d323d0161",
-      "type": "news",
-      "title": "Ethiopia Dismisses Reports of 2028 AFCON Bid Withdrawal, Awaits CAF Verdict",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54065/",
-      "date": "2026-12-16",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Maritime"
-      ],
-      "excerpt": "Ethiopia has firmly rejected reports claiming it plans to withdraw its bid to host the 2028 Africa Cup of Nations (AFCON), affirming that both the federal government and the Ethiopian Football Federation (EFF) remain fully committed to staging the continental showpiece. In a strongly worded statemen"
-    },
-    {
-      "id": "n_782bd19f81",
-      "type": "news",
-      "title": "Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54061/",
-      "date": "2026-12-15",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Maritime"
-      ],
-      "excerpt": "Ethiopia received USD12.7 billion in infrastructure financing from multilateral development banks between 2002 and 2024, placing it second in Africa behind Egypt, according to a report published in December 2026 by the Organization for Economic Co-operation and Development. The OECD Development Cent"
-    },
-    {
-      "id": "n_52cc3d9349",
-      "type": "news",
-      "title": "Nearly all Creditors agree to Restructure Ethiopia’s USD1 billion Eurobond",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54058/",
-      "date": "2026-12-15",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "African Union"
-      ],
-      "excerpt": "Foreign bondholders holding 98.46 percent of Ethiopia’s USD1 billion Eurobond have backed a debt restructuring deal, clearing a major hurdle in the country’s debt overhaul and triggering a mandatory swap that binds all remaining investors.   According to the announcement from Ethiopian Ministry of F"
-    },
-    {
-      "id": "n_72efa1695c",
-      "type": "news",
-      "title": "Frehiwot Tamiru, the operator-turned-minister charged with Digital Ethiopia 2030",
-      "source": "Africa Report",
-      "url": "https://www.theafricareport.com/439647/frehiwot-tamiru-the-operator-turned-minister-charged-with-digital-ethiopia-2030/",
-      "date": "2026-12-16",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "Ethiopia’s new minister of innovation and technology spent eight years turning the state telecom monopoly into a digital services group. Prime Minister Abiy Ahmed wants her to do the same for the whole economy."
-    },
-    {
-      "id": "n_712fa44cf3",
-      "type": "news",
-      "title": "Kenya: the 2027 elections and the ‘Ethnic capture’",
-      "source": "African Arguments",
-      "url": "https://africanarguments.org/2026/12/kenya-the-2027-elections-and-the-ethnic-capture/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-the-2027-elections-and-the-ethnic-capture",
-      "date": "2026-12-02",
-      "region": "Kenya",
-      "tags": [
-        "Kenya",
-        "African Union",
-        "Elections"
-      ],
-      "excerpt": "How will over 700,000 university students in Kenya vote in next year’s general election on August 10? Will they vote with their conscience, or will they go to the polls and cast their ballots based on ethnicity? These questions are emerging as tribal alliances intensify, raising doubts about whether"
-    },
-    {
-      "id": "n_f3b200be0a",
-      "type": "news",
-      "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
-      "date": "2026-12-16",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis"
-      ],
-      "excerpt": "Southwest Yemen’s new fortifications suggest a strategy to dominate a key sea route and threaten vessels deep at sea."
-    },
-    {
-      "id": "n_71a4fbaa65",
-      "type": "news",
-      "title": "Rubio and Vance Photographed Chatting With Russia's Lavrov at G20 Dinner",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/world/rubio-and-vance-photographed-chatting-with-russias-lavrov-at-g20-dinner",
-      "date": "2026-12-15",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Moscow circulated pictures of the US secretary of state and vice president with Russia's foreign minister and captioned them \"Isolation of Russia in process.\" Marco Rubio called the talks \"mostly casual and social.\""
     }
   ],
   "articles": [
