@@ -1,6 +1,347 @@
 {
-  "last_updated": "2026-12-30T13:39:25.177249+00:00",
+  "last_updated": "2026-12-31T13:52:54.440247+00:00",
   "news": [
+    {
+      "id": "n_a68e1a2963",
+      "type": "news",
+      "title": "Somalia: Turkey Installs Radar in Mogadishu as Naval, Air Role Deepens",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/security/somalia-turkey-installs-radar-in-mogadishu-as-naval-air-role-deepens",
+      "date": "2026-12-31",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Mogadishu"
+      ],
+      "excerpt": "Turkey has installed modern ASELSAN-made radar systems at several sites in Mogadishu to strengthen monitoring of Somalia's airspace, as its navy keeps escorting a Turkish drilling ship off the coast and Ankara denies withdrawing its F-16 fighter jets."
+    },
+    {
+      "id": "n_5053986160",
+      "type": "news",
+      "title": "Somalia: Somalis Fear Humanitarian Fallout From Trump's Remittance Ban",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-somalis-fear-humanitarian-fallout-from-trumps-remittance-ban",
+      "date": "2026-12-31",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Food Security"
+      ],
+      "excerpt": "Somali critics warned Thursday that blocking money sent by relatives abroad could deepen hunger and hardship in a country already facing conflict and the threat of famine."
+    },
+    {
+      "id": "n_678cca6a97",
+      "type": "news",
+      "title": "Somalia: Somaliland Administration Detains 114 Journalists in Hargeisa",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somaliland/somalia-somaliland-administration-detains-114-journalists-in-hargeisa",
+      "date": "2026-12-31",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Somalia",
+        "Elections"
+      ],
+      "excerpt": "The arrests in self-declared Somaliland stopped the Somaliland Journalists Association's planned leadership election and drew strong criticism from opposition parties."
+    },
+    {
+      "id": "n_e27a6907db",
+      "type": "news",
+      "title": "DR Congo Ebola Outbreak Passes 14,000 Cases and 7,000 Deaths",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/health/infectious-diseases/dr-congo-ebola-outbreak-passes-14000-cases-and-7000-deaths",
+      "date": "2026-12-31",
+      "region": "Somalia",
+      "tags": [
+        "African Union"
+      ],
+      "excerpt": "Congolese health authorities say the Bundibugyo Ebola outbreak has spread to eight provinces since April, with transmission still sustained in Ituri and North Kivu even as four provinces reach the 42-day mark needed to be declared free of the virus."
+    },
+    {
+      "id": "n_871837a66e",
+      "type": "news",
+      "title": "Kinshasa Flood Death Toll Rises to 123 as DR Congo Plans to Resettle Survivors",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/environment/droughts-floods/kinshasa-flood-death-toll-rises-to-123-as-dr-congo-plans-to-resettle-survivors",
+      "date": "2026-12-31",
+      "region": "Somalia",
+      "tags": [
+        "African Union"
+      ],
+      "excerpt": "Two storms that struck the Congolese capital days apart have now killed 123 people, with eight still missing, and authorities warn tens of thousands of households remain exposed as the rainy season continues."
+    },
+    {
+      "id": "n_f9bd06189b",
+      "type": "news",
+      "title": "Oil Slides Nearly 3% on Surprise U.S. Stock Build, Still Set for Best Year Since 2021",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/markets/oil-slides-nearly-3-on-surprise-us-stock-build-still-set-for-best-year-since-2021",
+      "date": "2026-12-31",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Brent crude fell to $87.03 a barrel and U.S. crude to $76.36 after official data showed an unexpected jump in American inventories, but both benchmarks remain on track for their strongest annual gains in five years after the war on Iran upended supply."
+    },
+    {
+      "id": "n_a3f15435b9",
+      "type": "news",
+      "title": "Morning Brief: Puntland Probes Fishing Vessels Off Raas Casayr",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/morning-brief-puntland-probes-fishing-vessels-off-raas-casayr",
+      "date": "2026-12-31",
+      "region": "Somalia",
+      "tags": [
+        "Puntland"
+      ],
+      "excerpt": "Puntland’s fisheries ministry is investigating three fishing vessels filmed off Raas Casayr after online accusations of illegal trawling. President Said Abdullahi Deni recently called illegal trawling a national disaster after seeing such vessels there."
+    },
+    {
+      "id": "n_d1e386e8c5",
+      "type": "news",
+      "title": "Somalia: Trump Signs Order Banning US Money Transfers to Somalia",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-trump-signs-order-banning-us-money-transfers-to-somalia",
+      "date": "2026-12-31",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union"
+      ],
+      "excerpt": "The executive order includes limited exemptions for U.S. government business and authorized humanitarian and commercial activities, but none for personal remittances to families."
+    },
+    {
+      "id": "n_2aae96f889",
+      "type": "news",
+      "title": "Somalia: Turkey Denies Withdrawing F-16 Fighter Jets",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/security/somalia-turkey-denies-withdrawing-f-16-fighter-jets",
+      "date": "2026-12-31",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Military",
+        "Mogadishu",
+        "Maritime"
+      ],
+      "excerpt": "The Turkish Presidency's Center for Combating Disinformation said reports that Turkey had withdrawn its F-16 fighter jets from Somalia are baseless, adding that military cooperation between Ankara and Mogadishu continues."
+    },
+    {
+      "id": "n_4e558c2855",
+      "type": "news",
+      "title": "How Somalia’s Storytellers Are Turning Culture into Careers",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/how-somalias-storytellers-are-turning-culture-into-careers",
+      "date": "2026-12-30",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Filmmakers faced the same problem from the other end. Even after the final edit, a producer had to work out how to reach viewers in Somalia and make the film available to Somali communities abroad."
+    },
+    {
+      "id": "n_98dba85912",
+      "type": "news",
+      "title": "Somalia: Waddani Opens Congress in Hargeisa Amid Opposition Anger",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somaliland/somalia-waddani-opens-congress-in-hargeisa-as-opposition-accuses-somaliland-administration-of-blocking-journalists",
+      "date": "2026-12-30",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Somalia",
+        "Elections"
+      ],
+      "excerpt": "The ruling Waddani Party opened its third general congress in Hargeisa on Dec. 30 with more than 3,000 delegates, a day before Abdirahman Irro, leader of self-declared Somaliland, is expected to secure its nomination for the 2029 election. The same week, opposition parties KAAH and KULMIYE accused t"
+    },
+    {
+      "id": "n_70ac76cdcf",
+      "type": "news",
+      "title": "Trump signs executive order banning U.S. money transfers to Somalia, threatening critical Somali remittance lifeline",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/trump-executive-order-bans-us-money-transfers-somalia-somali-remittance-lifeline/",
+      "date": "2026-12-31",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Security",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; President Donald J. Trump signed an executive order on Wednesday that prohibits virtually all money transfers to Somalia from or through the United States, or by any U.S. person anywhere in the world. The White House framed the measure as a national-security action"
+    },
+    {
+      "id": "n_4dda2e237e",
+      "type": "news",
+      "title": "Somalia masses 3,000 troops for offensive to retake Baidoa ahead of January talks",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-baidoa-offensive-3000-troops-january-talks/",
+      "date": "2026-12-30",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union",
+        "Military",
+        "Elections",
+        "Mogadishu"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia’s federal government is preparing to launch a high-stakes military offensive to recapture the strategic city of Baidoa, racing to alter the facts on the ground before internationally mediated election talks begin on 10 January. For nearly a month, Mogadishu"
+    },
+    {
+      "id": "n_3b0de6f1cf",
+      "type": "news",
+      "title": "Trump’s U.S. remittance ban plan risks major blow to Somalia’s $3.13 billion diaspora financial lifeline",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/trump-us-remittance-ban-somalia-3-13-billion-diaspora-lifeline/",
+      "date": "2026-12-30",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Mogadishu",
+        "Maritime"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; A proposal by President Donald Trump to ban remittances from the United States to Somalia has placed one of the country’s most important economic pillars under immediate threat, raising the prospect of deeper hardship for millions of Somali households already conte"
+    },
+    {
+      "id": "n_d43ca11c7b",
+      "type": "news",
+      "title": "Somaliland police deny the arrest of journalists, stating that the SOLJA meeting was halted.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/somaliland-police-deny-the-arrest-of-journalists-stating-that-the-solja-meeting-was-halted/",
+      "date": "2026-12-31",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Maritime"
+      ],
+      "excerpt": "The Somaliland Police Command has denied reports that journalists were arrested in Hargeisa, following the police&#8217;s intervention this morning to halt the ninth general conference of the Somaliland Journalists Association (SOLJA), during which new leadership for the organization was to be elect"
+    },
+    {
+      "id": "n_5db1e5aea1",
+      "type": "news",
+      "title": "Somaliland government detains over 100 journalists following the suspension of the SOLJA conference",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/somaliland-government-detains-over-100-journalists-following-the-suspension-of-the-solja-conference/",
+      "date": "2026-12-31",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Maritime"
+      ],
+      "excerpt": "The Somaliland Journalists Association (SOLJA) has reported that more than 100 journalists were arrested in Hargeisa after armed forces forcibly entered the venue of the association’s ninth general conference, halting the proceedings intended to elect new leadership for the organization. In a press "
+    },
+    {
+      "id": "n_978c2dbe5a",
+      "type": "news",
+      "title": "NISA Director commends the achievements of the Somali National Army.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/nisa-director-commends-the-achievements-of-the-somali-national-army/",
+      "date": "2026-12-30",
+      "region": "Somalia",
+      "tags": [
+        "Security"
+      ],
+      "excerpt": "The Commander of the Somali National Army, Brigadier General Ibrahim Mohamed Mohamud, and the Director of the National Intelligence and Security Agency (NISA), Mahad Mohamed Salad, inspected units of the 20th Battalion of the Gorgor Commandos on the outskirts of Marka district, in the Lower Shabelle"
+    },
+    {
+      "id": "n_55c812b8e9",
+      "type": "news",
+      "title": "Group suspected of being pirates hijacks a fishing boat off the coast of Puntland",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/group-suspected-of-being-pirates-hijacks-a-fishing-boat-off-the-coast-of-puntland/",
+      "date": "2026-12-30",
+      "region": "Somalia",
+      "tags": [
+        "Maritime",
+        "Puntland"
+      ],
+      "excerpt": "An armed group of eight men, suspected to be pirates, has seized a fishing vessel off the coast of the Durdura area in the Bari region of Puntland. The United Kingdom Maritime Trade Operations (UKMTO) reported that the incident occurred on December 29, 2026, at approximately 2:00 PM; the organizatio"
+    },
+    {
+      "id": "n_e3a94438d6",
+      "type": "news",
+      "title": "Speaker of the Somaliland House of Elders Bans Members from Participating in Political Party Meetings",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/speaker-of-the-somaliland-house-of-elders-bans-members-from-participating-in-political-party-meetings/",
+      "date": "2026-12-30",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland"
+      ],
+      "excerpt": "The Chairman of the Somaliland House of Elders (Golaha Guurtida), Muse H. Abdi Duale, has instructed the members of the House not to participate in meetings organized by Somaliland’s three political parties. He explained that the House serves as a peace-oriented body that remains neutral regarding p"
+    },
+    {
+      "id": "n_daaaceddcd",
+      "type": "news",
+      "title": "Somaliland launches a direct shipping route connecting Berbera and the UAE",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/somaliland-launches-a-direct-shipping-route-connecting-berbera-and-the-uae/",
+      "date": "2026-12-30",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Berbera",
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "Somaliland has launched a direct shipping service connecting the Port of Berbera with the Port of Khor Fakkan in the United Arab Emirates, a move expected to facilitate the movement of goods and trade between the two sides. The service will be operated by GT Lines—a subsidiary of the UAE-based compa"
+    },
+    {
+      "id": "n_98f72a01b6",
+      "type": "news",
+      "title": "When a Pastoralist Child Moves, Her Education Should Travel Too",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/16/when-a-pastoralist-child-moves-her-education-should-travel-too/",
+      "date": "2026-12-16",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Maritime"
+      ],
+      "excerpt": "Portable learning records, flexible calendars, and supported teachers could stop each seasonal move from becoming an educational restart\nThe post When a Pastoralist Child Moves, Her Education Should Travel Too appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_d42c7b9e3c",
+      "type": "news",
+      "title": "Ethiopia: Brook Taye, the dealmaker running the state’s 9trn birr portfolio",
+      "source": "Africa Report",
+      "url": "https://www.theafricareport.com/440766/ethiopia-brook-taye-the-dealmaker-running-the-states-9trn-birr-portfolio/",
+      "date": "2026-12-30",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Maritime"
+      ],
+      "excerpt": "As head of Ethiopian Investment Holdings, Brook Taye controls more than 40 state companies, from Ethiopian Airlines to Ethio Telecom. The lawyer and economist who built Ethiopia’s capital market is now trying to turn the state into an investor that closes deals."
+    },
+    {
+      "id": "n_b1d7f0e127",
+      "type": "news",
+      "title": "Calls grow for Abiy to stop Rapid Support Forces militia from attacking Sudan",
+      "source": "Africa Report",
+      "url": "https://www.theafricareport.com/440791/calls-grow-for-abiy-to-stop-rapid-support-forces-militia-from-attacking-sudan/",
+      "date": "2026-12-29",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "African Union",
+        "Militia",
+        "Maritime"
+      ],
+      "excerpt": "Pressure is mounting on Prime Minister Abiy Ahmed to prevent the Rapid Support Forces (RSF) militia from using its bases in western Ethiopia to launch cross-border attacks into Sudan’s Gedaref province."
+    },
+    {
+      "id": "n_fd8021905d",
+      "type": "news",
+      "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+      "date": "2026-12-31",
+      "region": "Red Sea",
+      "tags": [
+        "Houthis"
+      ],
+      "excerpt": "Political bloc says Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47."
+    },
     {
       "id": "n_3ff10edc03",
       "type": "news",
@@ -3872,343 +4213,6 @@
         "Military"
       ],
       "excerpt": "US Special Forces conducted a military operation lasting nearly 10 hours in the Bajuuka area of ​​the Al-Miskaad Mountains—a location believed to be a hideout for top-ranking members of the Islamic State (Daesh) faction operating in the Bari region. The operation, which involved the direct participa"
-    },
-    {
-      "id": "n_8647e3c424",
-      "type": "news",
-      "title": "Blaming the Silenced: Conformity and Innovation in Ethiopia’s Intellectual Life",
-      "source": "Ethiopia Insight",
-      "url": "https://www.ethiopia-insight.com/2026/12/17/blaming-the-silenced-conformity-and-innovation-in-ethiopias-intellectual-life/",
-      "date": "2026-12-17",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "Individual courage and protection for dissent both matter, but an enduring intellectual culture depends on a society that teaches people to question\nThe post Blaming the Silenced: Conformity and Innovation in Ethiopia’s Intellectual Life appeared first on Ethiopia Insight."
-    },
-    {
-      "id": "n_ff66e96e06",
-      "type": "news",
-      "title": "Expanding Ethiopia’s Digital Payment Horizons Through Global Partnerships",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54089/",
-      "date": "2026-12-18",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "As digital technology reshapes the global financial landscape, seamless and interoperable payment systems are becoming essential to international commerce, travel and economic participation. Through an innovative partnership with Mastercard and Dashen Bank, Ethio telecom is helping connect local dig"
-    },
-    {
-      "id": "n_bbb8259fe5",
-      "type": "news",
-      "title": "“Across Tigray, I Have Heard an Intense Desire for a Return to Normalcy”: US Ambassador",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54086/",
-      "date": "2026-12-17",
-      "region": "Ethiopia",
-      "tags": [
-        "Tigray",
-        "Ethiopia",
-        "African Union",
-        "Displacement"
-      ],
-      "excerpt": "United States Ambassador to Ethiopia Ervin J. Massinga concluded a three-day visit to the Tigray Region on December 17, urging local authorities to establish secure conditions for the voluntary return of Internally Displaced Persons (IDPs) while calling for inclusive political dialogue and preparati"
-    },
-    {
-      "id": "n_ab6b2787d1",
-      "type": "news",
-      "title": "Moody’s Lifts Ethiopia’s Credit Rating as USD880m Bond Swap Nears Settlement",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54081/",
-      "date": "2026-12-17",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "African Union"
-      ],
-      "excerpt": "Nearly three years after defaulting on its sole international Eurobond, Ethiopia is turning a critical corner in its external debt overhaul—gaining a two-notch sovereign credit upgrade from Moody’s Ratings that eases borrowing ceilings for local businesses while placing fresh scrutiny on the Treasur"
-    },
-    {
-      "id": "n_b0a865d142",
-      "type": "news",
-      "title": "Rights Group Urges Saudi Arabia, Yemen, Djibouti to Halt Forcible Returns of Ethiopian Migrants",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54079/",
-      "date": "2026-12-17",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Djibouti",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "Human Rights Watch (HRW) has called on authorities in Saudi Arabia, Yemen, and Djibouti to halt the forcible return of Ethiopian migrants and asylum seekers across their borders, following the release of a new report documenting killings, torture, trafficking, and arbitrary detention along the migra"
-    },
-    {
-      "id": "n_3ae6257042",
-      "type": "news",
-      "title": "Somalia Connects Its Payment Systems and Joins Africa’s Continental Payment Network",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/business/somalia-connects-its-payment-systems-and-joins-africas-continental-payment-network",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Between January and November 2026, the National Payment System processed transactions worth US$2.79 billion, while the Somalia Instant Payment System processed US$276.42 million."
-    },
-    {
-      "id": "n_63087dce40",
-      "type": "news",
-      "title": "Somalia: Supreme Court hears Sheikh Sharif case in his absence",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-supreme-court-hears-sheikh-sharif-case-in-his-absence",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Somalia's Supreme Court heard former President Sheikh Sharif Sheikh Ahmed's constitutional case on Thursday without his side present, and said it would announce its decision later."
-    },
-    {
-      "id": "n_1ed6e88335",
-      "type": "news",
-      "title": "Seven missing after Saudi-linked tanker sinks off Djibouti",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/world/africa/seven-missing-after-saudi-linked-tanker-sinks-off-djibouti",
-      "date": "2026-12-17",
-      "region": "Djibouti",
-      "tags": [
-        "Djibouti",
-        "African Union"
-      ],
-      "excerpt": "A Saudi-linked oil tanker sank after being struck by an unidentified projectile in the Gulf of Aden off Djibouti, leaving seven people missing, Djibouti's presidency said."
-    },
-    {
-      "id": "n_e5fec019c4",
-      "type": "news",
-      "title": "HRW: Ethiopian migrants abused on route to Saudi Arabia",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/world/africa/hrw-ethiopian-migrants-abused-on-route-to-saudi-arabia",
-      "date": "2026-12-17",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Djibouti",
-        "African Union"
-      ],
-      "excerpt": "Ethiopian migrants heading for Saudi Arabia through Djibouti and Yemen face killings, torture, trafficking and unlawful expulsions at every border, Human Rights Watch says."
-    },
-    {
-      "id": "n_67b42cddf2",
-      "type": "news",
-      "title": "Somalia: Irro receives UAE envoy, heads to UAE",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/somalia-irro-receives-uae-envoy-heads-to-uae",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Somalia"
-      ],
-      "excerpt": "Abdirahman Irro, leader of self-declared Somaliland, received the UAE's new representative in Hargeisa on Thursday and left hours later for a working visit to the UAE."
-    },
-    {
-      "id": "n_b8c7512b96",
-      "type": "news",
-      "title": "Trump vetoes Epstein bill before deadline",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/world/trump-vetoes-epstein-bill-before-deadline",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "President Donald Trump vetoed a bipartisan bill that would have allowed lawsuits to force the release of more Justice Department records on Jeffrey Epstein, about 20 minutes before it was due to become law."
-    },
-    {
-      "id": "n_59723fbc8c",
-      "type": "news",
-      "title": "Somali troops in Barawe seek more weapons",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/security/somali-troops-in-barawe-seek-more-weapons",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Several Somali National Army units deployed in the coastal town of Barawe have asked the army's ground forces command for more weapons and ammunition, with most of the requests focused on ammunition, according to documents obtained by Garowe Online."
-    },
-    {
-      "id": "n_367599141b",
-      "type": "news",
-      "title": "Somali MP: Hassan Sheikh derails election talks",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/somali-mp-hassan-sheikh-derails-election-talks",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Elections"
-      ],
-      "excerpt": "MP Abdullatif Sanyare has accused Hassan Sheikh Mohamud of using the election law amendments approved by the extra-constitutional parliament to undermine political dialogue on the electoral dispute."
-    },
-    {
-      "id": "n_0a9109646d",
-      "type": "news",
-      "title": "Foreign Forces Target ISIS Leaders in Puntland Mountains",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/puntland/foreign-forces-target-isis-leaders-puntland-mountains-somalia",
-      "date": "2026-12-16",
-      "region": "Somalia",
-      "tags": [
-        "Military",
-        "Security",
-        "Puntland"
-      ],
-      "excerpt": "A planned military operation lasting more than four hours targeted senior ISIS leaders in the Cal Miskaad mountains of Puntland, regional security sources told Garowe Online."
-    },
-    {
-      "id": "n_c80e9b80ae",
-      "type": "news",
-      "title": "Satellite Images Show Houthis Digging Trenches Around Bab al-Mandab",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/world/satellite-images-show-houthis-digging-trenches-around-bab-al-mandab",
-      "date": "2026-12-16",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis"
-      ],
-      "excerpt": "New trenches and earthworks seen in satellite images suggest the Houthis are digging in to hold Yemen's southwestern coast and tighten their grip on the Bab al-Mandab strait, analysts say."
-    },
-    {
-      "id": "n_43d810c9e6",
-      "type": "news",
-      "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
-      "date": "2026-12-17",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "Civilians have been the most impacted from the escalating violence near Taiz, especially young children."
-    },
-    {
-      "id": "n_19c6ddce33",
-      "type": "news",
-      "title": "Mawza district gas station targeted in Taiz",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/mawza-district-gas-station-targeted-taiz",
-      "date": "2026-12-16",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "Mawza district gas station targeted in Taiz\n\n    \n    \n\n        \n    \n                Houthi-affiliated media reported an attack on a gas station at the Mocha junction in Mawza District, located in Taiz, on Wednesday.\n\nYemen’s Saudi-backed government forces said earlier they fired artillery and miss"
-    },
-    {
-      "id": "n_9d9c422793",
-      "type": "news",
-      "title": "US embassy in Riyadh urges ‘heightened vigilance’ for Americans in Middle East",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-embassy-riyadh-urges-heightened-vigilance-americans-middle-east",
-      "date": "2026-12-16",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union"
-      ],
-      "excerpt": "US embassy in Riyadh urges ‘heightened vigilance’ for Americans in Middle East\n\n    \n    \n\n        \n    \n                The US mission in Saudi Arabia urged US citizens in the Middle East to “exercise heightened vigilance due to the increased threat of armed attacks” from the&nbsp;Houthis on Americ"
-    },
-    {
-      "id": "n_31a0eb4e5e",
-      "type": "news",
-      "title": "One person killed in Houthi shelling of Taiz as 80 percent suffer from food insecurity",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/one-person-killed-houthi-shelling-taiz-80-percent-suffer-food-insecurity",
-      "date": "2026-12-16",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Security"
-      ],
-      "excerpt": "One person killed in Houthi shelling of Taiz as 80 percent suffer from food insecurity\n\n    \n    \n\n        \n    \n                One civilian was killed and three others were injured, including a child, in Houthi shelling of Yemen's Taiz, according to local authorities.\n\nThe Taiz Siege Affairs Offic"
-    },
-    {
-      "id": "n_f5838c8c9a",
-      "type": "news",
-      "title": "Somalia: South West Ministry Accuses Al-Shabaab of Looting World Vision Clinic in Baidoa",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-south-west-ministry-accuses-al-shabaab-of-looting-world-vision-clinic-in-baidoa",
-      "date": "2026-12-16",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia",
-        "Displacement"
-      ],
-      "excerpt": "A South West State ministry says Al-Shabaab fighters looted a World Vision health facility in Baidoa, as UN agencies warn the fighting has displaced tens of thousands and cut people off from care."
-    },
-    {
-      "id": "n_3260cdf50c",
-      "type": "news",
-      "title": "Laftagareen Demands Baidoa Palace Handover",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/laftagareen-demands-baidoa-palace-handover",
-      "date": "2026-12-16",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "The ousted administration of South West State led by Abdiaziz Laftagareen has called for the handover of the regional presidential palace in Baidoa, as tensions continue over control of the state headquarters following recent fighting."
-    },
-    {
-      "id": "n_b1c9e804d3",
-      "type": "news",
-      "title": "Somalia: Extra-Constitutional Government Faces Pressure to Resolve South West Crisis",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/somalia-extra-constitutional-government-faces-pressure-to-resolve-south-west-crisis",
-      "date": "2026-12-16",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia",
-        "Maritime"
-      ],
-      "excerpt": "Somalia's extra-constitutional government told international representatives, including the C6+ group, that Al-Shabaab was behind the recent crisis in South West State, but the representatives pressed for a political settlement and its position failed to win their support, sources said."
-    },
-    {
-      "id": "n_677285a6f3",
-      "type": "news",
-      "title": "Baidoa Authorities Say 71 Bodies Counted in Somalia City After Fighting",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/baidoa-authorities-say-71-bodies-counted-in-somalia-city-after-fighting",
-      "date": "2026-12-16",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "African Union",
-        "Military"
-      ],
-      "excerpt": "Baidoa city authorities under the Laftagareen administration said they had counted 71 bodies inside the city after the recent fighting, including 31 recovered from the 60th Division military headquarters."
-    },
-    {
-      "id": "n_3aa3ac7512",
-      "type": "news",
-      "title": "Somalia: Disputed Electoral Law Approved Amid Boycott",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-disputed-electoral-law-amendments-approved-as-more-than-100-lawmakers-boycott-session",
-      "date": "2026-12-16",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Members of both houses of Somalia's extra-constitutional parliament approved the disputed amendments to the electoral law on Wednesday, as more than 100 lawmakers stayed away from the session and declared it illegal."
     }
   ],
   "articles": [
