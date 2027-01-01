@@ -1,6 +1,359 @@
 {
-  "last_updated": "2026-12-31T13:52:54.440247+00:00",
+  "last_updated": "2027-01-01T14:29:12.385894+00:00",
   "news": [
+    {
+      "id": "n_bea4da883d",
+      "type": "news",
+      "title": "Copper Starts 2027 With U.S. Tariff as New York Prices Settle 10% Higher After Sharp Rally",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/markets/copper-starts-2027-with-us-tariff-as-new-york-prices-settle-10-higher-after-sharp-rally",
+      "date": "2027-01-01",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "New York copper futures closed at $6.04 a pound on the last trading day of 2026 after a 15 percent U.S. tariff on refined copper was announced, while London prices jumped and then gave back part of their gains."
+    },
+    {
+      "id": "n_dd12c48745",
+      "type": "news",
+      "title": "Exceptional El Niño Set to Peak in January as East Africa Faces Heightened Flood Risk",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/environment/exceptional-el-nino-set-to-peak-in-january-as-east-africa-faces-heightened-flood-risk",
+      "date": "2027-01-01",
+      "region": "Somalia",
+      "tags": [
+        "Drought"
+      ],
+      "excerpt": "The World Meteorological Organization expects the very strong El Niño to reach maximum intensity this month before gradually weakening, while warning that its effects on rainfall, drought and flooding will last well beyond the peak."
+    },
+    {
+      "id": "n_95ab64aa99",
+      "type": "news",
+      "title": "Cholera Outbreak in Mozambique's Nampula Province Reaches 766 Cases and Nine Deaths",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/health/cholera-outbreak-in-mozambiques-nampula-province-reaches-766-cases-and-nine-deaths",
+      "date": "2027-01-01",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Seven of the nine deaths occurred outside health facilities, and health teams recorded 44 new cases in a single day as the outbreak spread across Monapo, Nampula city and Mossuril."
+    },
+    {
+      "id": "n_bc5feb8b64",
+      "type": "news",
+      "title": "Trump's Tariff War Reignites as U.S. Hits Copper, Bars Chinese Cars and Raises Duties on Canadian Autos",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/economy/trumps-tariff-war-reignites-as-us-hits-copper-bars-chinese-cars-and-raises-duties-on-canadian-autos",
+      "date": "2027-01-01",
+      "region": "Somalia",
+      "tags": [
+        "African Union"
+      ],
+      "excerpt": "A 15 percent tariff on refined copper took effect on New Year's Day, a new law shut Chinese cars out of the U.S. market and Washington raised auto duties on Canada, prompting Beijing to vow countermeasures and Ottawa to weigh a response."
+    },
+    {
+      "id": "n_f9f527f91a",
+      "type": "news",
+      "title": "In pictures: How the world welcomed 2027",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/in-pictures-how-the-world-welcomed-2027",
+      "date": "2027-01-01",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "From Sydney Harbour to Dubai's Burj Khalifa and Hong Kong's Victoria Harbour, cities around the world welcomed 2027 with fireworks, music and crowds."
+    },
+    {
+      "id": "n_8a2e19f9f4",
+      "type": "news",
+      "title": "United States Leaves UNESCO for Third Time, Owing Agency $757 Million",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/united-states-leaves-unesco-for-third-time-owing-agency-757-million",
+      "date": "2027-01-01",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Washington's withdrawal from the UN education, science and culture agency took effect at the end of 2026, but UNESCO says it will keep working with American universities and leaves the door open to a return."
+    },
+    {
+      "id": "n_383cb156f9",
+      "type": "news",
+      "title": "South Africa and Rwanda Lose Duty-Free U.S. Trade Access at Start of 2027",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/economy/south-africa-and-rwanda-lose-duty-free-us-trade-access-at-start-of-2027",
+      "date": "2027-01-01",
+      "region": "Somalia",
+      "tags": [
+        "Maritime"
+      ],
+      "excerpt": "The two countries were removed from the African Growth and Opportunity Act on January 1 under a proclamation signed two days earlier, while other eligible African nations retain preferential access through 2028."
+    },
+    {
+      "id": "n_8de6f5064e",
+      "type": "news",
+      "title": "Lower Shabelle: Disputed land and an administration that never took hold",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/lower-shabelle-disputed-land-and-an-administration-that-never-took-hold",
+      "date": "2027-01-01",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Governors, armies and administrations have come and gone. The question beneath them, who owns the land, has never been answered."
+    },
+    {
+      "id": "n_e5f501d931",
+      "type": "news",
+      "title": "Morning Brief: Garad Jama Rejects Decisions From Garowe and Hargeisa",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/morning-brief-garad-jama-rejects-decisions-from-garowe-and-hargeisa",
+      "date": "2027-01-01",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "Garad Jama, one of the most prominent traditional leaders in Sool and Ayn, has rejected decisions imposed on his community by politicians linked to Garowe and Hargeisa. Speaking on Thursday at a prayer gathering in Dharkayn-geenyo, he also criticized Extra-constitutional President Hassan Sheikh Moha"
+    },
+    {
+      "id": "n_924377569b",
+      "type": "news",
+      "title": "Somalia: Extra-Constitutional Government Condemns Trump's Remittance Ban",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-extra-constitutional-government-condemns-trumps-remittance-ban",
+      "date": "2026-12-31",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "The Ministry of Foreign Affairs warned that the ban could cut families off from money sent by relatives in the United States and asked Washington to reconsider."
+    },
+    {
+      "id": "n_1733bcc7b1",
+      "type": "news",
+      "title": "Somalia: Garad Jama Rejects Decisions From Garowe and Hargeisa, Criticizes Hassan Sheikh on Somaliland",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-garad-jama-rejects-decisions-from-garowe-and-hargeisa-criticizes-hassan-sheikh-on-somaliland",
+      "date": "2026-12-31",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Somalia"
+      ],
+      "excerpt": "Garad Jama, one of the most prominent traditional leaders in the Sool and Ayn regions, has rejected decisions imposed on his community by politicians linked to Garowe and Hargeisa, and criticized Extra-constitutional President Hassan Sheikh Mohamud for repeatedly including the northeast in self-decl"
+    },
+    {
+      "id": "n_33143846fd",
+      "type": "news",
+      "title": "Ethiopia Says Sudanese Shelling Killed Scores of Civilians in Metema",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/world/africa/ethiopia-says-sudanese-shelling-killed-scores-of-civilians-in-metema",
+      "date": "2026-12-31",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Ethiopia’s foreign ministry blamed Sudan’s army for the Sunday attack. Sudan called the allegations baseless."
+    },
+    {
+      "id": "n_8e42b84f0f",
+      "type": "news",
+      "title": "Somalia: Galmudug Leader Inspects Troops Training in Xananbuure",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/galmudug/somalia-galmudug-leader-inspects-troops-training-in-xananbuure",
+      "date": "2026-12-31",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Galmudug"
+      ],
+      "excerpt": "Galmudug leader Liibaan Ahmed Hassan inspected Darawish forces training in Xananbuure and urged the soldiers to maintain discipline and protect civilians."
+    },
+    {
+      "id": "n_02430756f4",
+      "type": "news",
+      "title": "Fireworks Light Auckland and Sydney to Welcome 2027",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/fireworks-light-auckland-and-sydney-to-welcome-2027",
+      "date": "2026-12-31",
+      "region": "Somalia",
+      "tags": [
+        "African Union"
+      ],
+      "excerpt": "Auckland and Sydney welcomed 2027 with fireworks on Thursday after Kiribati became one of the first places to enter the new year, with celebrations set to move west through Asia, the Middle East, Africa, Europe and the Americas."
+    },
+    {
+      "id": "n_a5698fd714",
+      "type": "news",
+      "title": "Somalia’s president rounds on critics and militants in fiery rebuke",
+      "source": "Somali Guardian",
+      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-president-hassan-sheikh-al-shabaab-laftagareen-rebuk/",
+      "date": "2026-12-31",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Somalia",
+        "African Union",
+        "Mogadishu",
+        "Maritime"
+      ],
+      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia’s President Hassan Sheikh Mohamud has launched a blistering tirade against both Al-Shabaab and his domestic political rivals, dismissing reports of an imminent militant takeover of the capital as &#8220;fabricated propaganda&#8221; in a sharp departure from"
+    },
+    {
+      "id": "n_92cc7c33e2",
+      "type": "news",
+      "title": "Moyale Clashes Expose the Unresolved Politics of Garre Identity",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2027/01/01/moyale-clashes-expose-the-unresolved-politics-of-garre-identity/",
+      "date": "2027-01-01",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Language, history and constitutional law complicate the community’s Somali affiliation\nThe post Moyale Clashes Expose the Unresolved Politics of Garre Identity appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_198aa3afaf",
+      "type": "news",
+      "title": "Ethiopia Risks Dragging Sudan’s War onto Its Own Soil",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/31/ethiopia-risks-dragging-sudans-war-onto-its-own-soil/",
+      "date": "2026-12-31",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Allegations that Addis Ababa is backing the RSF need credible answers, as cross-border fighting threatens to turn Sudan’s war into another crisis for Ethiopia and the Horn\nThe post Ethiopia Risks Dragging Sudan’s War onto Its Own Soil appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_8647e3c424",
+      "type": "news",
+      "title": "Blaming the Silenced: Conformity and Innovation in Ethiopia’s Intellectual Life",
+      "source": "Ethiopia Insight",
+      "url": "https://www.ethiopia-insight.com/2026/12/17/blaming-the-silenced-conformity-and-innovation-in-ethiopias-intellectual-life/",
+      "date": "2026-12-17",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Individual courage and protection for dissent both matter, but an enduring intellectual culture depends on a society that teaches people to question\nThe post Blaming the Silenced: Conformity and Innovation in Ethiopia’s Intellectual Life appeared first on Ethiopia Insight."
+    },
+    {
+      "id": "n_28d21be4eb",
+      "type": "news",
+      "title": "Why Does Egypt Want Sudan to Remain in Conflict? The Geopolitical and Hydropolitical Calculations behind Cairo’s Sudan Policy",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54351/",
+      "date": "2026-12-30",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "African Union",
+        "Security",
+        "Food Security"
+      ],
+      "excerpt": "By Kuchim Silesh The Nile Basin: Beyond the Ethiopia–Egypt Water Dispute The Nile River remains one of the most strategically significant waterways in East Africa—not merely because of its economic and environmental value, but also because of its profound implications for food security, agricultural"
+    },
+    {
+      "id": "n_af1c1413cd",
+      "type": "news",
+      "title": "Sidama Bank Sees Sharp Rise in Loans Facing Credit Risk despite Profit Surge",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54346/",
+      "date": "2026-12-30",
+      "region": "Ethiopia",
+      "tags": [
+        "African Union",
+        "Maritime"
+      ],
+      "excerpt": "Sidama Bank closed the 2025/26 financial year with ETB902.2 million in loans facing significantly increased credit risk or outright impairment—accounting for 24.2 percent of its gross loan portfolio—even as its net profit quadrupled, according to the bank’s audited financial statements.&#160;&#160; "
+    },
+    {
+      "id": "n_d112bd5bee",
+      "type": "news",
+      "title": "Ethiopia rejects Arab League resolution alleging attacks on Sudan",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54337/",
+      "date": "2026-12-30",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Ethiopia has strongly rejected a resolution adopted by the Council of the League of Arab States that accused it of attacking Sudan, describing the claim as baseless and the resolution as lacking objectivity. In a press statement issued by the Ministry of Foreign Affairs on 30 December 2026, Ethiopia"
+    },
+    {
+      "id": "n_41f54fa038",
+      "type": "news",
+      "title": "Narratives versus Battlefields: How Regional Media Framing Complicates Ethiopia–Sudan Diplomacy",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54335/",
+      "date": "2026-12-29",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Diplomacy"
+      ],
+      "excerpt": "By Natnael Gecho The fighting around the Gallabat–Metemma border crossing between Sudan and Ethiopia has spilled well beyond the frontier. What began as an armed confrontation on December 25 has rapidly evolved into a high-stakes contest over perception, legal responsibility, and regional alignment—"
+    },
+    {
+      "id": "n_1994c9e17d",
+      "type": "news",
+      "title": "Stock Exchange Earns Nearly 11 Times More from Bank Deposits than Trading Fees",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54330/",
+      "date": "2026-12-29",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "The Ethiopian Securities Exchange (ESX) earned nearly 11 times more from interest on commercial bank deposits than from securities transaction fees during the 2025/26 financial year, enabling the nascent bourse to post its first annual net profit despite recording an operating loss of ETB 104.56 mil"
+    },
+    {
+      "id": "n_7bf5fe0ad7",
+      "type": "news",
+      "title": "AUSSOM Extension: Buying Time or Building a State?",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54327/",
+      "date": "2026-12-29",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union",
+        "Security",
+        "Maritime"
+      ],
+      "excerpt": "On 23 December 2026, the UN Security Council unanimously adopted Resolution 2847, extending the African Union Support and Stabilization Mission in Somalia (AUSSOM) until 31 December 2027. The decision prevents an immediate security gap but leaves the central problem intact. More than three decades a"
+    },
+    {
+      "id": "n_c8562ef89f",
+      "type": "news",
+      "title": "Shabelle Bank’s Profit Surges as Government-Related Exposure Exceeds NBE Limit",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54323/",
+      "date": "2026-12-28",
+      "region": "Ethiopia",
+      "tags": [
+        "African Union"
+      ],
+      "excerpt": "Shabelle Bank&#8217;s net profit surged more than eightfold to ETB 168.6 million in the 2025/26 financial year, though its exposure to related parties connected to the Somali Regional State Government exceeded the regulatory ceiling, prompting its independent auditor to issue a qualified opinion. Th"
+    },
+    {
+      "id": "n_14478ce833",
+      "type": "news",
+      "title": "Ethiopia’s elusive quest for regional hegemony",
+      "source": "Al Jazeera Horn",
+      "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
+      "date": "2027-01-01",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Maritime"
+      ],
+      "excerpt": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan."
+    },
     {
       "id": "n_a68e1a2963",
       "type": "news",
@@ -3848,371 +4201,6 @@
         "African Union"
       ],
       "excerpt": "Sale 11 of the coffee year at the Nairobi Coffee Exchange sold 26,677 bags, up from 16,097 bags offered at the previous auction, with top AA grades fetching more than 50,000 shillings a bag."
-    },
-    {
-      "id": "n_06ab41d679",
-      "type": "news",
-      "title": "Mozambique Warns Drought Could Hit Five Million People",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/environment/droughts-floods/mozambique-warns-drought-could-hit-five-million-people",
-      "date": "2026-12-19",
-      "region": "Somalia",
-      "tags": [
-        "Drought"
-      ],
-      "excerpt": "Disaster officials say 24 of the 39 districts where early action against drought has started still lack funding, as El Nino brings severe drought to the south and centre of the country."
-    },
-    {
-      "id": "n_3ddd31ecc4",
-      "type": "news",
-      "title": "Kenya Wins WHO Top Rating for Medicine Regulation",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/health/healthcare/kenya-wins-who-top-rating-for-medicine-regulation",
-      "date": "2026-12-19",
-      "region": "Kenya",
-      "tags": [
-        "Kenya"
-      ],
-      "excerpt": "The rating recognises Kenya's drug regulator as stable and well-functioning, and officials say it will boost local pharmaceutical manufacturing and open markets for Kenyan-made products."
-    },
-    {
-      "id": "n_1fec0a8953",
-      "type": "news",
-      "title": "IGAD's Waare urges extra-constitutional Speaker to retract Kenya remarks",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/igads-waare-urges-somalia-speaker-to-retract-kenya-remarks",
-      "date": "2026-12-18",
-      "region": "Kenya",
-      "tags": [
-        "Kenya"
-      ],
-      "excerpt": "Mohamed Abdi Waare, deputy executive secretary of IGAD, said remarks by Abdulkadir Mohamed Nur \"Jaamac\", Speaker of the extra-constitutional parliament, against Kenya did not reflect the views of the Somali people and should be retracted."
-    },
-    {
-      "id": "n_124429f29c",
-      "type": "news",
-      "title": "Kenya's Duale slams extra-constitutional Speaker's remarks",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/kenyas-duale-slams-somalia-speakers-remarks",
-      "date": "2026-12-18",
-      "region": "Kenya",
-      "tags": [
-        "Kenya"
-      ],
-      "excerpt": "Kenya's Health Cabinet Secretary Aden Barre Duale said remarks by Abdulkadir Mohamed Nur \"Jaamac\", Speaker of the extra-constitutional parliament, were irresponsible and ignored the diplomatic norms between countries."
-    },
-    {
-      "id": "n_4dbe10e0f2",
-      "type": "news",
-      "title": "Somalia's Khaire urges army to reject Hassan Sheikh's orders",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalias-khaire-urges-army-to-reject-hassan-sheikhs-orders",
-      "date": "2026-12-18",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Former Prime Minister Hassan Ali Khaire has urged Somali soldiers to reject what he called unlawful orders from President Hassan Sheikh Mohamud, and accused the government of pushing the country toward collapse."
-    },
-    {
-      "id": "n_91e939a9b7",
-      "type": "news",
-      "title": "Deputy Commander of the Armed Forces visits Balli-Doogle base",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/deputy-commander-of-the-armed-forces-visits-balli-doogle-base/",
-      "date": "2026-12-19",
-      "region": "Somalia",
-      "tags": [
-        "Danab"
-      ],
-      "excerpt": "The Deputy Commander of the Somali National Armed Forces, Major General Mohamed Ali Barise, paid a morale-boosting visit to the Balli-Doogle base, where he met with units from the Somali National Army and the Danab Commandos. The visit was aimed at encouraging the troops, boosting their morale, and "
-    },
-    {
-      "id": "n_1a377cffd7",
-      "type": "news",
-      "title": "Big money, AI surveillance, drone war: Africa’s flashpoints in 10 infographics",
-      "source": "Africa Report",
-      "url": "https://www.theafricareport.com/439770/big-money-ai-surveillance-drone-war-africas-flashpoints-in-10-infographics/",
-      "date": "2026-12-19",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "Eritrea",
-        "Elections",
-        "Maritime"
-      ],
-      "excerpt": "From cocaine cartels and booming megacities to Nigerian elections and Ethiopia-Eritrea tensions: The Africa Report offers a selection of the top data journalism stories on power, technology and conflict that inform the year ahead."
-    },
-    {
-      "id": "n_1477e2cab7",
-      "type": "news",
-      "title": "Child, two women injured in Saudi-led coalition's attack on Sanaa",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/child-two-women-injured-saudi-led-coalitions-attack-sanaa",
-      "date": "2026-12-19",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "Child, two women injured in Saudi-led coalition's attack on Sanaa\n\n    \n    \n\n        \n    \n                Explosions were heard in Yemen’s capital Sanaa, Al Jazeera correspondents have reported, while Houthi-affiliated media reported that Saudi-led coalition attacks wounded a child and two women i"
-    },
-    {
-      "id": "n_0e354ea2e3",
-      "type": "news",
-      "title": "Somalia roundup: Laftagareen reportedly lets Madoobe fly to Mogadishu",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/somalia-roundup-laftagareen-reportedly-lets-madoobe-fly-to-mogadishu",
-      "date": "2026-12-18",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Security",
-        "Mogadishu",
-        "Maritime"
-      ],
-      "excerpt": "Some reports say Laftagareen agreed to let Aadan Madoobe fly from Baidoa to Mogadishu with security guarantees, as NISA reports killings in Hiiraan and other developments unfold across Somalia."
-    },
-    {
-      "id": "n_43e80fad9a",
-      "type": "news",
-      "title": "Moody's Upgrades Ethiopia as Eurobond Swap Nears Settlement",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/business/economy/moodys-upgrades-ethiopia-as-eurobond-swap-nears-settlement",
-      "date": "2026-12-18",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia",
-        "African Union"
-      ],
-      "excerpt": "The two-notch upgrade to Caa1 comes as Ethiopia prepares to settle the exchange of its defaulted Eurobond on Friday, the last major step in its debt restructuring under the G20 Common Framework."
-    },
-    {
-      "id": "n_c8fb76b5c9",
-      "type": "news",
-      "title": "Dar es Salaam Rain Deaths Rise to Eight as Floods Hit City",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/environment/droughts-floods/dar-es-salaam-rain-deaths-rise-to-eight-as-floods-hit-city",
-      "date": "2026-12-18",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Police say three more people died in rain-related incidents on Thursday, adding to the five deaths confirmed a day earlier, as floodwater swamped homes and closed roads across Tanzania's commercial capital."
-    },
-    {
-      "id": "n_3b4464af67",
-      "type": "news",
-      "title": "WHO Certifies Bhutan as Malaria-Free",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/health/global-health/who-certifies-bhutan-as-malaria-free",
-      "date": "2026-12-18",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "The Himalayan kingdom has recorded no locally transmitted malaria since November 2021, ending a fight that began more than 60 years ago, as global progress against the disease slows."
-    },
-    {
-      "id": "n_9b29eee720",
-      "type": "news",
-      "title": "Iran attacks most tankers in single day since start of war",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/world/iran-attacks-most-tankers-in-single-day-since-start-of-war",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Security",
-        "Maritime"
-      ],
-      "excerpt": "Maritime security sources say at least eight oil tankers were struck across the Gulf in 24 hours, the most in a single day since the war began in February, as Iran claimed more ships hit naval mines near the Strait of Hormuz."
-    },
-    {
-      "id": "n_5af05a780f",
-      "type": "news",
-      "title": "Somalia Speaker Accuses Kenya Spy Chief Noordin Haji Over Al-Shabaab",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-speaker-accuses-kenya-spy-chief-noordin-haji-over-al-shabaab",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Kenya",
-        "Somalia"
-      ],
-      "excerpt": "Abdulkadir Mohamed Nur \"Jaamac\", the speaker of Somalia's extra-constitutional parliament, accused Kenya's intelligence chief of sheltering Al-Shabaab and supplying it with drones, and former intelligence director Fahad Yasin hit back in his defence."
-    },
-    {
-      "id": "n_3b097067a9",
-      "type": "news",
-      "title": "Somalia Weighs Ban on Kenyan Khat Over Laftagareen",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-weighs-ban-on-kenyan-khat-over-laftagareen",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Kenya",
-        "Somalia",
-        "Maritime"
-      ],
-      "excerpt": "Somalia's extra-constitutional government is considering a ban on miraa imports from Kenya over accusations that Nairobi is interfering in Somalia's politics and sheltering former South West State leader Abdiaziz Laftagareen."
-    },
-    {
-      "id": "n_75024155ca",
-      "type": "news",
-      "title": "Somalia condemns UAE over Hargeisa envoy",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/somalia-condemns-uae-over-hargeisa-envoy",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Somalia's extra-constitutional government has condemned the UAE for appointing a representative to Hargeisa without its consent, calling the appointment null and void and demanding that Abu Dhabi rescind it."
-    },
-    {
-      "id": "n_6bc28bca45",
-      "type": "news",
-      "title": "UAE envoy presents credentials in Somaliland, sparking Somalia condemnation",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/uae-envoy-presents-credentials-somaliland-somalia-condemnation/",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Somalia",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; The United Arab Emirates’ new representative presented his credentials to Somaliland’s president in Hargeisa on Thursday, a step that deepens Abu Dhabi’s longstanding practical engagement with the territory even as its relations with Somalia’s federal government co"
-    },
-    {
-      "id": "n_46e868d75a",
-      "type": "news",
-      "title": "Somalia’s parliament speaker accuses Kenya intelligence chief of sheltering Al-Shabaab",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-parliament-speaker-accuses-kenya-intelligence-chief-sheltering-al-shabaab/",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Kenya",
-        "Somalia",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia’s Speaker of the House of the People, Abdulkadir Mohamed Nur, has levelled direct accusations against Kenya’s National Intelligence Service Director-General, Noordin Mohamed Haji, alleging that he is sheltering Al-Shabaab operatives in Nairobi and facilitat"
-    },
-    {
-      "id": "n_fd0a757ab8",
-      "type": "news",
-      "title": "Somalia parliament approves disputed election law amendments amid boycott",
-      "source": "Somali Guardian",
-      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-parliament-approves-disputed-election-law-amendments-amid-boycott/",
-      "date": "2026-12-16",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Elections",
-        "Mogadishu"
-      ],
-      "excerpt": "MOGADISHU (Somaliguardian) &#8211; Somalia’s federal parliament approved amendments to key electoral laws on Wednesday, advancing plans for a closed-list voting system despite a boycott by more than 100 lawmakers and a court ruling that the legislature’s mandate has expired. Both houses passed chang"
-    },
-    {
-      "id": "n_e0f04b90e0",
-      "type": "news",
-      "title": "NISA Announces that Al-Shabaab commanders and members were killed in operations in Hiiraan.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/nisa-announces-that-al-shabaab-commanders-and-members-were-killed-in-operations-in-hiiraan/",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Security"
-      ],
-      "excerpt": "The Somali National Intelligence and Security Agency (NISA) has announced that planned operations—conducted by its forces in coordination with international partners in the areas of Buq-Aqable and Shaw in the Hiiraan region—resulted in the killing of several commanders and members of the Al-Shabaab "
-    },
-    {
-      "id": "n_7200987e12",
-      "type": "news",
-      "title": "Somaliland Coast Guard apprehends six men suspected of piracy",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/somaliland-coast-guard-apprehends-six-men-suspected-of-piracy/",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Piracy",
-        "Maritime"
-      ],
-      "excerpt": "The Somaliland Coast Guard, during an operation conducted along the eastern coast of Somaliland, intercepted a boat carrying six men suspected of involvement in acts of piracy within Somaliland’s waters. According to a report on the operation, the six men and their vessel were apprehended off the co"
-    },
-    {
-      "id": "n_6c567fcd65",
-      "type": "news",
-      "title": "Israel adds Somaliland to the list of countries whose citizens can apply directly for its visas.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/israel-adds-somaliland-to-the-list-of-countries-whose-citizens-can-apply-directly-for-its-visas/",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Israel"
-      ],
-      "excerpt": "The Government of Israel has added Somaliland to the list of countries and territories eligible to apply online for a tourist and visitor visa—known as an &#8220;eVisa B/2&#8243;—according to a notice published by the Israeli Embassy in Singapore. The notice, updated on December 14, 2026, includes S"
-    },
-    {
-      "id": "n_2ceccd80a9",
-      "type": "news",
-      "title": "Oil tanker sinks off the coast of Djibouti following an attack",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/oil-tanker-sinks-off-the-coast-of-djibouti-following-an-attack/",
-      "date": "2026-12-17",
-      "region": "Djibouti",
-      "tags": [
-        "Djibouti",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "An oil tanker transiting the Gulf of Aden has sunk off the coast of Djibouti following an attack that caused severe damage. Four crew members are reported missing, according to the United Kingdom Maritime Trade Operations (UKMTO). Reports from the UKMTO—cited by Al Jazeera, AFP, and Reuters—indicate"
-    },
-    {
-      "id": "n_5e5d40ad71",
-      "type": "news",
-      "title": "President Abdirahman Irro Receives UAE Representative to Somaliland",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/president-abdirahman-irro-receives-uae-representative-to-somaliland/",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland"
-      ],
-      "excerpt": "The United Arab Emirates has appointed Mohamed Saif Abdulrahman Almeheiri as its new representative to Somaliland. He was received by Somaliland’s Minister of Foreign Affairs, Abdirahman Dahir Adan, at the ministry’s headquarters in Hargeisa. This appointment comes at a time when relations between t"
-    },
-    {
-      "id": "n_4f2e59528a",
-      "type": "news",
-      "title": "Somaliland, UAE discuss strengthening their cooperative relations",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/somaliland-uae-discuss-strengthening-their-cooperative-relations/",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland"
-      ],
-      "excerpt": "The Minister of Foreign Affairs and International Cooperation of Somaliland, Abdirahman Dahir Adan, received the new representative appointed by the United Arab Emirates to Somaliland, Mohamed Saif Abdirahman (Almheiri). The meeting, which was attended by the Director General of the Ministry of Fore"
-    },
-    {
-      "id": "n_642fd54680",
-      "type": "news",
-      "title": "US special forces carried out an operation lasting many hours in the Al-Miskaad Mountains.",
-      "source": "Somaliland Standard",
-      "url": "https://www.somalilandstandard.com/us-special-forces-carried-out-an-operation-lasting-many-hours-in-the-al-miskaad-mountains/",
-      "date": "2026-12-17",
-      "region": "Somalia",
-      "tags": [
-        "Military"
-      ],
-      "excerpt": "US Special Forces conducted a military operation lasting nearly 10 hours in the Bajuuka area of ​​the Al-Miskaad Mountains—a location believed to be a hideout for top-ranking members of the Islamic State (Daesh) faction operating in the Bari region. The operation, which involved the direct participa"
     }
   ],
   "articles": [
