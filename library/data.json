@@ -1,6 +1,352 @@
 {
-  "last_updated": "2027-01-01T14:29:12.385894+00:00",
+  "last_updated": "2027-01-02T12:59:41.141076+00:00",
   "news": [
+    {
+      "id": "n_32d2c99d61",
+      "type": "news",
+      "title": "Somalia: Two MPs Leave Hudur After Failing to Enter Ethiopian Military Base",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-two-mps-leave-hudur-after-failing-to-enter-ethiopian-military-base",
+      "date": "2027-01-02",
+      "region": "Somalia",
+      "tags": [
+        "Ethiopia",
+        "Somalia",
+        "Military"
+      ],
+      "excerpt": "Adan Saransoor and Abdullahi Black left for El Barde on Saturday morning, local sources said, the same day South West State forces captured Hudur."
+    },
+    {
+      "id": "n_09e545b710",
+      "type": "news",
+      "title": "Somalia: Nearly 90% of Remittances Used for Basic Needs, Study Finds",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/business/economy/somalia-nearly-90-percent-of-remittances-used-for-basic-needs-study-finds",
+      "date": "2027-01-02",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "The findings come amid a U.S. ban on money transfers to Somalia, which threatens a vital source of income for families."
+    },
+    {
+      "id": "n_bc478a6bb7",
+      "type": "news",
+      "title": "Morning Brief: U.S. and Israel Launch New Strikes on Iran",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/morning-brief-us-and-israel-launch-new-strikes-on-iran",
+      "date": "2027-01-02",
+      "region": "Somalia",
+      "tags": [
+        "African Union",
+        "Israel"
+      ],
+      "excerpt": "Good morning. The United States and Israel launched sweeping new strikes across Iran early Saturday, killing senior adviser Saeed Jalili, and President Donald Trump said the conflict would \"go on a long time, whatever it takes.\" Below are the key developments in the war on Iran, followed by the top."
+    },
+    {
+      "id": "n_70c53a466c",
+      "type": "news",
+      "title": "Somalia: South West Darawish Forces Capture Hudur After Heavy Fighting",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-south-west-darawish-forces-capture-hudur-after-heavy-fighting",
+      "date": "2027-01-02",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "South West State Darawish forces loyal to President Abdiaziz Hassan Mohamed (Laftagareen) have captured Hudur, the capital of Bakool region, after heavy fighting early Saturday."
+    },
+    {
+      "id": "n_045fe01c2c",
+      "type": "news",
+      "title": "U.S. Drops 'Mother of All Bombs' on Iranian Island Used by Revolutionary Guards",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/middle-east/us-drops-mother-of-all-bombs-on-iranian-island-used-by-revolutionary-guards",
+      "date": "2027-01-02",
+      "region": "Somalia",
+      "tags": [
+        "Somalia"
+      ],
+      "excerpt": "U.S. Central Command said American forces dropped the GBU-43 bomb, known as the \"Mother of All Bombs,\" on an island used by Iran's Revolutionary Guards in the first hour of the renewed strikes."
+    },
+    {
+      "id": "n_6312ab0a29",
+      "type": "news",
+      "title": "Senior Adviser Saeed Jalili Killed as U.S., Israel Launch New Strikes on Iran",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/world/middle-east/senior-adviser-saeed-jalili-killed-as-us-israel-launch-new-strikes-on-iran",
+      "date": "2027-01-02",
+      "region": "Somalia",
+      "tags": [
+        "African Union",
+        "Israel"
+      ],
+      "excerpt": "The United States and Israel launched sweeping new strikes across Iran early Saturday, killing senior adviser Saeed Jalili, as President Donald Trump announced the attack in a statement posted on X."
+    },
+    {
+      "id": "n_c66a99274e",
+      "type": "news",
+      "title": "US-Israel War on Iran: Latest Updates",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/live/live-us-israel-war-on-iran-latest-updates",
+      "date": "2027-01-02",
+      "region": "Somalia",
+      "tags": [
+        "African Union",
+        "Israel"
+      ],
+      "excerpt": "The United States and Israel launched sweeping new strikes across Iran early Saturday, and Iran hit back with missiles and drones at Israel and Gulf states. Follow the latest developments here."
+    },
+    {
+      "id": "n_ec701eceb5",
+      "type": "news",
+      "title": "Somalia: Zimbabwe Takes Over UN Security Council Seat as Somalia Ends Term",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/somalia-zimbabwe-takes-over-un-security-council-seat-as-somalia-ends-term",
+      "date": "2027-01-01",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Security"
+      ],
+      "excerpt": ""
+    },
+    {
+      "id": "n_16b19c088a",
+      "type": "news",
+      "title": "Somalia: Mogadishu Prepares Another Offensive Against South West State",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-mogadishu-prepares-another-offensive-against-south-west-state",
+      "date": "2027-01-01",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "Mogadishu"
+      ],
+      "excerpt": ""
+    },
+    {
+      "id": "n_249e19a87e",
+      "type": "news",
+      "title": "Laftagareen forces launch a multi-pronged attack on the Hudur district.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/laftagareen-forces-launch-a-multi-pronged-attack-on-the-hudur-district/",
+      "date": "2027-01-02",
+      "region": "Somalia",
+      "tags": [
+        "Somalia",
+        "African Union"
+      ],
+      "excerpt": "Forces loyal to the former president of the South West administration, Abdiaziz Hassan Mohamed (Laftagareen), launched a multi-pronged attack early this morning against Federal Government of Somalia troops stationed in the Hudur district, the administrative center of the Bakool region. Ugas Hassan A"
+    },
+    {
+      "id": "n_f4ba2b47cf",
+      "type": "news",
+      "title": "NISA apprehends seven Al-Shabaab members in Mogadishu responsible for assassinations and extortion",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/nisa-apprehends-seven-al-shabaab-members-in-mogadishu-responsible-for-assassinations-and-extortion/",
+      "date": "2027-01-02",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Security",
+        "Mogadishu"
+      ],
+      "excerpt": "The National Intelligence and Security Agency (NISA) announced that it conducted planned security operations in Mogadishu and its surrounding areas, resulting in the capture of seven members of Al-Shabaab. In a statement, the agency indicated that the captured individuals belonged to Al-Shabaab netw"
+    },
+    {
+      "id": "n_5a64dee9db",
+      "type": "news",
+      "title": "The Commander of Somali National Army Visits the areas of Shalambood and Janaale.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/the-commander-of-somali-national-army-visits-the-areas-of-shalambood-and-janaale/",
+      "date": "2027-01-01",
+      "region": "Somalia",
+      "tags": [
+        "SNA",
+        "Maritime"
+      ],
+      "excerpt": "The Commander of the Somali National Army (SNA), Lieutenant General Ibrahim Mohamed Mohamud, accompanied by a delegation of SNA officers, traveled by road to the areas of Shalaambood and Janaale. The Commander inspected the defensive positions held by the SNA and the African Union Support and Stabil"
+    },
+    {
+      "id": "n_897108ec44",
+      "type": "news",
+      "title": "The President of Somaliland accuses the Somali government of interference and states that they will defend themselves with the barrel of a gun.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/the-president-of-somaliland-accuses-the-somali-government-of-interference-and-states-that-they-will-defend-themselves-with-the-barrel-of-a-gun/",
+      "date": "2027-01-01",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Somalia",
+        "Security"
+      ],
+      "excerpt": "The President of Somaliland, Abdirahman Mohamed Abdullahi (Irro), has accused the Federal Government of Somalia of engaging in political and security-related interference within Somaliland’s territories—specifically in the Sool region (referred to by him as the &#8220;Northeast Administration&#8221;"
+    },
+    {
+      "id": "n_091882318e",
+      "type": "news",
+      "title": "The President of Somaliland Blames that Djibouti is responsible for the deterioration of relations between the two sides.",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/the-president-of-somaliland-blames-that-djibouti-is-responsible-for-the-deterioration-of-relations-between-the-two-sides/",
+      "date": "2027-01-01",
+      "region": "Somalia",
+      "tags": [
+        "Somaliland",
+        "Djibouti",
+        "Israel"
+      ],
+      "excerpt": "The President of Somaliland, Abdirahman Mohamed Abdullahi (Cirro), stated that the government of Djibouti has severed the positive relations that his administration had initiated upon taking office—a development that occurred two days after Israel officially recognized Somaliland. He placed the blam"
+    },
+    {
+      "id": "n_be103f92d9",
+      "type": "news",
+      "title": "Kenyan soldier held by Al-Shabaab for nearly 11 years sends an appeal to President Ruto",
+      "source": "Somaliland Standard",
+      "url": "https://www.somalilandstandard.com/kenyan-soldier-held-by-al-shabaab-for-nearly-11-years-sends-an-appeal-to-president-ruto/",
+      "date": "2027-01-01",
+      "region": "Somalia",
+      "tags": [
+        "Al-Shabaab",
+        "Kenya",
+        "Somalia",
+        "African Union"
+      ],
+      "excerpt": "The group Al-Shabaab has released a video of a Kenyan soldier whom they claim to have held since the 2016 El Adde attack—an assault that inflicted heavy casualties on Kenyan forces stationed in Somalia. In the video, the soldier, identified as Lawrence Rimui, appealed to Kenyan President William Rut"
+    },
+    {
+      "id": "n_99dbf54e1a",
+      "type": "news",
+      "title": "Gold, Forex Losses Erode NBE’s Operating Surplus, Deepen Equity Deficit",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54431/",
+      "date": "2027-01-02",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "African Union"
+      ],
+      "excerpt": "The National Bank of Ethiopia (NBE) recorded ETB149.22 billion in combined realized and unrealized losses from its gold operations during the 2025/26 fiscal year, according to its newly released audited financial statements for the period ended June 30, 2026. Approved by Governor Eyob Tekalign (PhD)"
+    },
+    {
+      "id": "n_07331c79cf",
+      "type": "news",
+      "title": "UN Technical Teams to Review Ethiopia’s COP32 Preparations in January",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54428/",
+      "date": "2027-01-02",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "A United Nations technical mission is expected to visit Ethiopia in January to assess the country&#8217;s preparations for hosting the 32nd UN Climate Change Conference (COP32), as the government steps up efforts to put in place the infrastructure, accommodation, and logistical arrangements required"
+    },
+    {
+      "id": "n_3ece3db527",
+      "type": "news",
+      "title": "Addis Ababa Operationalizes ETB170B Commercial Arm",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54425/",
+      "date": "2027-01-02",
+      "region": "Ethiopia",
+      "tags": [
+        "African Union"
+      ],
+      "excerpt": "The Addis Ababa City Administration has formally operationalized a municipal investment conglomerate—Addis Ababa Investment Holdings—backed by an authorized capital of ETB 170 billion and ETB 73.3 billion in paid-up capital, consolidating major city enterprises while preparing to absorb five additio"
+    },
+    {
+      "id": "n_b0e553c8a0",
+      "type": "news",
+      "title": "PM Abiy Praises UNSC for ‘Balanced, Responsible Approach’ to Khartoum’s Accusations",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54423/",
+      "date": "2027-01-02",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "Security"
+      ],
+      "excerpt": "Prime Minister Abiy Ahmed (PhD) has commended the United Nations Security Council (UNSC) for what he described as a “balanced and responsible approach” in addressing Khartoum’s accusations of cross-border aggression, days after the Council held a closed-door session on the Sudan-Ethiopia border disp"
+    },
+    {
+      "id": "n_2dd89ef5e6",
+      "type": "news",
+      "title": "Addis Ababa Weighs Fossil-Fuel Phase-Out Ahead of COP32",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54420/",
+      "date": "2027-01-02",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Addis Ababa is considering making the phase-out of fossil fuels a central feature of its revised climate strategy as Ethiopia prepares to host the 32nd UN Climate Change Conference (COP32) in November 2027. The proposed strategy would build on the capital’s 2021 Climate Action Plan while taking stoc"
+    },
+    {
+      "id": "n_6eeb9ae5f9",
+      "type": "news",
+      "title": "Ninety Years After Geneva: The Peril of Selective Outrage on Ethiopia’s Borders",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54416/",
+      "date": "2027-01-02",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "On June 30, 1936, Emperor Haile Selassie ascended the rostrum of the League of Nations in Geneva and chose to speak in Amharic—the language of his wounded, occupied homeland. Addressing an assembly of European powers eager to appease Fascist Italy, the Emperor delivered one of the twentieth century’"
+    },
+    {
+      "id": "n_9ec4550118",
+      "type": "news",
+      "title": "Ethiopia Pivots to Green Hydrogen Pilots after Foreign Investment Inquiries Stall",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54413/",
+      "date": "2027-01-02",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Ethiopia is considering developing pilot projects to test the feasibility of green hydrogen production using domestic capacity, following the completion of a national potential assessment, even as earlier efforts to attract foreign investors have yet to translate into concrete commitments. Kaleb Tad"
+    },
+    {
+      "id": "n_1b8ab034cc",
+      "type": "news",
+      "title": "Ethiopia Plans 21 Consultations as Transitional Justice Laws near Public Review",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54410/",
+      "date": "2027-01-02",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Ethiopia is preparing to hold 21 nationwide public consultations on revised transitional justice legal frameworks, which the Ministry of Justice says are ready for public review following an extensive revision process involving domestic and international experts. The announcement was made on Friday "
+    },
+    {
+      "id": "n_8b589aab3d",
+      "type": "news",
+      "title": "Rebranded SEZ Corp Lines Up Dire Dawa, Bahir Dar Facilities for Green Audits",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54407/",
+      "date": "2027-01-02",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia",
+        "African Union"
+      ],
+      "excerpt": "The newly rebranded Ethiopia Special Economic Zones Corporation (SEZco) is preparing to audit two additional facilities for green certification as it moves to extend environmental standards across its industrial zones and strengthen their competitiveness in international markets. Fitsum Ketema, the "
+    },
+    {
+      "id": "n_867eeb63de",
+      "type": "news",
+      "title": "Ethio-Re Shareholders Press Management over Falling Dividend, Stalled HQ Plot",
+      "source": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/54404/",
+      "date": "2027-01-02",
+      "region": "Ethiopia",
+      "tags": [
+        "Ethiopia"
+      ],
+      "excerpt": "Shareholders of Ethiopian Reinsurance S.C. (Ethio-Re) have questioned the returns generated by the company’s investments, including an ETB 162 million land purchase that has yet to yield a planned headquarters, despite double-digit growth in revenue and pre-tax profit during the 2025/26 financial ye"
+    },
     {
       "id": "n_bea4da883d",
       "type": "news",
@@ -3847,360 +4193,6 @@
         "Maritime"
       ],
       "excerpt": "AfDB allocates USD135.6m to cushion budget gap, emergency fuel and fertilizer subsidies Ethiopia could face up to USD 1.39 billion in additional six-month import costs from the ongoing Middle East conflict and global energy and fertilizer crisis, according to an appraisal report by the African Devel"
-    },
-    {
-      "id": "n_dc6bc0e274",
-      "type": "news",
-      "title": "Western Governments’ Ebola Travel Restrictions Strain East African Transit Hubs, AHF Says",
-      "source": "The Reporter Ethiopia",
-      "url": "https://www.thereporterethiopia.com/54154/",
-      "date": "2026-12-19",
-      "region": "Ethiopia",
-      "tags": [
-        "Ethiopia"
-      ],
-      "excerpt": "The AIDS Healthcare Foundation (AHF) has urged Western governments to lift sweeping Ebola-related travel and visa restrictions affecting African nations, warning that blanket curbs—including measures applied to countries already declared Ebola-free—undermine public health transparency and regional c"
-    },
-    {
-      "id": "n_4ca7b40160",
-      "type": "news",
-      "title": "After the Quad: What’s Next for Peace Efforts in Sudan?",
-      "source": "Crisis Group",
-      "url": "https://www.crisisgroup.org/qna/africa/sudan-united-arab-emirates/after-quad-whats-next-peace-efforts-sudan",
-      "date": "2026-12-18",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "After the Quad: What’s Next for Peace Efforts in Sudan?\n\npfranz\n\nFri, 12/18/2026 - 17:06\n\n  \n    \n\n  \n    \n      Latest Updates\n    \n  \n\n        \n                                      \n            Africa\n          \n                                \n            Asia-Pacific\n          \n                "
-    },
-    {
-      "id": "n_b9d4df2e85",
-      "type": "news",
-      "title": "Morning recap",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-182",
-      "date": "2026-12-20",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "Red Sea",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "Morning recap\n\n    \n    \n\n        \n    \n                Good morning, Middle East Eye readers,\n\nIf you are just joining us, here are the key developments from across the region and beyond:\n\n* Yemen's Houthis have threatened to strike Saudi Arabia's Red Sea ports after Saudi-led forces targeted Yemen"
-    },
-    {
-      "id": "n_bc1283b13a",
-      "type": "news",
-      "title": "Hamza Barre Says Term Has Ended, Accuses Puntland and Jubaland",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/hamza-barre-says-term-has-ended-accuses-puntland-and-jubaland",
-      "date": "2026-12-20",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Israel",
-        "Puntland",
-        "Jubaland"
-      ],
-      "excerpt": "The prime minister of the extra-constitutional government accused Puntland, Jubaland and self-declared Somaliland of siding with Israel through the Abraham Accords."
-    },
-    {
-      "id": "n_f53bb5d686",
-      "type": "news",
-      "title": "Somalia: Baidoa Welcomes Soldiers Who Left UK Camp",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/somalia-baidoa-welcomes-soldiers-who-left-uk-camp",
-      "date": "2026-12-20",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Military",
-        "Security"
-      ],
-      "excerpt": "Southwest State Security Minister Hassan Abdulkadir and military officers welcomed to Baidoa soldiers of the extra-constitutional government who left the UK military training camp."
-    },
-    {
-      "id": "n_d809cef3d3",
-      "type": "news",
-      "title": "Somalia: Troops Seek Refuge at Ethiopian Base in Wajid",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/somalia-troops-seek-refuge-at-ethiopian-base-in-wajid",
-      "date": "2026-12-20",
-      "region": "Somalia",
-      "tags": [
-        "Ethiopia",
-        "Somalia",
-        "Maritime"
-      ],
-      "excerpt": "Some reports say most troops of Somalia's extra-constitutional government in Wajid sought refuge at an Ethiopian base at the airport, while others fled to Hudur."
-    },
-    {
-      "id": "n_2447c90e17",
-      "type": "news",
-      "title": "Somalia: Laftagareen's Forces Seize Wajid",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/somalia-roundup-laftagareens-forces-take-wajid-some-reports-say-troops-withdraw-toward-hudur-madoobes-stronghold",
-      "date": "2026-12-20",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Maritime"
-      ],
-      "excerpt": "South West State Darawish forces loyal to Abdiaziz Laftagareen seized Wajid in Bakool on Sunday, and some reports say troops of the extra-constitutional government withdrew toward Hudur, the regional capital and stronghold of former Speaker Aadan Madoobe."
-    },
-    {
-      "id": "n_3d075b450a",
-      "type": "news",
-      "title": "Hassan Sheikh Mohamud Promised to Unite Somalia. Now It Risks Collapse Under His Watch.",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/opinions/opinion/hassan-sheikh-mohamud-promised-to-unite-somalia-now-it-risks-collapse-under-his-watch",
-      "date": "2026-12-19",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "Opinion by Liban Ahmad: how a president who campaigned on national reconciliation became central to the crisis he promised to resolve."
-    },
-    {
-      "id": "n_3dc5115c44",
-      "type": "news",
-      "title": "Somalia: Reports of Snipers and Shoot Orders at Baidoa UK Camp",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/security/somalia-reports-of-snipers-and-shoot-orders-at-baidoa-uk-camp",
-      "date": "2026-12-19",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Maritime"
-      ],
-      "excerpt": "Soldiers sheltering in the UK camp inside Baidoa's airport perimeter have begun escaping and surrendering to Laftagareen's forces, as reports emerge of snipers on the camp's upper walls and orders to shoot troops who try to leave."
-    },
-    {
-      "id": "n_b801150f3b",
-      "type": "news",
-      "title": "Somalia: Study Finds 93% Success in Drug-Resistant TB Treatment",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/health/somalia-health/somalia-study-finds-93-success-in-drug-resistant-tb-treatment",
-      "date": "2026-12-19",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "A study of Somalia's national tuberculosis programme found that 93.3 percent of patients treated for drug-resistant TB who had enough follow-up were recorded as cured or as having completed treatment."
-    },
-    {
-      "id": "n_6266e0c33a",
-      "type": "news",
-      "title": "UN Internet Forum in Nairobi Ends With Call for Inclusive, Accountable AI",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/science-technology/un-internet-forum-in-nairobi-ends-with-call-for-inclusive-accountable-ai",
-      "date": "2026-12-19",
-      "region": "Kenya",
-      "tags": [
-        "Governance"
-      ],
-      "excerpt": "The 21st UN Internet Governance Forum closed in Nairobi with calls for more inclusive and accountable rules for artificial intelligence, as a Somali delegation joined discussions on AI governance and the digital divide."
-    },
-    {
-      "id": "n_11aced381e",
-      "type": "news",
-      "title": "Somalia Among First to Get UN Climate Loss and Damage Funds",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/environment/droughts-floods/somalia-among-first-to-get-un-climate-loss-and-damage-funds",
-      "date": "2026-12-19",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Drought"
-      ],
-      "excerpt": "Somalia will receive $20 million from the UN Fund for Responding to Loss and Damage, part of the fund's first package of approvals, to help families recover from droughts and floods."
-    },
-    {
-      "id": "n_dc358d47b0",
-      "type": "news",
-      "title": "Somalia: Jubaland Rejects Accusations Against Kenya Intelligence Chief",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-jubaland-rejects-accusations-against-kenya-intelligence-chief",
-      "date": "2026-12-19",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Kenya",
-        "Somalia",
-        "Jubaland",
-        "Maritime"
-      ],
-      "excerpt": "Jubaland says remarks by the Speaker of the extra-constitutional parliament accusing Kenya's Noordin Haji of supporting Al-Shabaab damage ties between the neighbours."
-    },
-    {
-      "id": "n_027b4b7177",
-      "type": "news",
-      "title": "Guyana's Catherine Pollard emerges as choice for acting UN chief",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/world/international-relations/guyanas-catherine-pollard-emerges-as-choice-for-acting-un-chief",
-      "date": "2026-12-19",
-      "region": "Somalia",
-      "tags": [
-        "Security"
-      ],
-      "excerpt": "The senior UN official has been put forward to lead the world body on a caretaker basis from Jan. 1 after the Security Council failed 11 times to choose a successor to Antonio Guterres."
-    },
-    {
-      "id": "n_70f0714ef0",
-      "type": "news",
-      "title": "Trump White House accused of bypassing Congress on $7bn Israel arms sale",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/world/north-america/trump-white-house-accused-of-bypassing-congress-on-7bn-israel-arms-sale",
-      "date": "2026-12-19",
-      "region": "Somalia",
-      "tags": [
-        "Israel"
-      ],
-      "excerpt": "Senior Democrats say the Trump administration waited until the holiday recess to push through nearly $7 billion in weapons for Israel, overriding holds placed by lawmakers who oversee arms sales."
-    },
-    {
-      "id": "n_a4a143b011",
-      "type": "news",
-      "title": "Somalia: Deputy PM aide Abdullahi Macalin Barre arrested",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-deputy-pm-aide-abdullahi-macalin-barre-arrested",
-      "date": "2026-12-19",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Maritime"
-      ],
-      "excerpt": "Lt. Col. Abdullahi Macalin Barre, chief of staff to Deputy Prime Minister Salah Ahmed Jama, is reportedly being held over his father's opposition to the Marka offensive."
-    },
-    {
-      "id": "n_f415fff072",
-      "type": "news",
-      "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-      "source": "Al Jazeera Horn",
-      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-      "date": "2026-12-20",
-      "region": "Red Sea",
-      "tags": [
-        "Houthis",
-        "Red Sea",
-        "African Union",
-        "Maritime"
-      ],
-      "excerpt": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports."
-    },
-    {
-      "id": "n_cb76001a53",
-      "type": "news",
-      "title": "Somalia: Bakaal warns Mogadishu of deeper diplomatic isolation",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-bakaal-warns-mogadishu-of-deeper-diplomatic-isolation",
-      "date": "2026-12-19",
-      "region": "Somalia",
-      "tags": [
-        "Somaliland",
-        "Somalia",
-        "Mogadishu"
-      ],
-      "excerpt": "The foreign minister of self-declared Somaliland said Mogadishu's confrontational foreign policy and its break with the UAE were undermining Somalia's ties with neighbours and partners."
-    },
-    {
-      "id": "n_a722d12e83",
-      "type": "news",
-      "title": "Somalia: MPs push bill for 40% post-office pay",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-mps-push-bill-for-40-post-office-pay",
-      "date": "2026-12-19",
-      "region": "Somalia",
-      "tags": [
-        "Somalia"
-      ],
-      "excerpt": "A motion to revive a 2018 bill giving former Somali officials and lawmakers a stipend of 40 percent of their salary was debated as a five-member committee was named to prepare the law."
-    },
-    {
-      "id": "n_52ab8b29dc",
-      "type": "news",
-      "title": "Somalia: Hassan Sheikh defends Mogadishu demolitions",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/politics/hassan-sheikh-defends-mogadishu-demolitions-in-somalia",
-      "date": "2026-12-19",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Mogadishu"
-      ],
-      "excerpt": "Speaking at the opening of the rebuilt 26 June Road in Hodan, the leader of Somalia's extra-constitutional government said public interest comes first and every Mogadishu home must have known occupants."
-    },
-    {
-      "id": "n_6c9bc127e8",
-      "type": "news",
-      "title": "Daily sniper fire heard at UK camp in Somalia's Baidoa",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/security/daily-sniper-fire-heard-at-uk-camp-in-somalias-baidoa",
-      "date": "2026-12-19",
-      "region": "Somalia",
-      "tags": [
-        "Somalia",
-        "Maritime"
-      ],
-      "excerpt": "Some reports say soldiers, including officers, have been shot at the camp in recent days, as the death toll among troops of Somalia's extra-constitutional government rises."
-    },
-    {
-      "id": "n_54f491afbe",
-      "type": "news",
-      "title": "Airstrike hits Al-Shabaab meeting in Somalia's Middle Shabelle",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/somalia/security/airstrike-hits-al-shabaab-meeting-in-somalias-middle-shabelle",
-      "date": "2026-12-19",
-      "region": "Somalia",
-      "tags": [
-        "Al-Shabaab",
-        "Somalia",
-        "Airstrikes",
-        "Maritime"
-      ],
-      "excerpt": "Some reports say a targeted airstrike hit Al-Shabaab commanders and fighters as they met on Saturday morning at Garaska Faanta Wayn, near War Ciise. Casualty figures have not been confirmed."
-    },
-    {
-      "id": "n_0730f11821",
-      "type": "news",
-      "title": "Rubio Clears Way to Deport 4,400 Somali Refugees Without Green Cards",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/news/world/north-america/rubio-clears-way-to-deport-4400-somali-refugees-without-green-cards",
-      "date": "2026-12-19",
-      "region": "Somalia",
-      "tags": [
-        "Security",
-        "Maritime"
-      ],
-      "excerpt": "Secretary of State Marco Rubio has determined that Somali refugees in the United States who do not hold green cards are a potential national security threat, a decision that would allow their deportation."
-    },
-    {
-      "id": "n_3c39d6e886",
-      "type": "news",
-      "title": "Afreximbank Backs $10 Billion Fuel Plan Paid in Local Currencies",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/business/economy/afreximbank-backs-10-billion-fuel-plan-paid-in-local-currencies",
-      "date": "2026-12-19",
-      "region": "Somalia",
-      "tags": [
-        "Maritime"
-      ],
-      "excerpt": "The facility, with Dangote Refinery as first supplier, aims to cut participating African countries' foreign currency needs for fuel imports by up to 75 percent as Middle East supply fears lift oil prices."
-    },
-    {
-      "id": "n_e1fc5129a9",
-      "type": "news",
-      "title": "Nairobi Coffee Auction Earns Sh1.34 Billion as Volumes Rise",
-      "source": "Garowe Online",
-      "url": "https://www.garoweonline.com/en/business/markets/nairobi-coffee-auction-earns-sh134-billion-as-volumes-rise",
-      "date": "2026-12-19",
-      "region": "Kenya",
-      "tags": [
-        "African Union"
-      ],
-      "excerpt": "Sale 11 of the coffee year at the Nairobi Coffee Exchange sold 26,677 bags, up from 16,097 bags offered at the previous auction, with top AA grades fetching more than 50,000 shillings a bag."
     }
   ],
   "articles": [
